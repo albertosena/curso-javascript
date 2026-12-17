@@ -17,6 +17,10 @@
     <meta name="twitter:description" content="37 capítulos e 235 exercícios executáveis no navegador, do primeiro console.log a TypeScript, testes automatizados, segurança, metaprogramação e parsers." />
     <meta name="twitter:image" content="https://albertosena.github.io/curso-javascript/og-image.png" />
     <meta name="theme-color" content="#f7df1e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Curso de JS" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23f7df1e'/%3E%3Ctext x='50' y='52' font-family='Arial,Helvetica,sans-serif' font-size='30' font-weight='700' text-anchor='end' fill='%23171713'%3EJS%3C/text%3E%3C/svg%3E" />
     <title>Curso de JavaScript — do zero ao ultra avançado</title>
     <style>@import "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap";:root{--buncss-light:initial;--buncss-dark: ;color-scheme:light dark;--twsa-safe-area-inset-top:env(safe-area-inset-top,0px);--twsa-safe-area-inset-right:env(safe-area-inset-right,0px);--twsa-safe-area-inset-bottom:env(safe-area-inset-bottom,0px);--twsa-safe-area-inset-left:env(safe-area-inset-left,0px)}@media (prefers-color-scheme:dark){:root{--buncss-light: ;--buncss-dark:initial}}html,[data-generated-space-root]{height:100%;min-height:100%}html img,html video,html canvas{height:revert-layer}@layer base{:where(button,[role=button],[role=tab],[role=menuitem],[role=option],[role=switch],[role=checkbox],[role=radio],a[href],summary,select,input:-webkit-any([type=checkbox],[type=radio],[type=file],[type=range],[type=color],[type=submit],[type=button],[type=reset])){cursor:pointer}:where(button,[role=button],[role=tab],[role=menuitem],[role=option],[role=switch],[role=checkbox],[role=radio],a[href],summary,select,input:-moz-any([type=checkbox],[type=radio],[type=file],[type=range],[type=color],[type=submit],[type=button],[type=reset])){cursor:pointer}:where(button,[role=button],[role=tab],[role=menuitem],[role=option],[role=switch],[role=checkbox],[role=radio],a[href],summary,select,input:is([type=checkbox],[type=radio],[type=file],[type=range],[type=color],[type=submit],[type=button],[type=reset])){cursor:pointer}:where(:disabled,[aria-disabled=true]){cursor:not-allowed}@media (hover:hover){:where(button,[role=button],[role=tab],[role=menuitem],[role=option]):where(:hover:not(:-webkit-any(:disabled,[aria-disabled=true]))){background-image:linear-gradient(color-mix(in srgb,currentColor 9%,transparent),color-mix(in srgb,currentColor 9%,transparent))}:where(button,[role=button],[role=tab],[role=menuitem],[role=option]):where(:hover:not(:-moz-any(:disabled,[aria-disabled=true]))){background-image:linear-gradient(color-mix(in srgb,currentColor 9%,transparent),color-mix(in srgb,currentColor 9%,transparent))}:where(button,[role=button],[role=tab],[role=menuitem],[role=option]):where(:hover:not(:is(:disabled,[aria-disabled=true]))){background-image:linear-gradient(color-mix(in srgb,currentColor 9%,transparent),color-mix(in srgb,currentColor 9%,transparent))}}:where(button,[role=button],[role=tab],[role=menuitem],[role=option]):where(:active:not(:-webkit-any(:disabled,[aria-disabled=true]))){background-image:linear-gradient(color-mix(in srgb,currentColor 16%,transparent),color-mix(in srgb,currentColor 16%,transparent))}:where(button,[role=button],[role=tab],[role=menuitem],[role=option]):where(:active:not(:-moz-any(:disabled,[aria-disabled=true]))){background-image:linear-gradient(color-mix(in srgb,currentColor 16%,transparent),color-mix(in srgb,currentColor 16%,transparent))}:where(button,[role=button],[role=tab],[role=menuitem],[role=option]):where(:active:not(:is(:disabled,[aria-disabled=true]))){background-image:linear-gradient(color-mix(in srgb,currentColor 16%,transparent),color-mix(in srgb,currentColor 16%,transparent))}:where(:focus-visible){outline:2px solid var(--space-accent,var(--accent,Highlight));outline-offset:2px}:where(body){overflow-wrap:break-word}}@layer base{:where(:focus-visible){outline:2px solid var(--space-accent,var(--accent,#2563eb));outline-offset:2px;box-shadow:0 0 0 4px color-mix(in srgb,var(--space-accent,var(--accent,#2563eb))28%,transparent)}@media (min-width:641px){:where(header,nav) :where(a,button){white-space:nowrap;flex-shrink:0}}:where(form,[role=search]) :where(input:not([type=checkbox]):not([type=radio]):not([type=range]),select){box-sizing:border-box;min-height:2.5rem}:where(a[href],button,input,select,textarea,summary,[tabindex]){scroll-margin-block:5rem}:where(th,td){vertical-align:top;padding-inline-start:.5rem;padding-inline-end:.5rem}:where(input,select,textarea){min-width:0;max-width:100%}:where(dialog){overscroll-behavior:contain;max-width:calc(100dvw - 2rem)}:where([role=dialog]:not(.fixed),[role=alertdialog]:not(.fixed),[role=dialog].fixed>:where(div,form,section,article):not(:-webkit-any(.absolute,[aria-hidden=true])),[role=alertdialog].fixed>:where(div,form,section,article):not(:-webkit-any(.absolute,[aria-hidden=true]))){overscroll-behavior:contain}:where([role=dialog]:not(.fixed),[role=alertdialog]:not(.fixed),[role=dialog].fixed>:where(div,form,section,article):not(:-moz-any(.absolute,[aria-hidden=true])),[role=alertdialog].fixed>:where(div,form,section,article):not(:-moz-any(.absolute,[aria-hidden=true]))){overscroll-behavior:contain}:where([role=dialog]:not(.fixed),[role=alertdialog]:not(.fixed),[role=dialog].fixed>:where(div,form,section,article):not(:is(.absolute,[aria-hidden=true])),[role=alertdialog].fixed>:where(div,form,section,article):not(:is(.absolute,[aria-hidden=true]))){overscroll-behavior:contain}:where(aside){min-height:0}:where(fieldset){min-inline-size:0}:where(.grid,[class*=\:grid])>*{min-width:0}:where(form,fieldset):where(.grid,[class*=\:grid]){align-content: start}:where(.grid,[class*=\:grid])>:where(form,aside){align-self: start}:where(.flex,[class*=\:flex])>:where(div,main,section,article,aside,form,ul,ol,nav,header,footer,fieldset){min-width:0}:where(.flex)>label:has(>:where(input,select,textarea)){min-width:0;max-width:100%}:where(svg){flex-shrink:0}:where(canvas,pre){max-width:100%}:where(pre){overflow-x:auto}.recharts-tooltip-wrapper{max-width:min(18rem,100dvw - 1rem)}:where(.recharts-tooltip-wrapper:has(>.recharts-default-tooltip)){width:max-content}:where(.recharts-default-tooltip)>:where(.recharts-tooltip-label,.recharts-tooltip-item-list){white-space:normal;overflow-wrap:anywhere}@media (pointer:coarse),(max-width:64rem){:where(input[type=checkbox],input[type=radio]){min-width:2rem;min-height:2rem}:where(a[href]:not([role]):not(:has(>img,>video,>canvas))){min-width:2rem;min-height:2rem}:where(a[href]:not(:-webkit-any([role],.flex,.inline-flex,.block,.inline-block,.grid)):not(:has(>img,>video,>canvas))){padding-block-start:max(0px,1rem - .55em);padding-block-end:max(0px,1rem - .55em)}:where(a[href]:not(:-moz-any([role],.flex,.inline-flex,.block,.inline-block,.grid)):not(:has(>img,>video,>canvas))){padding-block-start:max(0px,1rem - .55em);padding-block-end:max(0px,1rem - .55em)}:where(a[href]:not(:is([role],.flex,.inline-flex,.block,.inline-block,.grid)):not(:has(>img,>video,>canvas))){padding-block-start:max(0px,1rem - .55em);padding-block-end:max(0px,1rem - .55em)}:where(label:has(>input:-webkit-any([type=checkbox],[type=radio]))){min-height:2rem}:where(label:has(>input:-moz-any([type=checkbox],[type=radio]))){min-height:2rem}:where(label:has(>input:is([type=checkbox],[type=radio]))){min-height:2rem}:where([role=slider]){min-width:2rem}button[aria-label]:not(:-webkit-any(.absolute,[role=gridcell])){min-width:2rem;min-height:2rem}button[aria-label]:not(:-moz-any(.absolute,[role=gridcell])){min-width:2rem;min-height:2rem}button[aria-label]:not(:is(.absolute,[role=gridcell])){min-width:2rem;min-height:2rem}}@media (max-width:640px){:where(button,[role=button],[role=tab],[role=menuitem],select,input[type=checkbox],input[type=radio]){touch-action:manipulation}}:where(label:has(>input:focus-visible),label[data-hatch-focus-visible="1"]){outline:2px solid var(--ring,var(--space-accent,var(--accent,#2563eb)));outline-offset:2px}:where(.overflow-hidden)>:where(button[aria-pressed]:focus-visible){outline-offset:-2px}@media screen and (max-width:40rem),screen and (max-height:30rem){:where([class~="text-[10px]"],[class~="text-[11px]"]):not(:-webkit-any([class*=md\:text-],[class*=lg\:text-],[class*=xl\:text-])){font-size:12px}:where([class~="text-[10px]"],[class~="text-[11px]"]):not(:-moz-any([class*=md\:text-],[class*=lg\:text-],[class*=xl\:text-])){font-size:12px}:where([class~="text-[10px]"],[class~="text-[11px]"]):not(:is([class*=md\:text-],[class*=lg\:text-],[class*=xl\:text-])){font-size:12px}}@media screen and (max-width:30rem){:where(.grid-cols-3,.grid-cols-4):has(>*>input[type=date]){grid-template-columns:minmax(0,1fr)}}}[data-hatch-unstick="1"]{position:static!important}[data-hatch-dialog-scroll="1"]{overflow-y:auto;max-height:calc(100dvh - 1rem)}:-webkit-any([role=dialog],[role=alertdialog],dialog).pb-safe{padding-bottom:max(var(--twsa-safe-area-inset-bottom,0px),1.25rem)}:-moz-any([role=dialog],[role=alertdialog],dialog).pb-safe{padding-bottom:max(var(--twsa-safe-area-inset-bottom,0px),1.25rem)}:is([role=dialog],[role=alertdialog],dialog).pb-safe{padding-bottom:max(var(--twsa-safe-area-inset-bottom,0px),1.25rem)}:-webkit-any([role=dialog],[role=alertdialog],dialog) .pb-safe{padding-bottom:max(var(--twsa-safe-area-inset-bottom,0px),1.25rem)}:-moz-any([role=dialog],[role=alertdialog],dialog) .pb-safe{padding-bottom:max(var(--twsa-safe-area-inset-bottom,0px),1.25rem)}:is([role=dialog],[role=alertdialog],dialog) .pb-safe{padding-bottom:max(var(--twsa-safe-area-inset-bottom,0px),1.25rem)}[data-hatch-table-scroll="1"]{overflow-x:auto;max-width:100%}[data-generated-space-root]{overflow:auto;position:fixed;scrollbar-width:none;inset:0}.hatch-space-root[data-hatch-space-root]{box-sizing:border-box;min-height:100%;padding-top:var(--header-height,0px);padding-bottom:max(var(--bottom-padding,0px),var(--twsa-safe-area-inset-bottom,0px));background:var(--bg,#f4f7fb);color:var(--text,#0f172a);min-height:100dvh}[data-hatch-one-screen]>:not([data-hatch-one-screen-fill]){flex-shrink:0}[data-hatch-one-screen].pb-safe,[data-hatch-one-screen] .pb-safe:not(:-webkit-any([class*=fixed],[class*=absolute],[style*=position],dialog,[popover],[class*=fixed] *,[class*=absolute] *,[style*=position] *,dialog *,[popover] *)){padding-bottom:0}[data-hatch-one-screen].pb-safe,[data-hatch-one-screen] .pb-safe:not(:-moz-any([class*=fixed],[class*=absolute],[style*=position],dialog,[popover],[class*=fixed] *,[class*=absolute] *,[style*=position] *,dialog *,[popover] *)){padding-bottom:0}[data-hatch-one-screen].pb-safe,[data-hatch-one-screen] .pb-safe:not(:is([class*=fixed],[class*=absolute],[style*=position],dialog,[popover],[class*=fixed] *,[class*=absolute] *,[style*=position] *,dialog *,[popover] *)){padding-bottom:0}[data-hatch-one-screen-fill] [data-hatch-one-screen]{max-height:100%}@media (prefers-color-scheme:dark){:root:not([data-hatch-host-theme][data-hatch-color-scheme=light]) .hatch-space-root[data-hatch-space-root]{background:var(--bg,#0c111b);color:var(--text,#e5eef9)}:root:not([data-hatch-host-theme][data-hatch-color-scheme=light]) .recharts-default-tooltip:-webkit-any([style*="background-color: rgb(255, 255, 255)"],[style*="background-color: #fff"],[style*="background-color: #ffffff"],[style*="background-color: white"]){background-color:var(--surface,#1a1a1a)!important;border-color:var(--border,#2d2d2d)!important;color:var(--text,#f0f0f0)!important}:root:not([data-hatch-host-theme][data-hatch-color-scheme=light]) .recharts-default-tooltip:-moz-any([style*="background-color: rgb(255, 255, 255)"],[style*="background-color: #fff"],[style*="background-color: #ffffff"],[style*="background-color: white"]){background-color:var(--surface,#1a1a1a)!important;border-color:var(--border,#2d2d2d)!important;color:var(--text,#f0f0f0)!important}:root:not([data-hatch-host-theme][data-hatch-color-scheme=light]) .recharts-default-tooltip:is([style*="background-color: rgb(255, 255, 255)"],[style*="background-color: #fff"],[style*="background-color: #ffffff"],[style*="background-color: white"]){background-color:var(--surface,#1a1a1a)!important;border-color:var(--border,#2d2d2d)!important;color:var(--text,#f0f0f0)!important}:root:not([data-hatch-host-theme][data-hatch-color-scheme=light]) :where(.recharts-tooltip-item,.recharts-tooltip-label){color:var(--foreground,var(--text,#f0f0f0))!important}}:root[data-hatch-host-theme][data-hatch-color-scheme=dark] .hatch-space-root[data-hatch-space-root]{background:var(--bg,#0c111b);color:var(--text,#e5eef9)}:root[data-hatch-host-theme][data-hatch-color-scheme=dark] .recharts-default-tooltip:-webkit-any([style*="background-color: rgb(255, 255, 255)"],[style*="background-color: #fff"],[style*="background-color: #ffffff"],[style*="background-color: white"]){background-color:var(--surface,#1a1a1a)!important;border-color:var(--border,#2d2d2d)!important;color:var(--text,#f0f0f0)!important}:root[data-hatch-host-theme][data-hatch-color-scheme=dark] .recharts-default-tooltip:-moz-any([style*="background-color: rgb(255, 255, 255)"],[style*="background-color: #fff"],[style*="background-color: #ffffff"],[style*="background-color: white"]){background-color:var(--surface,#1a1a1a)!important;border-color:var(--border,#2d2d2d)!important;color:var(--text,#f0f0f0)!important}:root[data-hatch-host-theme][data-hatch-color-scheme=dark] .recharts-default-tooltip:is([style*="background-color: rgb(255, 255, 255)"],[style*="background-color: #fff"],[style*="background-color: #ffffff"],[style*="background-color: white"]){background-color:var(--surface,#1a1a1a)!important;border-color:var(--border,#2d2d2d)!important;color:var(--text,#f0f0f0)!important}:root[data-hatch-host-theme][data-hatch-color-scheme=dark] :where(.recharts-tooltip-item,.recharts-tooltip-label){color:var(--foreground,var(--text,#f0f0f0))!important}[data-generated-space-root]::-webkit-scrollbar{display:none}/*! tailwindcss v4.0.9 | MIT License | https://tailwindcss.com */@layer theme,base,components,utilities;@layer theme{:root,:host{--font-sans:"Archivo",system-ui,sans-serif;--font-mono:"JetBrains Mono",ui-monospace,monospace;--color-red-300:oklch(80.8% .114 19.571);--color-black:#000;--color-white:#fff;--spacing:.25rem;--container-3xl:48rem;--text-xs:12px;--text-xs--line-height:16px;--text-sm:14px;--text-sm--line-height:20px;--text-base:16px;--text-base--line-height:24px;--text-lg:18px;--text-lg--line-height:28px;--text-xl:20px;--text-xl--line-height:28px;--text-2xl:24px;--text-2xl--line-height:32px;--text-3xl:30px;--text-3xl--line-height:36px;--text-4xl:36px;--text-4xl--line-height:40px;--font-weight-semibold:600;--font-weight-bold:700;--font-weight-extrabold:800;--tracking-wide:.025em;--tracking-widest:.1em;--leading-tight:1.25;--leading-relaxed:1.625;--radius-md:.375rem;--radius-lg:.5rem;--radius-xl:.75rem;--default-transition-duration:.15s;--default-transition-timing-function:cubic-bezier(.4,0,.2,1)}}@layer base{*,:after,:before{box-sizing:border-box;border:0 solid;margin:0;padding:0}::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}::-webkit-file-upload-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}html,:host{-webkit-text-size-adjust:100%;tab-size:4;font-feature-settings:initial;font-variation-settings:initial;-webkit-tap-highlight-color:transparent;font-family:Archivo,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;line-height:1.5}hr{color:inherit;border-top-width:1px;height:0}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-feature-settings:initial;font-variation-settings:initial;font-family:JetBrains Mono,ui-monospace,monospace;font-size:1em}small{font-size:80%}sub,sup{position:relative;vertical-align:baseline;font-size:75%;line-height:0}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}:-moz-focusring{outline:auto}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,svg,video,canvas,audio,iframe,embed,object{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}button,input,select,optgroup,textarea{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}::-webkit-file-upload-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}:where(select:-webkit-any([multiple],[size])) optgroup{font-weight:bolder}:where(select:-moz-any([multiple],[size])) optgroup{font-weight:bolder}:where(select:is([multiple],[size])) optgroup{font-weight:bolder}:where(select:-webkit-any([multiple],[size])) optgroup option{padding-inline-start:20px}:where(select:-moz-any([multiple],[size])) optgroup option{padding-inline-start:20px}:where(select:is([multiple],[size])) optgroup option{padding-inline-start:20px}::-webkit-file-upload-button{margin-inline-end:4px}::file-selector-button{margin-inline-end:4px}::placeholder{opacity:1}@supports ( not (-webkit-appearance: -apple-pay-button)) or (contain-intrinsic-size: 1px){::placeholder{color:color-mix(in oklab,currentcolor 50%,transparent)}}textarea{resize:vertical}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-date-and-time-value{text-align:inherit;min-height:1lh}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-datetime-edit{padding-block-start:0;padding-block-end:0}::-webkit-datetime-edit-year-field{padding-block-start:0;padding-block-end:0}::-webkit-datetime-edit-month-field{padding-block-start:0;padding-block-end:0}::-webkit-datetime-edit-day-field{padding-block-start:0;padding-block-end:0}::-webkit-datetime-edit-hour-field{padding-block-start:0;padding-block-end:0}::-webkit-datetime-edit-minute-field{padding-block-start:0;padding-block-end:0}::-webkit-datetime-edit-second-field{padding-block-start:0;padding-block-end:0}::-webkit-datetime-edit-millisecond-field{padding-block-start:0;padding-block-end:0}::-webkit-datetime-edit-meridiem-field{padding-block-start:0;padding-block-end:0}::-webkit-calendar-picker-indicator{line-height:1}:-moz-ui-invalid{box-shadow:none}button{appearance:button}input:where([type=button],[type=reset],[type=submit]){appearance:button}::-webkit-file-upload-button{appearance:button}::file-selector-button{appearance:button}::-webkit-inner-spin-button{height:auto}::-webkit-outer-spin-button{height:auto}[hidden]:where(:not([hidden=until-found])){display:none!important}}@layer utilities{.pointer-events-none{pointer-events:none}.\!visible{visibility:visible!important}.visible{visibility:visible}.absolute{position:absolute}.fixed{position:fixed}.relative{position:relative}.static{position:static}.sticky{position:sticky}.inset-0{inset:calc(var(--spacing)*0)}.top-1\/2{top:50%}.left-3{left:calc(var(--spacing)*3)}.\!container{width:100%!important}@media (min-width:40rem){.\!container{max-width:40rem!important}}@media (min-width:48rem){.\!container{max-width:48rem!important}}@media (min-width:64rem){.\!container{max-width:64rem!important}}@media (min-width:80rem){.\!container{max-width:80rem!important}}@media (min-width:96rem){.\!container{max-width:96rem!important}}.container{width:100%}@media (min-width:40rem){.container{max-width:40rem}}@media (min-width:48rem){.container{max-width:48rem}}@media (min-width:64rem){.container{max-width:64rem}}@media (min-width:80rem){.container{max-width:80rem}}@media (min-width:96rem){.container{max-width:96rem}}.mx-auto{margin-inline-start:auto;margin-inline-end:auto}.mt-0\.5{margin-top:calc(var(--spacing)*.5)}.mt-1{margin-top:calc(var(--spacing)*1)}.mt-1\.5{margin-top:calc(var(--spacing)*1.5)}.mt-2{margin-top:calc(var(--spacing)*2)}.mt-3{margin-top:calc(var(--spacing)*3)}.mt-4{margin-top:calc(var(--spacing)*4)}.mt-6{margin-top:calc(var(--spacing)*6)}.mt-8{margin-top:calc(var(--spacing)*8)}.mt-10{margin-top:calc(var(--spacing)*10)}.mt-12{margin-top:calc(var(--spacing)*12)}.mb-2{margin-bottom:calc(var(--spacing)*2)}.ml-2{margin-left:calc(var(--spacing)*2)}.ml-auto{margin-left:auto}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.\!table{display:table!important}.block{display:block}.flex{display:flex}.hidden{display:none}.inline{display:inline}.inline-flex{display:inline-flex}.table{display:table}.h-1\.5{height:calc(var(--spacing)*1.5)}.h-5{height:calc(var(--spacing)*5)}.h-10{height:calc(var(--spacing)*10)}.h-11{height:calc(var(--spacing)*11)}.h-24{height:calc(var(--spacing)*24)}.h-44{height:calc(var(--spacing)*44)}.h-full{height:100%}.min-h-screen{min-height:100vh}.w-5{width:calc(var(--spacing)*5)}.w-10{width:calc(var(--spacing)*10)}.w-11{width:calc(var(--spacing)*11)}.w-24{width:calc(var(--spacing)*24)}.w-full{width:100%}.max-w-3xl{max-width:var(--container-3xl)}.max-w-prose{max-width:65ch}.min-w-0{min-width:calc(var(--spacing)*0)}.flex-1{flex:1}.shrink{flex-shrink:1}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:calc(calc(1/2*100%)*-1);translate:var(--tw-translate-x)var(--tw-translate-y)}.-rotate-90{rotate:-90deg}.transform{transform:var(--tw-rotate-x)var(--tw-rotate-y)var(--tw-rotate-z)var(--tw-skew-x)var(--tw-skew-y)}.resize{resize:both}.resize-none{resize:none}.list-disc{list-style-type:disc}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-baseline{align-items:baseline}.items-center{align-items: center}.items-start{align-items: flex-start}.justify-between{justify-content:space-between}.justify-center{justify-content:center}.gap-0\.5{gap:calc(var(--spacing)*.5)}.gap-1{gap:calc(var(--spacing)*1)}.gap-1\.5{gap:calc(var(--spacing)*1.5)}.gap-2{gap:calc(var(--spacing)*2)}.gap-2\.5{gap:calc(var(--spacing)*2.5)}.gap-3{gap:calc(var(--spacing)*3)}.gap-4{gap:calc(var(--spacing)*4)}.gap-5{gap:calc(var(--spacing)*5)}.gap-10{gap:calc(var(--spacing)*10)}.gap-x-4{column-gap:calc(var(--spacing)*4)}.gap-y-1{row-gap:calc(var(--spacing)*1)}.gap-y-2{row-gap:calc(var(--spacing)*2)}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.rounded-\[var\(--radius\)\]{border-radius:var(--radius)}.rounded-full{border-radius:3.40282e38px}.rounded-lg{border-radius:var(--radius-lg)}.rounded-md{border-radius:var(--radius-md)}.rounded-xl{border-radius:var(--radius-xl)}.border{border-style:var(--tw-border-style);border-width:1px}.border-2{border-style:var(--tw-border-style);border-width:2px}.border-t{border-top-style:var(--tw-border-style);border-top-width:1px}.border-\[var\(--border\)\]{border-color:var(--border)}.border-\[var\(--text\)\]{border-color:var(--text)}.border-white\/10{border-color:color-mix(in oklab,var(--color-white)10%,transparent)}.bg-\[var\(--accent\)\]{background-color:var(--accent)}.bg-\[var\(--bg\)\]{background-color:var(--bg)}.bg-\[var\(--editor-bg\)\]{background-color:var(--editor-bg)}.bg-\[var\(--err\)\]{background-color:var(--err)}.bg-\[var\(--err-bg\)\]{background-color:var(--err-bg)}.bg-\[var\(--ok\)\]{background-color:var(--ok)}.bg-\[var\(--ok-bg\)\]{background-color:var(--ok-bg)}.bg-\[var\(--surface\)\]{background-color:var(--surface)}.bg-\[var\(--surface-alt\)\]{background-color:var(--surface-alt)}.bg-\[var\(--text\)\]{background-color:var(--text)}.bg-transparent{background-color:#0000}.bg-white{background-color:var(--color-white)}.p-3\.5{padding:calc(var(--spacing)*3.5)}.p-4{padding:calc(var(--spacing)*4)}.px-1\.5{padding-inline:calc(var(--spacing)*1.5)}.px-2{padding-inline:calc(var(--spacing)*2)}.px-3{padding-inline:calc(var(--spacing)*3)}.px-3\.5{padding-inline:calc(var(--spacing)*3.5)}.px-4{padding-inline:calc(var(--spacing)*4)}.px-5{padding-inline:calc(var(--spacing)*5)}.px-6{padding-inline:calc(var(--spacing)*6)}.py-0\.5{padding-block:calc(var(--spacing)*.5)}.py-1{padding-block:calc(var(--spacing)*1)}.py-1\.5{padding-block:calc(var(--spacing)*1.5)}.py-2{padding-block:calc(var(--spacing)*2)}.py-2\.5{padding-block:calc(var(--spacing)*2.5)}.py-3{padding-block:calc(var(--spacing)*3)}.py-4{padding-block:calc(var(--spacing)*4)}.py-24{padding-block:calc(var(--spacing)*24)}.pt-3{padding-top:calc(var(--spacing)*3)}.pt-5{padding-top:calc(var(--spacing)*5)}.pt-6{padding-top:calc(var(--spacing)*6)}.pt-8{padding-top:calc(var(--spacing)*8)}.pr-2{padding-right:calc(var(--spacing)*2)}.pr-4{padding-right:calc(var(--spacing)*4)}.pb-4{padding-bottom:calc(var(--spacing)*4)}.pb-16{padding-bottom:calc(var(--spacing)*16)}.pb-safe{padding-bottom:var(--twsa-safe-area-inset-bottom)}.pl-4{padding-left:calc(var(--spacing)*4)}.pl-6{padding-left:calc(var(--spacing)*6)}.pl-7{padding-left:calc(var(--spacing)*7)}.pl-9{padding-left:calc(var(--spacing)*9)}.text-center{text-align:center}.text-left{text-align:left}.text-right{text-align:right}.font-mono{font-family:var(--font-mono)}.text-2xl{font-size:var(--text-2xl);line-height:var(--tw-leading,var(--text-2xl--line-height))}.text-3xl{font-size:var(--text-3xl);line-height:var(--tw-leading,var(--text-3xl--line-height))}.text-base{font-size:var(--text-base);line-height:var(--tw-leading,var(--text-base--line-height))}.text-lg{font-size:var(--text-lg);line-height:var(--tw-leading,var(--text-lg--line-height))}.text-sm{font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height))}.text-xl{font-size:var(--text-xl);line-height:var(--tw-leading,var(--text-xl--line-height))}.text-xs{font-size:var(--text-xs);line-height:var(--tw-leading,var(--text-xs--line-height))}.text-\[0\.85em\]{font-size:.85em}.text-\[11px\]{font-size:11px}.leading-\[22px\]{--tw-leading:22px;line-height:22px}.leading-relaxed{--tw-leading:var(--leading-relaxed);line-height:var(--leading-relaxed)}.leading-tight{--tw-leading:var(--leading-tight);line-height:var(--leading-tight)}.font-bold{--tw-font-weight:var(--font-weight-bold);font-weight:var(--font-weight-bold)}.font-extrabold{--tw-font-weight:var(--font-weight-extrabold);font-weight:var(--font-weight-extrabold)}.font-semibold{--tw-font-weight:var(--font-weight-semibold);font-weight:var(--font-weight-semibold)}.tracking-wide{--tw-tracking:var(--tracking-wide);letter-spacing:var(--tracking-wide)}.tracking-widest{--tw-tracking:var(--tracking-widest);letter-spacing:var(--tracking-widest)}.whitespace-pre{white-space:pre}.whitespace-pre-wrap{white-space:pre-wrap}.text-\[var\(--accent\)\]{color:var(--accent)}.text-\[var\(--accent-ink\)\]{color:var(--accent-ink)}.text-\[var\(--dim\)\]{color:var(--dim)}.text-\[var\(--editor-dim\)\]{color:var(--editor-dim)}.text-\[var\(--editor-text\)\]{color:var(--editor-text)}.text-\[var\(--err\)\]{color:var(--err)}.text-\[var\(--ok\)\]{color:var(--ok)}.text-\[var\(--on-accent\)\]{color:var(--on-accent)}.text-\[var\(--text\)\]{color:var(--text)}.text-red-300{color:var(--color-red-300)}.text-white{color:var(--color-white)}.uppercase{text-transform:uppercase}.caret-\[var\(--accent\)\]{caret-color:var(--accent)}.shadow-sm{--tw-shadow:0 1px 3px 0 var(--tw-shadow-color,#0000001a),0 1px 2px -1px var(--tw-shadow-color,#0000001a);box-shadow:var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}.ring-1{--tw-ring-shadow:var(--tw-ring-inset,)0 0 0 calc(1px + var(--tw-ring-offset-width))var(--tw-ring-color,currentColor);box-shadow:var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}.ring-\[var\(--text\)\]{--tw-ring-color:var(--text)}.ring-black\/20{--tw-ring-color:color-mix(in oklab,var(--color-black)20%,transparent)}.blur{--tw-blur:blur(8px);filter:var(--tw-blur,)var(--tw-brightness,)var(--tw-contrast,)var(--tw-grayscale,)var(--tw-hue-rotate,)var(--tw-invert,)var(--tw-saturate,)var(--tw-sepia,)var(--tw-drop-shadow,)}.filter{filter:var(--tw-blur,)var(--tw-brightness,)var(--tw-contrast,)var(--tw-grayscale,)var(--tw-hue-rotate,)var(--tw-invert,)var(--tw-saturate,)var(--tw-sepia,)var(--tw-drop-shadow,)}.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur,)var(--tw-backdrop-brightness,)var(--tw-backdrop-contrast,)var(--tw-backdrop-grayscale,)var(--tw-backdrop-hue-rotate,)var(--tw-backdrop-invert,)var(--tw-backdrop-opacity,)var(--tw-backdrop-saturate,)var(--tw-backdrop-sepia,);backdrop-filter:var(--tw-backdrop-blur,)var(--tw-backdrop-brightness,)var(--tw-backdrop-contrast,)var(--tw-backdrop-grayscale,)var(--tw-backdrop-hue-rotate,)var(--tw-backdrop-invert,)var(--tw-backdrop-opacity,)var(--tw-backdrop-saturate,)var(--tw-backdrop-sepia,)}.transition{transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to,opacity,box-shadow,transform,translate,scale,rotate,filter,-webkit-backdrop-filter,backdrop-filter;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.transition-all{transition-property:all;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.transition-colors{transition-property:color,background-color,border-color,outline-color,text-decoration-color,fill,stroke,--tw-gradient-from,--tw-gradient-via,--tw-gradient-to;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.transition-transform{transition-property:transform,translate,scale,rotate;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.duration-500{--tw-duration:.5s;transition-duration:.5s}.safe{--twsa-safe-area-inset-top:env(safe-area-inset-top);--twsa-safe-area-inset-right:env(safe-area-inset-right);--twsa-safe-area-inset-bottom:env(safe-area-inset-bottom);--twsa-safe-area-inset-left:env(safe-area-inset-left)}.outline-none{--tw-outline-style:none;outline-style:none}.select-none{-webkit-user-select:none;user-select:none}@media (hover:hover){.group-hover\:translate-x-0\.5:is(:where(.group):hover *){--tw-translate-x:calc(var(--spacing)*.5);translate:var(--tw-translate-x)var(--tw-translate-y)}}.placeholder\:text-\[var\(--dim\)\]::placeholder{color:var(--dim)}.focus-within\:ring-2:focus-within{--tw-ring-shadow:var(--tw-ring-inset,)0 0 0 calc(2px + var(--tw-ring-offset-width))var(--tw-ring-color,currentColor);box-shadow:var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}.focus-within\:ring-\[var\(--accent\)\]:focus-within{--tw-ring-color:var(--accent)}@media (hover:hover){.hover\:border-\[var\(--accent-ink\)\]:hover{border-color:var(--accent-ink)}}.focus\:border-\[var\(--accent-ink\)\]:focus{border-color:var(--accent-ink)}.active\:scale-95:active{--tw-scale-x:95%;--tw-scale-y:95%;--tw-scale-z:95%;scale:var(--tw-scale-x)var(--tw-scale-y)}.disabled\:opacity-50:disabled{opacity:.5}@media (min-width:40rem){.sm\:inline{display:inline}}@media (min-width:40rem){.sm\:h-28{height:calc(var(--spacing)*28)}}@media (min-width:40rem){.sm\:w-28{width:calc(var(--spacing)*28)}}@media (min-width:40rem){.sm\:w-64{width:calc(var(--spacing)*64)}}@media (min-width:40rem){.sm\:gap-8{gap:calc(var(--spacing)*8)}}@media (min-width:40rem){.sm\:p-5{padding:calc(var(--spacing)*5)}}@media (min-width:40rem){.sm\:px-6{padding-inline:calc(var(--spacing)*6)}}@media (min-width:40rem){.sm\:pt-12{padding-top:calc(var(--spacing)*12)}}@media (min-width:40rem){.sm\:text-2xl{font-size:var(--text-2xl);line-height:var(--tw-leading,var(--text-2xl--line-height))}}@media (min-width:40rem){.sm\:text-4xl{font-size:var(--text-4xl);line-height:var(--tw-leading,var(--text-4xl--line-height))}}@media (min-width:40rem){.sm\:text-base{font-size:var(--text-base);line-height:var(--tw-leading,var(--text-base--line-height))}}@media (min-width:40rem){.sm\:text-lg{font-size:var(--text-lg);line-height:var(--tw-leading,var(--text-lg--line-height))}}}:root{--twsa-safe-area-inset-top:env(safe-area-inset-top);--twsa-safe-area-inset-right:env(safe-area-inset-right);--twsa-safe-area-inset-bottom:env(safe-area-inset-bottom);--twsa-safe-area-inset-left:env(safe-area-inset-left);--buncss-light:initial;--buncss-dark: ;--buncss-light:initial;--buncss-dark: ;color-scheme:light dark;--bg:#fbfbf8;--surface:#fff;--surface-alt:#f1f1ea;--text:#171713;--dim:#5d5d54;--border:#e3e3d8;--accent:#f7df1e;--on-accent:#171713;--accent-ink:#8a7a00;--ok:#1e9e5a;--ok-bg:#e5f6ec;--err:#c93a3a;--err-bg:#fdecec;--editor-bg:#171713;--editor-text:#f2f2e9;--editor-dim:#8b8b7d;--radius:14px;--space-surface:var(--surface);--space-surface-alt:var(--surface-alt);--space-muted:var(--dim);--space-border:var(--border);--space-accent:var(--accent)}@media (prefers-color-scheme:dark){:root{--buncss-light: ;--buncss-dark:initial;--buncss-light: ;--buncss-dark:initial;--bg:#121210;--surface:#1c1c19;--surface-alt:#26261f;--text:#f2f2e9;--dim:#a3a398;--border:#33332a;--accent:#f7df1e;--on-accent:#171713;--accent-ink:#f7df1e;--ok:#3ecf7f;--ok-bg:#14301f;--err:#ff7a7a;--err-bg:#3a1a1a;--editor-bg:#0c0c0a;--editor-text:#f2f2e9;--editor-dim:#77776a}}body{font-family:var(--font-sans)}@layer base{button,[role=button],select,summary,input:not(:-webkit-any([type=checkbox],[type=radio])){min-height:2rem}button,[role=button],select,summary,input:not(:-moz-any([type=checkbox],[type=radio])){min-height:2rem}button,[role=button],select,summary,input:not(:is([type=checkbox],[type=radio])){min-height:2rem}}@property --tw-translate-x{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-y{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-z{syntax:"*";inherits:false;initial-value:0}@property --tw-rotate-x{syntax:"*";inherits:false;initial-value:rotateX(0)}@property --tw-rotate-y{syntax:"*";inherits:false;initial-value:rotateY(0)}@property --tw-rotate-z{syntax:"*";inherits:false;initial-value:rotateZ(0)}@property --tw-skew-x{syntax:"*";inherits:false;initial-value:skewX(0)}@property --tw-skew-y{syntax:"*";inherits:false;initial-value:skewY(0)}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-leading{syntax:"*";inherits:false}@property --tw-font-weight{syntax:"*";inherits:false}@property --tw-tracking{syntax:"*";inherits:false}@property --tw-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-shadow-color{syntax:"*";inherits:false}@property --tw-inset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-shadow-color{syntax:"*";inherits:false}@property --tw-ring-color{syntax:"*";inherits:false}@property --tw-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-ring-color{syntax:"*";inherits:false}@property --tw-inset-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-ring-inset{syntax:"*";inherits:false}@property --tw-ring-offset-width{syntax:"<length>";inherits:false;initial-value:0}@property --tw-ring-offset-color{syntax:"*";inherits:false;initial-value:#fff}@property --tw-ring-offset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-blur{syntax:"*";inherits:false}@property --tw-brightness{syntax:"*";inherits:false}@property --tw-contrast{syntax:"*";inherits:false}@property --tw-grayscale{syntax:"*";inherits:false}@property --tw-hue-rotate{syntax:"*";inherits:false}@property --tw-invert{syntax:"*";inherits:false}@property --tw-opacity{syntax:"*";inherits:false}@property --tw-saturate{syntax:"*";inherits:false}@property --tw-sepia{syntax:"*";inherits:false}@property --tw-drop-shadow{syntax:"*";inherits:false}@property --tw-backdrop-blur{syntax:"*";inherits:false}@property --tw-backdrop-brightness{syntax:"*";inherits:false}@property --tw-backdrop-contrast{syntax:"*";inherits:false}@property --tw-backdrop-grayscale{syntax:"*";inherits:false}@property --tw-backdrop-hue-rotate{syntax:"*";inherits:false}@property --tw-backdrop-invert{syntax:"*";inherits:false}@property --tw-backdrop-opacity{syntax:"*";inherits:false}@property --tw-backdrop-saturate{syntax:"*";inherits:false}@property --tw-backdrop-sepia{syntax:"*";inherits:false}@property --tw-duration{syntax:"*";inherits:false}@property --tw-scale-x{syntax:"*";inherits:false;initial-value:1}@property --tw-scale-y{syntax:"*";inherits:false;initial-value:1}@property --tw-scale-z{syntax:"*";inherits:false;initial-value:1}
@@ -7437,6 +7441,1050 @@ window.addEventListener("message", async function (event) {
   setInterval(refreshChrome, 60000);
 })();
 
+</script>
+<script>
+/* Pacote 3 — Produto + acabamento: PWA, certificado, compartilhar/exportar,
+   flashcards/glossário e acessibilidade (camada aditiva; pacotes 1 e 2 e IDs preservados) */
+(function () {
+  "use strict";
+  var CATALOG = {"chapters":[{"id":"variaveis","title":"Variáveis e tipos de dados","level":"Fundamentos","expected":10},{"id":"funcoes","title":"Funções","level":"Fundamentos","expected":9},{"id":"condicionais","title":"Operadores e condicionais","level":"Fundamentos","expected":7},{"id":"loops","title":"Laços de repetição","level":"Fundamentos","expected":7},{"id":"arrays","title":"Arrays e seus métodos","level":"Fundamentos","expected":7},{"id":"objetos","title":"Objetos","level":"Fundamentos","expected":5},{"id":"strings-moderno","title":"Strings e sintaxe moderna","level":"Fundamentos","expected":6},{"id":"assincrono","title":"JavaScript assíncrono","level":"Fundamentos","expected":7},{"id":"escopo-closures","title":"Escopo, closures e callbacks","level":"Intermediário","expected":9},{"id":"manipulacao-dados","title":"Manipulação de dados no mundo real","level":"Intermediário","expected":6},{"id":"classes","title":"Classes e orientação a objetos","level":"Intermediário","expected":8},{"id":"estruturas-dia-a-dia","title":"Map, Set, JSON e datas","level":"Intermediário","expected":6},{"id":"dom-eventos","title":"DOM e eventos: JavaScript na página","level":"Intermediário","expected":13},{"id":"async-avancado","title":"Assíncrono avançado e APIs","level":"Intermediário","expected":7},{"id":"funcional","title":"Programação funcional","level":"Avançado","expected":5},{"id":"regex","title":"Expressões regulares","level":"Avançado","expected":9},{"id":"modulos","title":"Módulos: organizando programas grandes","level":"Avançado","expected":4},{"id":"como-funciona","title":"Como o JavaScript funciona por dentro","level":"Avançado","expected":8},{"id":"geradores","title":"Iteradores e geradores","level":"Avançado","expected":5},{"id":"algoritmos","title":"Algoritmos e estruturas de dados","level":"Avançado","expected":10},{"id":"projeto-linguagem","title":"Projeto: sua própria linguagem","level":"Avançado","expected":4},{"id":"projeto-plataforma","title":"Projeto: o jogo de plataforma","level":"Avançado","expected":5},{"id":"canvas-svg","title":"Desenhando com canvas e SVG","level":"Avançado","expected":5},{"id":"http-formularios","title":"HTTP e formulários","level":"Avançado","expected":5},{"id":"projeto-pixel-art","title":"Projeto: o editor de pixel art","level":"Avançado","expected":5},{"id":"node","title":"Node.js: JavaScript fora do navegador","level":"Avançado","expected":5},{"id":"projeto-troca-habilidades","title":"Projeto: o site de troca de habilidades","level":"Avançado","expected":5},{"id":"projeto-final","title":"Projeto final: um sistema completo","level":"Projeto final","expected":5},{"id":"metaprogramacao","title":"Metaprogramação: Proxy, Reflect e Symbol","level":"Ultra avançado","expected":5},{"id":"concorrencia-producao","title":"Concorrência de produção","level":"Ultra avançado","expected":5},{"id":"estruturas-avancadas","title":"Estruturas de dados avançadas","level":"Ultra avançado","expected":5},{"id":"parsers-estado","title":"Parsers e máquinas de estado","level":"Ultra avançado","expected":5},{"id":"reatividade-arquitetura","title":"Reatividade e arquitetura","level":"Ultra avançado","expected":5},{"id":"performance-imutabilidade","title":"Performance, memória e imutabilidade","level":"Ultra avançado","expected":5},{"id":"typescript","title":"TypeScript: JavaScript com tipos","level":"Avançado","expected":6},{"id":"testes-automatizados","title":"Testes automatizados: Vitest e Jest na prática","level":"Avançado","expected":6},{"id":"web-apis-seguranca","title":"Web APIs, segurança e acessibilidade","level":"Avançado","expected":6}],"exercises":[{"id":"variaveis-4","title":"Do formulário para o cálculo","chapter":"variaveis","difficulty":"médio"},{"id":"funcoes-4","title":"Compondo funções","chapter":"funcoes","difficulty":"médio"},{"id":"condicionais-4","title":"Dia da semana com switch","chapter":"condicionais","difficulty":"médio"},{"id":"loops-4","title":"Somando só os pares","chapter":"loops","difficulty":"médio"},{"id":"arrays-4","title":"Ordenando sem bagunçar o original","chapter":"arrays","difficulty":"médio"},{"id":"objetos-4","title":"Somando os valores de um objeto","chapter":"objetos","difficulty":"médio"},{"id":"strings-4","title":"Acessando dados que podem não existir","chapter":"strings-moderno","difficulty":"médio"},{"id":"assincrono-4","title":"Tratando o erro da busca","chapter":"assincrono","difficulty":"médio"},{"id":"closures-1","title":"Contador com memória","chapter":"escopo-closures","difficulty":"médio"},{"id":"closures-2","title":"Fábrica de multiplicadores","chapter":"escopo-closures","difficulty":"médio"},{"id":"closures-3","title":"Seu próprio map","chapter":"escopo-closures","difficulty":"médio"},{"id":"closures-4","title":"Fibonacci recursivo","chapter":"escopo-closures","difficulty":"difícil"},{"id":"closures-limitador","title":"Limitador com memória","chapter":"escopo-closures","difficulty":"médio"},{"id":"pilha-ordem","title":"Quem espera quem na pilha","chapter":"escopo-closures","difficulty":"médio"},{"id":"recursao-caminho","title":"Encontrando um caminho","chapter":"escopo-closures","difficulty":"difícil"},{"id":"closures-laco","title":"Seu próprio laço","chapter":"escopo-closures","difficulty":"médio"},{"id":"dados-1","title":"Total das vendas aprovadas","chapter":"manipulacao-dados","difficulty":"médio"},{"id":"dados-2","title":"Agrupando por categoria","chapter":"manipulacao-dados","difficulty":"difícil"},{"id":"dados-3","title":"Top alunos da turma","chapter":"manipulacao-dados","difficulty":"médio"},{"id":"dados-4","title":"Atualizando um preço sem mutar","chapter":"manipulacao-dados","difficulty":"médio"},{"id":"dados-correlacao","title":"Da tabela de frequências à correlação","chapter":"manipulacao-dados","difficulty":"difícil"},{"id":"dados-direcao","title":"A direção de escrita dominante","chapter":"manipulacao-dados","difficulty":"difícil"},{"id":"classes-1","title":"Conta bancária","chapter":"classes","difficulty":"médio"},{"id":"classes-2","title":"Gerente herda de funcionário","chapter":"classes","difficulty":"médio"},{"id":"classes-3","title":"Retângulo com getter e fábrica","chapter":"classes","difficulty":"médio"},{"id":"classes-vetor","title":"Um tipo vetor","chapter":"classes","difficulty":"médio"},{"id":"classes-conjunto","title":"Um conjunto feito à mão","chapter":"classes","difficulty":"médio"},{"id":"classes-conjunto-iteravel","title":"Conjunto iterável","chapter":"classes","difficulty":"difícil"},{"id":"classes-polimorfismo","title":"Formas que se descrevem","chapter":"classes","difficulty":"médio"},{"id":"estruturas-1","title":"Contando palavras com Map","chapter":"estruturas-dia-a-dia","difficulty":"médio"},{"id":"estruturas-2","title":"Interseção de listas","chapter":"estruturas-dia-a-dia","difficulty":"médio"},{"id":"estruturas-3","title":"Cópia profunda com JSON","chapter":"estruturas-dia-a-dia","difficulty":"médio"},{"id":"estruturas-4","title":"Dias entre duas datas","chapter":"estruturas-dia-a-dia","difficulty":"médio"},{"id":"estruturas-mapa-seguro","title":"Contando palavras sem cair na armadilha","chapter":"estruturas-dia-a-dia","difficulty":"médio"},{"id":"dom-1","title":"Mudando título e destaque","chapter":"dom-eventos","difficulty":"fácil"},{"id":"dom-2","title":"Contador de cliques","chapter":"dom-eventos","difficulty":"médio"},{"id":"dom-3","title":"Adicionando itens à lista","chapter":"dom-eventos","difficulty":"médio"},{"id":"dom-4","title":"Saudação a partir do formulário","chapter":"dom-eventos","difficulty":"médio"},{"id":"dom-5","title":"Dissecando uma URL","chapter":"dom-eventos","difficulty":"médio"},{"id":"dom-6","title":"Tabela a partir dos dados","chapter":"dom-eventos","difficulty":"médio"},{"id":"dom-7","title":"Buscando elementos pela tag, na mão","chapter":"dom-eventos","difficulty":"médio"},{"id":"dom-8","title":"Órbita dupla: sol e lua","chapter":"dom-eventos","difficulty":"médio"},{"id":"dom-9","title":"Abas com um ouvinte só","chapter":"dom-eventos","difficulty":"médio"},{"id":"dom-10","title":"Termômetro controlado pelas setas","chapter":"dom-eventos","difficulty":"médio"},{"id":"dom-11","title":"Busca com debounce","chapter":"dom-eventos","difficulty":"difícil"},{"id":"dom-12","title":"Rastro do ponteiro","chapter":"dom-eventos","difficulty":"médio"},{"id":"async-avancado-1","title":"Buscando vários em paralelo","chapter":"async-avancado","difficulty":"médio"},{"id":"async-avancado-2","title":"Impondo um prazo com race","chapter":"async-avancado","difficulty":"difícil"},{"id":"async-avancado-3","title":"Tentando de novo: retry","chapter":"async-avancado","difficulty":"difícil"},{"id":"async-avancado-4","title":"Resumo com allSettled","chapter":"async-avancado","difficulty":"médio"},{"id":"async-avancado-5","title":"Movimento por hora do dia","chapter":"async-avancado","difficulty":"difícil"},{"id":"async-avancado-6","title":"Relatório sem perder linhas","chapter":"async-avancado","difficulty":"difícil"},{"id":"funcional-1","title":"Implementando o pipe","chapter":"funcional","difficulty":"difícil"},{"id":"funcional-2","title":"Currying na prática","chapter":"funcional","difficulty":"médio"},{"id":"funcional-3","title":"Memoizando uma função lenta","chapter":"funcional","difficulty":"difícil"},{"id":"funcional-conjunto-persistente","title":"Conjunto persistente","chapter":"funcional","difficulty":"difícil"},{"id":"regex-1","title":"Validando formato de e-mail","chapter":"regex","difficulty":"médio"},{"id":"regex-2","title":"Extraindo hashtags","chapter":"regex","difficulty":"médio"},{"id":"regex-3","title":"Formatando telefone com grupos","chapter":"regex","difficulty":"difícil"},{"id":"regex-4","title":"Extraindo a data da frase","chapter":"regex","difficulty":"médio"},{"id":"regex-5","title":"Procurando um termo qualquer","chapter":"regex","difficulty":"difícil"},{"id":"regex-6","title":"Reajustando preços no texto","chapter":"regex","difficulty":"médio"},{"id":"regex-7","title":"Extraindo falas entre aspas","chapter":"regex","difficulty":"médio"},{"id":"regex-8","title":"Lendo a configuração da loja","chapter":"regex","difficulty":"difícil"},{"id":"modulos-1","title":"Um módulo com estado privado","chapter":"modulos","difficulty":"médio"},{"id":"modulos-2","title":"Seu próprio require","chapter":"modulos","difficulty":"difícil"},{"id":"modulos-3","title":"Ordem de carregamento","chapter":"modulos","difficulty":"difícil"},{"id":"modulos-4","title":"Um bundler em miniatura","chapter":"modulos","difficulty":"difícil"},{"id":"interno-1","title":"Amarrando o this com bind","chapter":"como-funciona","difficulty":"difícil"},{"id":"interno-2","title":"Herdando via protótipo","chapter":"como-funciona","difficulty":"médio"},{"id":"interno-3","title":"Prevendo a ordem do event loop","chapter":"como-funciona","difficulty":"difícil"},{"id":"interno-testes","title":"Um mini executor de testes","chapter":"como-funciona","difficulty":"médio"},{"id":"interno-retry","title":"Tentando de novo, só no erro certo","chapter":"como-funciona","difficulty":"difícil"},{"id":"interno-finally","title":"O cofre que sempre fecha","chapter":"como-funciona","difficulty":"difícil"},{"id":"interno-assert","title":"Asserções que falham alto","chapter":"como-funciona","difficulty":"médio"},{"id":"geradores-1","title":"Gerador de intervalo","chapter":"geradores","difficulty":"médio"},{"id":"geradores-2","title":"Pegando os primeiros N","chapter":"geradores","difficulty":"difícil"},{"id":"geradores-3","title":"Objeto iterável à mão","chapter":"geradores","difficulty":"difícil"},{"id":"geradores-4","title":"Uma classe iterável","chapter":"geradores","difficulty":"médio"},{"id":"algoritmos-1","title":"Busca binária","chapter":"algoritmos","difficulty":"difícil"},{"id":"algoritmos-2","title":"Uma pilha de verdade","chapter":"algoritmos","difficulty":"médio"},{"id":"algoritmos-3","title":"Dois números que somam o alvo","chapter":"algoritmos","difficulty":"difícil"},{"id":"algoritmos-4","title":"Palíndromo com dois ponteiros","chapter":"algoritmos","difficulty":"médio"},{"id":"algoritmos-grafo","title":"Montando o grafo do bairro","chapter":"algoritmos","difficulty":"médio"},{"id":"algoritmos-estado","title":"O estado que não se altera","chapter":"algoritmos","difficulty":"difícil"},{"id":"algoritmos-rota","title":"Encontrando a rota mais curta","chapter":"algoritmos","difficulty":"difícil"},{"id":"algoritmos-compara","title":"Medindo robôs com justiça","chapter":"algoritmos","difficulty":"difícil"},{"id":"algoritmos-robo-eficiente","title":"Um robô mais esperto","chapter":"algoritmos","difficulty":"difícil"},{"id":"linguagem-1","title":"O parser da Ciranda","chapter":"projeto-linguagem","difficulty":"difícil"},{"id":"linguagem-2","title":"O avaliador e as formas especiais","chapter":"projeto-linguagem","difficulty":"difícil"},{"id":"linguagem-3","title":"Funções e closures na Ciranda","chapter":"projeto-linguagem","difficulty":"difícil"},{"id":"linguagem-4","title":"Listas e atribuição de verdade","chapter":"projeto-linguagem","difficulty":"difícil"},{"id":"plataforma-1","title":"Lendo o plano do nível","chapter":"projeto-plataforma","difficulty":"médio"},{"id":"plataforma-2","title":"O retângulo toca a grade?","chapter":"projeto-plataforma","difficulty":"médio"},{"id":"plataforma-3","title":"Gravidade, corrida e pulo","chapter":"projeto-plataforma","difficulty":"difícil"},{"id":"plataforma-4","title":"Atualizando o estado do jogo","chapter":"projeto-plataforma","difficulty":"difícil"},{"id":"plataforma-5","title":"O jogo jogável: Serra Estrelada","chapter":"projeto-plataforma","difficulty":"difícil"},{"id":"canvas-1","title":"Uma cena com formas","chapter":"canvas-svg","difficulty":"fácil"},{"id":"canvas-2","title":"Gráfico de barras com rótulos","chapter":"canvas-svg","difficulty":"médio"},{"id":"canvas-3","title":"Estrela e espiral","chapter":"canvas-svg","difficulty":"médio"},{"id":"canvas-4","title":"Espelhando com transformações","chapter":"canvas-svg","difficulty":"difícil"},{"id":"canvas-5","title":"A bola que quica: estado e desenho separados","chapter":"canvas-svg","difficulty":"médio"},{"id":"http-1","title":"Montando e lendo a query string","chapter":"http-formularios","difficulty":"médio"},{"id":"http-2","title":"fetch que trata erro de verdade","chapter":"http-formularios","difficulty":"médio"},{"id":"http-3","title":"Formulário sem recarregar a página","chapter":"http-formularios","difficulty":"médio"},{"id":"http-4","title":"Preferências que sobrevivem ao fechar a página","chapter":"http-formularios","difficulty":"médio"},{"id":"http-5","title":"Lendo o arquivo que a pessoa escolheu","chapter":"http-formularios","difficulty":"difícil"},{"id":"pixel-1","title":"A classe Imagem, imutável","chapter":"projeto-pixel-art","difficulty":"médio"},{"id":"pixel-2","title":"O balde de tinta","chapter":"projeto-pixel-art","difficulty":"difícil"},{"id":"pixel-3","title":"Ferramentas que geram pixels: retângulo e círculo","chapter":"projeto-pixel-art","difficulty":"médio"},{"id":"pixel-4","title":"Desfazer sem guardar cada pixel","chapter":"projeto-pixel-art","difficulty":"difícil"},{"id":"pixel-5","title":"O editor funcionando na prévia","chapter":"projeto-pixel-art","difficulty":"difícil"},{"id":"node-1","title":"Argumentos da linha de comando","chapter":"node","difficulty":"fácil"},{"id":"node-2","title":"Sistema de arquivos simulado","chapter":"node","difficulty":"médio"},{"id":"node-3","title":"O roteador de requisições","chapter":"node","difficulty":"médio"},{"id":"node-4","title":"Servidor de arquivos simulado, com segurança","chapter":"node","difficulty":"difícil"},{"id":"node-5","title":"Streams: juntando os pedaços","chapter":"node","difficulty":"difícil"},{"id":"saberes-1","title":"O servidor de palestras, simulado","chapter":"projeto-troca-habilidades","difficulty":"difícil"},{"id":"saberes-2","title":"Long polling em miniatura","chapter":"projeto-troca-habilidades","difficulty":"difícil"},{"id":"saberes-3","title":"O cliente: ações viram requisições","chapter":"projeto-troca-habilidades","difficulty":"médio"},{"id":"saberes-4","title":"Servidor que lembra: persistência em disco simulada","chapter":"projeto-troca-habilidades","difficulty":"difícil"},{"id":"saberes-5","title":"A página das palestras, funcionando","chapter":"projeto-troca-habilidades","difficulty":"difícil"},{"id":"projeto-1","title":"Carrinho de compras completo","chapter":"projeto-final","difficulty":"difícil"},{"id":"projeto-2","title":"Biblioteca com empréstimos","chapter":"projeto-final","difficulty":"difícil"},{"id":"projeto-3","title":"Relatório de vendas assíncrono","chapter":"projeto-final","difficulty":"difícil"},{"id":"projeto-4","title":"Validação de cadastro completa","chapter":"projeto-final","difficulty":"difícil"},{"id":"variaveis-especialista","title":"Desafio especialista: o conversor de entrada","chapter":"variaveis","difficulty":"especialista"},{"id":"funcoes-especialista","title":"Desafio especialista: a soma em parcelas","chapter":"funcoes","difficulty":"especialista"},{"id":"condicionais-especialista","title":"Desafio especialista: o motor de frete","chapter":"condicionais","difficulty":"especialista"},{"id":"loops-especialista","title":"Desafio especialista: o melhor período","chapter":"loops","difficulty":"especialista"},{"id":"arrays-especialista","title":"Desafio especialista: fundindo intervalos","chapter":"arrays","difficulty":"especialista"},{"id":"objetos-especialista","title":"Desafio especialista: o clone profundo","chapter":"objetos","difficulty":"especialista"},{"id":"strings-especialista","title":"Desafio especialista: o parser de CSV","chapter":"strings-moderno","difficulty":"especialista"},{"id":"assincrono-especialista","title":"Desafio especialista: seu próprio Promise.all","chapter":"assincrono","difficulty":"especialista"},{"id":"closures-especialista","title":"Desafio especialista: o emissor de eventos","chapter":"escopo-closures","difficulty":"especialista"},{"id":"dados-especialista","title":"Desafio especialista: o ranking de vendedores","chapter":"manipulacao-dados","difficulty":"especialista"},{"id":"classes-especialista","title":"Desafio especialista: a classe Dinheiro","chapter":"classes","difficulty":"especialista"},{"id":"estruturas-especialista","title":"Desafio especialista: o cache LRU","chapter":"estruturas-dia-a-dia","difficulty":"especialista"},{"id":"dom-especialista","title":"Desafio especialista: a lista de tarefas completa","chapter":"dom-eventos","difficulty":"especialista"},{"id":"async-avancado-especialista","title":"Desafio especialista: map com limite de concorrência","chapter":"async-avancado","difficulty":"especialista"},{"id":"funcional-especialista","title":"Desafio especialista: curry com placeholder","chapter":"funcional","difficulty":"especialista"},{"id":"regex-especialista","title":"Desafio especialista: o parser de atributos HTML","chapter":"regex","difficulty":"especialista"},{"id":"interno-especialista","title":"Desafio especialista: seu próprio bind","chapter":"como-funciona","difficulty":"especialista"},{"id":"geradores-especialista","title":"Desafio especialista: o pipeline preguiçoso","chapter":"geradores","difficulty":"especialista"},{"id":"algoritmos-especialista","title":"Desafio especialista: o caminho mais curto no labirinto","chapter":"algoritmos","difficulty":"especialista"},{"id":"projeto-especialista","title":"Desafio especialista: o avaliador de expressões","chapter":"projeto-final","difficulty":"especialista"},{"id":"ultra-meta-1","title":"Objeto validado por regras","chapter":"metaprogramacao","difficulty":"ultra"},{"id":"ultra-meta-2","title":"Observável profundo com caminhos","chapter":"metaprogramacao","difficulty":"ultra"},{"id":"ultra-meta-3","title":"Visão somente-leitura revogável","chapter":"metaprogramacao","difficulty":"ultra"},{"id":"ultra-meta-4","title":"Dinheiro imutável com protocolos","chapter":"metaprogramacao","difficulty":"ultra"},{"id":"ultra-meta-5","title":"Função monitorada com cache","chapter":"metaprogramacao","difficulty":"ultra"},{"id":"ultra-conc-1","title":"Fila prioritária pausável","chapter":"concorrencia-producao","difficulty":"ultra"},{"id":"ultra-conc-2","title":"Cancelamento cooperativo com timeout","chapter":"concorrencia-producao","difficulty":"ultra"},{"id":"ultra-conc-3","title":"Retry com backoff e jitter","chapter":"concorrencia-producao","difficulty":"ultra"},{"id":"ultra-conc-4","title":"Circuit breaker","chapter":"concorrencia-producao","difficulty":"ultra"},{"id":"ultra-conc-5","title":"Debounce completo: leading, trailing e maxWait","chapter":"concorrencia-producao","difficulty":"ultra"},{"id":"ultra-estruturas-1","title":"Heap com atualização e remoção","chapter":"estruturas-avancadas","difficulty":"ultra"},{"id":"ultra-estruturas-2","title":"Trie com remoção e poda","chapter":"estruturas-avancadas","difficulty":"ultra"},{"id":"ultra-estruturas-3","title":"Union-find completo","chapter":"estruturas-avancadas","difficulty":"ultra"},{"id":"ultra-estruturas-4","title":"Árvore de Fenwick com busca por soma","chapter":"estruturas-avancadas","difficulty":"ultra"},{"id":"ultra-estruturas-5","title":"Dijkstra com reconstrução de caminho","chapter":"estruturas-avancadas","difficulty":"ultra"},{"id":"ultra-parsers-1","title":"Parser JSON completo do zero","chapter":"parsers-estado","difficulty":"ultra"},{"id":"ultra-parsers-2","title":"Motor de templates com blocos aninhados","chapter":"parsers-estado","difficulty":"ultra"},{"id":"ultra-parsers-3","title":"Máquina de estados com guardas e ações","chapter":"parsers-estado","difficulty":"ultra"},{"id":"ultra-parsers-4","title":"Emissor de eventos com curingas","chapter":"parsers-estado","difficulty":"ultra"},{"id":"ultra-parsers-5","title":"Parser CSV de verdade (RFC 4180)","chapter":"parsers-estado","difficulty":"ultra"},{"id":"ultra-reativo-1","title":"Signals com derivados preguiçosos e efeitos","chapter":"reatividade-arquitetura","difficulty":"ultra"},{"id":"ultra-reativo-2","title":"Observables e operadores","chapter":"reatividade-arquitetura","difficulty":"ultra"},{"id":"ultra-reativo-3","title":"Container de injeção de dependência","chapter":"reatividade-arquitetura","difficulty":"ultra"},{"id":"ultra-reativo-4","title":"Validação por schemas combináveis","chapter":"reatividade-arquitetura","difficulty":"ultra"},{"id":"ultra-reativo-5","title":"Store com middlewares e seletores","chapter":"reatividade-arquitetura","difficulty":"ultra"},{"id":"ultra-perf-1","title":"Igualdade profunda completa","chapter":"performance-imutabilidade","difficulty":"ultra"},{"id":"ultra-perf-2","title":"Diff e patch estrutural","chapter":"performance-imutabilidade","difficulty":"ultra"},{"id":"ultra-perf-3","title":"Atualização imutável por caminho","chapter":"performance-imutabilidade","difficulty":"ultra"},{"id":"ultra-perf-4","title":"Trampolim contra estouro de pilha","chapter":"performance-imutabilidade","difficulty":"ultra"},{"id":"ultra-perf-5","title":"Memoização estrutural com LRU","chapter":"performance-imutabilidade","difficulty":"ultra"},{"id":"variaveis-1","title":"Cartão de apresentação","chapter":"variaveis","difficulty":""},{"id":"variaveis-2","title":"Total da compra","chapter":"variaveis","difficulty":""},{"id":"variaveis-3","title":"Descobrindo tipos","chapter":"variaveis","difficulty":""},{"id":"variaveis-numeros","title":"Precedência, resto e notação científica","chapter":"variaveis","difficulty":""},{"id":"variaveis-textos","title":"Escapes, concatenação e coerção","chapter":"variaveis","difficulty":""},{"id":"variaveis-logica","title":"Valores reserva com || e ??","chapter":"variaveis","difficulty":""},{"id":"variaveis-regex-cep","title":"Reconhecendo um CEP com regex","chapter":"variaveis","difficulty":""},{"id":"variaveis-estado","title":"Acompanhando o saldo","chapter":"variaveis","difficulty":"fácil"},{"id":"funcoes-1","title":"Somando dois números","chapter":"funcoes","difficulty":""},{"id":"funcoes-2","title":"Saudação personalizada","chapter":"funcoes","difficulty":""},{"id":"funcoes-3","title":"Média de três notas","chapter":"funcoes","difficulty":""},{"id":"funcoes-valor","title":"Função entregue como argumento","chapter":"funcoes","difficulty":"médio"},{"id":"funcoes-argumentos","title":"Opcionais de verdade","chapter":"funcoes","difficulty":"fácil"},{"id":"funcoes-rest","title":"Média de quantos vierem","chapter":"funcoes","difficulty":"médio"},{"id":"funcoes-decomposicao","title":"Extraindo o conceito","chapter":"funcoes","difficulty":"médio"},{"id":"condicionais-1","title":"Classificando idades","chapter":"condicionais","difficulty":""},{"id":"condicionais-2","title":"Regra da portaria","chapter":"condicionais","difficulty":""},{"id":"condicionais-3","title":"Desconto progressivo","chapter":"condicionais","difficulty":""},{"id":"condicionais-rotulo","title":"Rótulo do número","chapter":"condicionais","difficulty":"médio"},{"id":"condicionais-switch-grupo","title":"Fim de semana com switch","chapter":"condicionais","difficulty":"médio"},{"id":"loops-1","title":"Somando de 1 até n","chapter":"loops","difficulty":""},{"id":"loops-2","title":"Fatorial","chapter":"loops","difficulty":""},{"id":"loops-3","title":"Contando vogais","chapter":"loops","difficulty":""},{"id":"loops-dobra","title":"Dobrar até passar, pelo menos uma vez","chapter":"loops","difficulty":"médio"},{"id":"loops-grade","title":"Grade alternada","chapter":"loops","difficulty":"difícil"},{"id":"arrays-1","title":"Dobro de cada número","chapter":"arrays","difficulty":""},{"id":"arrays-2","title":"Só os pares","chapter":"arrays","difficulty":""},{"id":"arrays-3","title":"Maior número da lista","chapter":"arrays","difficulty":""},{"id":"arrays-fila","title":"Fila de atendimento sem bagunçar a original","chapter":"arrays","difficulty":"médio"},{"id":"arrays-posicoes","title":"Todas as posições de um valor","chapter":"arrays","difficulty":"médio"},{"id":"arrays-remove","title":"Removendo sem mutar, com slice e concat","chapter":"arrays","difficulty":"fácil"},{"id":"arrays-achata","title":"Achatando listas de listas","chapter":"arrays","difficulty":"médio"},{"id":"arrays-todos","title":"Todos passam? Duas versões","chapter":"arrays","difficulty":"médio"},{"id":"objetos-1","title":"Criando uma pessoa","chapter":"objetos","difficulty":""},{"id":"objetos-2","title":"Preço total do item","chapter":"objetos","difficulty":""},{"id":"objetos-3","title":"Baixando o estoque sem alterar o original","chapter":"objetos","difficulty":""},{"id":"objetos-campos","title":"Ajustando um registro por nome de campo","chapter":"objetos","difficulty":"médio"},{"id":"objetos-referencias","title":"Cópia rasa e o que ela compartilha","chapter":"objetos","difficulty":"médio"},{"id":"strings-1","title":"Invertendo um texto","chapter":"strings-moderno","difficulty":""},{"id":"strings-2","title":"Capitalizando uma frase","chapter":"strings-moderno","difficulty":""},{"id":"strings-3","title":"Juntando sem repetir","chapter":"strings-moderno","difficulty":""},{"id":"strings-recorte","title":"Recortando um e-mail e montando um separador","chapter":"strings-moderno","difficulty":"fácil"},{"id":"strings-codigos","title":"Contando caracteres de verdade","chapter":"strings-moderno","difficulty":"médio"},{"id":"assincrono-1","title":"Uma Promise que espera","chapter":"assincrono","difficulty":""},{"id":"assincrono-2","title":"Somando com async/await","chapter":"assincrono","difficulty":""},{"id":"assincrono-3","title":"Buscando um usuário (simulado)","chapter":"assincrono","difficulty":""},{"id":"assincrono-5","title":"Promisificando um callback","chapter":"assincrono","difficulty":"difícil"},{"id":"assincrono-6","title":"Encadeando buscas com then","chapter":"assincrono","difficulty":"médio"},{"id":"ts-1","title":"Assinaturas tipadas: soma e saudação","chapter":"typescript","difficulty":"fácil"},{"id":"ts-2","title":"Interface Produto e o total em estoque","chapter":"typescript","difficulty":"médio"},{"id":"ts-3","title":"União discriminada: Resultado","chapter":"typescript","difficulty":"médio"},{"id":"ts-4","title":"Generics: primeiro e mapeia","chapter":"typescript","difficulty":"difícil"},{"id":"ts-5","title":"Utility types: Partial, Pick e Record","chapter":"typescript","difficulty":"difícil"},{"id":"ts-6","title":"Desafio especialista: máquina de estados exaustiva","chapter":"typescript","difficulty":"especialista"},{"id":"testes-1","title":"Implementando o expect e seus matchers","chapter":"testes-automatizados","difficulty":"médio"},{"id":"testes-2","title":"O executor: describe e it","chapter":"testes-automatizados","difficulty":"médio"},{"id":"testes-3","title":"Mocks e spies: o vi.fn() em miniatura","chapter":"testes-automatizados","difficulty":"difícil"},{"id":"testes-4","title":"Esperar por condição e impor timeout","chapter":"testes-automatizados","difficulty":"difícil"},{"id":"testes-5","title":"TDD: do vermelho ao verde com parsePreco","chapter":"testes-automatizados","difficulty":"médio"},{"id":"testes-6","title":"Desafio especialista: seu mini Vitest","chapter":"testes-automatizados","difficulty":"especialista"},{"id":"web-1","title":"Formatando em pt-BR com Intl","chapter":"web-apis-seguranca","difficulty":"médio"},{"id":"web-2","title":"fetch com fallback offline rotulado","chapter":"web-apis-seguranca","difficulty":"difícil"},{"id":"web-3","title":"Canal de Worker: pedidos com id e resposta","chapter":"web-apis-seguranca","difficulty":"difícil"},{"id":"web-4","title":"Escapando HTML contra XSS","chapter":"web-apis-seguranca","difficulty":"médio"},{"id":"web-5","title":"Token CSRF e política CSP","chapter":"web-apis-seguranca","difficulty":"difícil"},{"id":"web-6","title":"Desafio especialista: painel acessível com foco e Escape","chapter":"web-apis-seguranca","difficulty":"especialista"}]};
+  var CHAPTERS = CATALOG.chapters, EXERCISES = CATALOG.exercises;
+  var CH = {}, EX = {};
+  CHAPTERS.forEach(function (c) { CH[c.id] = c; });
+  EXERCISES.forEach(function (e) { EX[e.id] = e; });
+  var LEVELS = ["Fundamentos", "Intermediário", "Avançado", "Projeto final", "Ultra avançado"];
+  var TOTAL = CHAPTERS.reduce(function (n, c) { return n + c.expected; }, 0);
+  var PROGRESS_KEY = "curso-javascript:progresso:v1";
+  var RETENTION_KEY = "curso-javascript:retencao:v1";
+  var STORE_KEY = "curso-javascript:produto:v1";
+  var SITE_URL = "https://albertosena.github.io/curso-javascript/";
+  var XP_BY_DIFF = { "fácil": 10, "médio": 25, "difícil": 50, "especialista": 100, "ultra": 200 };
+
+  /* ---------- flashcards + cheat sheet por capítulo ---------- */
+  var CARDS = {
+    "variaveis": { cheat: "const para o que não muda de nome, let para o que muda; tipos: number, string, boolean, null, undefined, bigint, symbol. === compara sem converter.", code: "const nome = \"Ana\";\nlet pontos = 0;\ntypeof pontos; // \"number\"", cards: [["const impede mudar o conteúdo de um array?", "Não. const trava o nome (a referência); push e atribuições de propriedades continuam valendo."], ["Qual a diferença entre null e undefined?", "undefined é ausência automática (não inicializado); null é ausência intencional, colocada pelo programa."], ["Por que preferir === a ==?", "=== não converte tipos: \"5\" === 5 é false. == converte e cria surpresas como \"\" == 0."]] },
+    "funcoes": { cheat: "Função é valor: pode ser passada, retornada e guardada. Arrow function herda o this; parâmetros podem ter padrão e rest (...args).", code: "const soma = (a, b = 0) => a + b;\nconst total = (...nums) => nums.reduce((s, n) => s + n, 0);", cards: [["O que é uma função de primeira classe?", "Uma função tratada como valor comum: pode ir para variável, argumento e retorno."], ["Quando a arrow function NÃO deve ser usada?", "Como método que precisa do próprio this, ou como construtora (não tem prototype nem pode usar new)."], ["O que ...args coleta?", "Todos os argumentos restantes num array de verdade, dentro da função."]] },
+    "condicionais": { cheat: "if/else, ternário e switch decidem caminhos. Falsy: false, 0, \"\", null, undefined, NaN. ?? só cai para null/undefined; || cai para qualquer falsy.", code: "const rotulo = pontos >= 60 ? \"aprovado\" : \"revisar\";\nconst nome = apelido ?? \"sem nome\";", cards: [["0 ?? \"x\" e 0 || \"x\" dão o quê?", "0 ?? \"x\" dá 0 (0 não é null/undefined); 0 || \"x\" dá \"x\" (0 é falsy)."], ["Quais valores são falsy?", "false, 0, -0, 0n, \"\", null, undefined e NaN. Todo o resto é truthy, inclusive [] e {}."], ["Quando usar switch em vez de vários if?", "Quando compara o mesmo valor contra muitas opções discretas; lembre do break ou do retorno."]] },
+    "loops": { cheat: "for clássico conta; for...of percorre valores; for...in percorre chaves. break sai, continue pula. Prefira métodos de array quando transformar dados.", code: "for (const item of lista) console.log(item);\nfor (let i = 0; i < 3; i++) { /* 0,1,2 */ }", cards: [["for...of x for...in?", "of entrega valores de iteráveis (array, string, Map); in entrega chaves enumeráveis de objetos."], ["O que continue faz?", "Encerra a volta atual e vai direto para a próxima iteração, sem sair do laço."], ["Como evitar laço infinito com while?", "Garanta que a condição muda dentro do laço (contador, leitura, remoção) em todo caminho."]] },
+    "arrays": { cheat: "map transforma, filter seleciona, reduce acumula, find acha um, some/every testam. sort e splice mutam; slice, concat e spread copiam.", code: "const dobros = nums.map(n => n * 2);\nconst pares = nums.filter(n => n % 2 === 0);\nconst soma = nums.reduce((s, n) => s + n, 0);", cards: [["map x forEach?", "map devolve um array novo com os retornos; forEach só executa e devolve undefined."], ["Por que [...nums].sort() em vez de nums.sort()?", "sort ordena no lugar e devolve o mesmo array; a cópia protege o original."], ["O que reduce precisa para não quebrar em lista vazia?", "Um valor inicial como segundo argumento; sem ele, lista vazia lança TypeError."]] },
+    "objetos": { cheat: "Objeto guarda pares chave-valor; acesso por ponto ou colchetes. Object.keys/values/entries listam; spread copia raso; ?. acessa sem quebrar.", code: "const pessoa = { nome: \"Ana\", idade: 30 };\nconst copia = { ...pessoa, idade: 31 };\npessoa.endereco?.cidade;", cards: [["Cópia com spread é profunda?", "Não: é rasa. Objetos aninhados continuam compartilhados entre original e cópia."], ["Quando usar colchetes em vez de ponto?", "Quando a chave vem de variável ou não é identificador válido: obj[chave], obj[\"nome completo\"]."], ["O que ?. devolve se o caminho não existe?", "undefined, sem lançar erro: a?.b?.c para no primeiro null/undefined."]] },
+    "strings-moderno": { cheat: "Template literals interpolam com ${}. Destructuring desmonta objetos/arrays; spread espalha. Métodos: includes, startsWith, replaceAll, padStart, trim.", code: "const { nome, idade = 18 } = pessoa;\nconst msg = `Olá, ${nome}!`;\n\"7\".padStart(3, \"0\"); // \"007\"", cards: [["String é mutável?", "Não. Métodos como replace e toUpperCase devolvem string nova; a original não muda."], ["Como trocar os valores de a e b sem temporária?", "[a, b] = [b, a] — destructuring de array."], ["replace com string troca quantas ocorrências?", "Só a primeira. Para todas: replaceAll ou regex com flag g."]] },
+    "assincrono": { cheat: "Promise representa um valor futuro: then/catch/finally. async/await escreve assíncrono com cara de síncrono. Promise.all espera todas; allSettled espera sem rejeitar.", code: "async function busca() {\n  const resp = await fetch(url);\n  return resp.json();\n}", cards: [["await bloqueia a página?", "Não: pausa só aquela função assíncrona; o resto do programa continua rodando."], ["Promise.all x Promise.allSettled?", "all rejeita na primeira falha; allSettled espera todas e reporta sucesso/erro de cada uma."], ["Onde o erro de um await é capturado?", "Num try/catch ao redor, ou com .catch() na promessa retornada."]] },
+    "escopo-closures": { cheat: "Closure é função + ambiente onde nasceu. É a base de contadores privados, fábricas de função e callbacks com memória. let/const têm escopo de bloco.", code: "function contador() {\n  let n = 0;\n  return () => ++n;\n}", cards: [["Por que o contador lembra de n?", "A função interna fecha sobre o ambiente da externa; n continua vivo enquanto a closure existir."], ["var x let dentro de bloco?", "var vaza para a função inteira (e sofre hoisting); let/const vivem só no bloco { }."], ["Callback é o quê, afinal?", "Uma função passada para ser chamada depois por outra função ou por um evento."]] },
+    "manipulacao-dados": { cheat: "Dados reais vêm sujos: normalize, valide e transforme em etapas pequenas (map/filter/reduce encadeados). Agrupar com reduce + objeto/Map é o padrão.", code: "const porCidade = pessoas.reduce((acc, p) => {\n  (acc[p.cidade] ??= []).push(p);\n  return acc;\n}, {});", cards: [["Como agrupar uma lista por uma chave?", "reduce com acumulador objeto/Map: cria a lista da chave se não existir e empurra o item."], ["Por que não mutar os dados de entrada?", "Mutação gera efeitos colaterais difíceis de rastrear; transformar criando novos arrays/objetos é previsível."], ["flatMap serve para quê?", "Mapear gerando listas e achatar um nível: ideal para um-para-muitos (pedido -> itens)."]] },
+    "classes": { cheat: "class é açúcar sobre protótipos. constructor inicializa, métodos vivem no protótipo, extends + super herdam, #campo é privado de verdade.", code: "class Conta {\n  #saldo = 0;\n  depositar(v) { this.#saldo += v; }\n}", cards: [["Método de classe fica em cada instância?", "Não: fica no protótipo e é compartilhado; a instância guarda só os dados."], ["Para que serve super(...) no construtor filho?", "Inicializa a parte da classe mãe antes de usar this na filha."], ["#saldo pode ser lido de fora?", "Não: campo com # é privado à classe; acesso externo é erro de sintaxe."]] },
+    "estruturas-dia-a-dia": { cheat: "Map guarda pares com chave qualquer; Set guarda únicos. JSON.stringify/parse convertem dados. Date guarda instante; Intl formata para humanos.", code: "const unicos = [...new Set(lista)];\nconst texto = JSON.stringify(dados);\nnew Intl.NumberFormat(\"pt-BR\", { style: \"currency\", currency: \"BRL\" }).format(42);", cards: [["Map x objeto comum?", "Map aceita qualquer chave, preserva ordem de inserção e tem size; objeto é para registros com chaves texto."], ["O que JSON não guarda?", "Funções, undefined, símbolos e referências circulares; datas viram texto."], ["Como remover duplicados de um array?", "[...new Set(array)] — Set só aceita valores únicos."]] },
+    "dom-eventos": { cheat: "querySelector acha, textContent escreve texto seguro, classList alterna classes. Eventos borbulham: delegação põe um ouvinte no pai. preventDefault cancela o padrão.", code: "lista.addEventListener(\"click\", (e) => {\n  const item = e.target.closest(\"li\");\n  if (item) item.classList.toggle(\"feito\");\n});", cards: [["textContent x innerHTML?", "textContent trata tudo como texto (seguro contra XSS); innerHTML interpreta HTML e exige sanitização."], ["O que é delegação de eventos?", "Ouvir no ancestral e identificar o alvo com closest/matches; cobre elementos criados depois."], ["preventDefault x stopPropagation?", "preventDefault cancela a ação padrão (enviar, navegar); stopPropagation impede o evento de subir."]] },
+    "async-avancado": { cheat: "AbortController cancela fetch; timeout com Promise.race; retry com espera crescente. Debounce espera parar de digitar; throttle limita a frequência.", code: "const ctrl = new AbortController();\nsetTimeout(() => ctrl.abort(), 5000);\nawait fetch(url, { signal: ctrl.signal });", cards: [["Debounce x throttle?", "Debounce só executa após um silêncio (busca ao digitar); throttle executa no máximo a cada X ms (scroll)."], ["Como cancelar um fetch em andamento?", "Passe signal de um AbortController e chame abort(); a promessa rejeita com AbortError."], ["Retry deve repetir qualquer erro?", "Não: repita falhas transitórias (rede, 5xx) com backoff; 4xx geralmente é erro definitivo."]] },
+    "funcional": { cheat: "Funções puras + imutabilidade + composição. pipe encadeia transformações; curry transforma f(a,b) em f(a)(b); memoização guarda resultados.", code: "const pipe = (...fns) => (x) => fns.reduce((v, f) => f(v), x);\nconst precoFinal = pipe(desconto, imposto);", cards: [["O que torna uma função pura?", "Mesma entrada, mesma saída, e nenhum efeito colateral observável fora dela."], ["Composição é o quê?", "Montar uma função nova ligando a saída de uma na entrada da próxima."], ["Memoização ajuda quando?", "Função pura e cara chamada repetidamente com os mesmos argumentos."]] },
+    "regex": { cheat: "Regex descreve padrões: \\d dígito, \\w palavra, [] classe, + * ? {n,m} quantificadores, ^ $ âncoras, () grupos, g global, i ignora caixa.", code: "/^\\d{5}-\\d{3}$/.test(\"01310-100\"); // true\n\"a1b2\".match(/\\d/g); // [\"1\", \"2\"]", cards: [["O que ^ e $ fazem num padrão?", "Ancoram no início e no fim: o texto inteiro precisa casar, não só um pedaço."], ["+ x * x ?", "+ é um ou mais; * é zero ou mais; ? é zero ou um (ou torna o quantificador preguiçoso)."], ["Por que escapar o ponto fora de classe?", ". sozinho casa qualquer caractere; \\. casa o ponto literal."]] },
+    "modulos": { cheat: "import/export organizam programas grandes; cada módulo tem escopo próprio. Export nomeado x default; import() dinâmico carrega sob demanda.", code: "export function soma(a, b) { return a + b; }\nimport { soma } from \"./math.js\";", cards: [["Export default x nomeado?", "Default é um por arquivo e importa com qualquer nome; nomeados são vários e importam pelo nome."], ["Módulo roda em modo estrito?", "Sim, sempre: this no topo é undefined e variáveis sem declaração dão erro."], ["Para que serve import() dinâmico?", "Carregar código só quando necessário (rota, clique), devolvendo uma promessa."]] },
+    "como-funciona": { cheat: "Call stack executa, event loop agenda: microtarefas (promises) antes de macrotarefas (timers). Hoisting, TDZ, protótipos e coerção explicam os sustos.", code: "console.log(\"a\");\nPromise.resolve().then(() => console.log(\"b\"));\nsetTimeout(() => console.log(\"c\"));\n// a, b, c", cards: [["Microtarefa x macrotarefa?", "Micro (then, queueMicrotask) roda logo após o código atual; macro (setTimeout) espera o próximo ciclo."], ["O que é a TDZ?", "Zona morta temporal: let/const existem no bloco mas acessar antes da declaração lança ReferenceError."], ["Protótipo é o quê?", "O objeto do qual outro herda propriedades; a busca sobe a cadeia até null."]] },
+    "geradores": { cheat: "function* gera valores sob demanda com yield; iteradores têm next(). Protocolo iterável: [Symbol.iterator]. Lazy = só calcula o que for consumido.", code: "function* contagem() { yield 1; yield 2; yield 3; }\n[...contagem()]; // [1, 2, 3]", cards: [["O que yield faz?", "Pausa o gerador devolvendo um valor; o próximo next() continua dali, com o estado intacto."], ["Como tornar um objeto iterável?", "Implementar [Symbol.iterator]() devolvendo um iterador com next() -> { value, done }."], ["Vantagem de gerar sob demanda?", "Sequências enormes ou infinitas sem materializar tudo na memória."]] },
+    "algoritmos": { cheat: "Big O mede crescimento: O(1), O(log n), O(n), O(n log n), O(n²). Busca binária exige ordenado; hash (Map/Set) troca memória por velocidade.", code: "function buscaBinaria(arr, alvo) {\n  let lo = 0, hi = arr.length - 1;\n  while (lo <= hi) { const mid = (lo + hi) >> 1; /* ... */ }\n}", cards: [["Por que busca dentro de laço vira O(n²)?", "Para cada item (n), varre a lista de novo (n): n × n operações."], ["Quando Map vence array na busca?", "Buscas repetidas por chave: Map é O(1) médio; array com includes/find é O(n) por busca."], ["Busca binária exige o quê?", "Dados ordenados; a cada passo descarta metade: O(log n)."]] },
+    "projeto-linguagem": { cheat: "Interpretador = tokenizar, parsear para AST, avaliar com ambiente. Closures nascem de guardar o ambiente junto da função.", code: "// fonte -> tokens -> AST -> avaliação\navaliar(parse(tokenizar(codigo)), ambiente);", cards: [["O que é uma AST?", "Árvore de sintaxe abstrata: a estrutura do programa como dados, pronta para avaliar ou transformar."], ["Ambiente (environment) guarda o quê?", "As ligações nome -> valor visíveis naquele ponto, com link para o ambiente pai (escopo)."], ["Parser recursivo descendente funciona como?", "Uma função por regra da gramática, chamando umas às outras conforme a precedência."]] },
+    "projeto-plataforma": { cheat: "Jogo = laço (atualiza, desenha) + física simples (gravidade, velocidade) + colisão AABB + câmera que segue o jogador. requestAnimationFrame sincroniza com a tela.", code: "function frame(t) { atualizar(dt); desenhar(); requestAnimationFrame(frame); }", cards: [["Por que usar delta time (dt)?", "Para o movimento depender do tempo, não da taxa de quadros: igual em 60 Hz ou 120 Hz."], ["Colisão AABB testa o quê?", "Se dois retângulos alinhados aos eixos se sobrepõem nos dois eixos ao mesmo tempo."], ["requestAnimationFrame x setInterval?", "rAF sincroniza com o redesenho da tela e pausa em aba oculta; setInterval não."]] },
+    "canvas-svg": { cheat: "Canvas é bitmap imediato (desenhou, esqueceu); SVG é DOM vetorial (cada forma é elemento). Canvas para jogos/pixels; SVG para ícones e gráficos clicáveis.", code: "const ctx = canvas.getContext(\"2d\");\nctx.fillStyle = \"#f7df1e\";\nctx.fillRect(10, 10, 80, 40);", cards: [["Canvas x SVG: qual escala sem borrar?", "SVG, por ser vetor. Canvas é grade de pixels e borra ao ampliar."], ["Como limpar o canvas para o próximo quadro?", "ctx.clearRect(0, 0, largura, altura) antes de redesenhar a cena."], ["Por que multiplicar pelo devicePixelRatio?", "Para desenhar nítido em telas retina: mais pixels físicos que CSS."]] },
+    "http-formularios": { cheat: "fetch devolve promessa de Response; confira resp.ok. FormData monta envios; submit + preventDefault evita recarregar. localStorage guarda strings por origem.", code: "form.addEventListener(\"submit\", async (e) => {\n  e.preventDefault();\n  const dados = new FormData(form);\n});", cards: [["fetch rejeita em erro 404?", "Não: só rejeita em falha de rede. Erro HTTP vem com resp.ok === false; trate você."], ["localStorage guarda objetos?", "Só strings: use JSON.stringify para guardar e JSON.parse para ler."], ["GET x POST?", "GET busca (sem corpo, cacheável, idempotente); POST envia dados e pode mudar o servidor."]] },
+    "projeto-pixel-art": { cheat: "Editor = estado (grade de cores) + desenho a partir do estado + ferramentas como funções sobre o estado. Flood fill usa pilha/fila para não estourar a recursão.", code: "function preencher(x, y, cor) { /* pilha de vizinhos da mesma cor */ }", cards: [["Por que desenhar a partir do estado?", "Uma fonte da verdade: desfazer, salvar e redesenhar viram operações sobre os dados."], ["Flood fill recursivo pode quebrar por quê?", "Áreas grandes estouram a pilha de chamadas; use pilha/fila explícita (iterativo)."], ["Como exportar o desenho como imagem?", "Desenhar num canvas e usar toDataURL()/toBlob() para baixar o PNG."]] },
+    "node": { cheat: "Node roda JS fora do navegador: fs, http, process, npm. Sem DOM; com módulos, streams e o mesmo event loop. Servidor = ouvir requisições e responder.", code: "import { createServer } from \"node:http\";\ncreateServer((req, res) => res.end(\"oi\")).listen(3000);", cards: [["O que o Node tem que o navegador não tem?", "Acesso a arquivos, rede como servidor, processos e variáveis de ambiente — sem DOM."], ["Para que servem streams?", "Processar dados em pedaços (arquivo grande, rede) sem carregar tudo na memória."], ["package.json guarda o quê?", "Nome, scripts e dependências do projeto; npm install lê e instala."]] },
+    "projeto-troca-habilidades": { cheat: "App completo: rotas, estado no servidor, long polling para atualizar sem websocket. Cliente busca, servidor guarda e responde JSON.", code: "// long polling: o servidor segura a resposta\n// até haver novidade, e o cliente pede de novo", cards: [["Long polling é o quê?", "O cliente pede e o servidor segura a resposta até ter novidade; ao responder, o cliente pede outra vez."], ["Por que validar no servidor também?", "O cliente pode ser burlado; o servidor é a fronteira de confiança dos dados."], ["Rota REST típica de listagem?", "GET /talks devolve a lista em JSON; POST /talks cria; PUT/DELETE agem num item."]] },
+    "projeto-final": { cheat: "Sistema completo junta tudo: dados, regras, interface, persistência e testes. Separe camadas: modelo (regras puras), armazenamento e apresentação.", code: "// regras puras testáveis + interface fina\nconst total = pedido.itens.reduce((s, i) => s + i.preco * i.qtd, 0);", cards: [["Por que separar regras da interface?", "Regra pura testa sem navegador e sobrevive a troca de tela/framework."], ["O que é uma fonte única da verdade?", "Um só lugar guarda o estado; a tela deriva dele em vez de ter cópias próprias."], ["Como saber que o sistema está pronto?", "Fluxos principais funcionam, erros têm mensagem clara e os testes das regras passam."]] },
+    "metaprogramacao": { cheat: "Proxy intercepta operações (get/set/has), Reflect executa a operação padrão, Symbol cria chaves únicas e protocolos (iterator, toPrimitive).", code: "const vigiado = new Proxy(alvo, {\n  get(obj, prop, rec) { return Reflect.get(obj, prop, rec); }\n});", cards: [["Proxy serve para quê na prática?", "Validação, valores padrão, reatividade e registro de acessos sem mudar o objeto original."], ["Por que usar Reflect dentro da armadilha?", "Executa o comportamento padrão corretamente, inclusive com receiver e getters."], ["Symbol() é único mesmo com mesma descrição?", "Sim: Symbol(\"a\") !== Symbol(\"a\"); ideal para chaves que não colidem."]] },
+    "concorrencia-producao": { cheat: "Produção: limite de concorrência, timeout, retry com backoff e jitter, cancelamento, idempotência. Nunca dispare 10 mil promessas de uma vez.", code: "async function comLimite(tarefas, limite) { /* fila de workers */ }", cards: [["Por que limitar concorrência?", "Proteger a API e a memória: N tarefas por vez em vez de todas juntas."], ["Jitter no retry evita o quê?", "Que todos os clientes repitam no mesmo instante e derrubem o servidor de novo (thundering herd)."], ["Operação idempotente é o quê?", "Repetir produz o mesmo efeito de fazer uma vez: seguro para retry (ex.: PUT com chave)."]] },
+    "estruturas-avancadas": { cheat: "Heap dá o menor/maior em O(1) e insere em O(log n); trie busca por prefixo; union-find agrupa conjuntos; LRU combina Map + ordem de uso.", code: "class LRU { /* Map: apaga e reinsere ao usar */ }", cards: [["Heap resolve qual problema?", "Fila de prioridade: sempre o menor (ou maior) primeiro, sem ordenar tudo a cada inserção."], ["Trie é boa para quê?", "Busca por prefixo e autocompletar: cada nó é um caractere do caminho."], ["Como um LRU usa o Map?", "Map preserva ordem de inserção: ao usar, apaga e reinsere (vai para o fim); despeja o primeiro."]] },
+    "parsers-estado": { cheat: "Máquina de estados torna fluxos explícitos: estados + eventos + transições. Parser transforma texto em estrutura com regras claras e erros posicionados.", code: "const transicoes = { fechado: { ABRIR: \"aberto\" }, aberto: { FECHAR: \"fechado\" } };", cards: [["Vantagem de máquina de estados sobre flags soltas?", "Combinações impossíveis somem: só transições declaradas acontecem."], ["Tokenizar x parsear?", "Tokenizar quebra o texto em peças (número, nome, símbolo); parsear monta a estrutura com gramática."], ["Erro de parser bom diz o quê?", "Onde (linha/coluna), o que esperava e o que encontrou."]] },
+    "reatividade-arquitetura": { cheat: "Reatividade: estado muda, dependentes recalculam. Signals rastreiam quem leu; efeitos rodam quando a dependência muda. Arquitetura separa estado, regras e visão.", code: "const [contagem, setContagem] = signal(0);\neffect(() => console.log(contagem()));", cards: [["Signal é o quê?", "Um valor com leitores rastreados: quem leu num efeito é avisado quando ele muda."], ["Derivado x estado guardado?", "Derivado (computed) se calcula do estado; guardar cópia cria risco de dessincronizar."], ["Efeito colateral deve morar onde?", "Nas bordas (efeitos/handlers), mantendo o núcleo de regras puro e testável."]] },
+    "performance-imutabilidade": { cheat: "Meça antes de otimizar (performance.now, profiler). Imutabilidade com compartilhamento estrutural copia só o caminho mudado. Evite trabalho O(n²) escondido.", code: "const t0 = performance.now();\n// ... código medido\nconsole.log(performance.now() - t0, \"ms\");", cards: [["Compartilhamento estrutural é o quê?", "A cópia imutável reaproveita as partes não mudadas do original em vez de clonar tudo."], ["Por que medir antes de otimizar?", "Intuição erra o gargalo; perfil mostra onde o tempo realmente vai."], ["includes dentro de laço custa quanto?", "O(n) por volta: total O(n²). Troque por Set para O(1) por consulta."]] },
+    "typescript": { cheat: "TypeScript adiciona tipos estáticos ao JS: anotações, interfaces, uniões com narrowing, generics e utility types. Tipos somem na compilação.", code: "interface Usuario { nome: string; idade?: number }\nfunction primeiro<T>(lista: T[]): T | undefined { return lista[0]; }", cards: [["Tipo existe em tempo de execução?", "Não: tipos são apagados na compilação; validação de dados externos continua necessária."], ["O que é narrowing?", "Estreitar uma união com testes (typeof, in, discriminante) até o TS saber o tipo exato."], ["unknown x any?", "unknown exige verificar antes de usar (seguro); any desliga a checagem (evite)."]] },
+    "testes-automatizados": { cheat: "Teste bom: arrange-act-assert, nome que descreve comportamento, um motivo para falhar. Vitest/Jest: describe/it/expect, mocks para fronteiras, cobertura com critério.", code: "import { describe, it, expect } from \"vitest\";\ndescribe(\"soma\", () => {\n  it(\"soma dois números\", () => expect(soma(2, 3)).toBe(5));\n});", cards: [["O que testar primeiro?", "Regras de negócio e casos de borda (vazio, limite, erro), não detalhes de implementação."], ["Mock serve para quê?", "Substituir fronteiras (rede, relógio, aleatório) por versões controladas e rápidas."], ["Cobertura alta garante qualidade?", "Não: garante linhas executadas, não asserções boas. Mutação e revisão importam."]] },
+    "web-apis-seguranca": { cheat: "Web APIs: fetch, Intl, URL, observers, workers. Segurança: escape de HTML (XSS), tokens anti-CSRF, CSP. Acessibilidade: semântica, foco, contraste, teclado.", code: "const url = new URL(\"/busca\", location.origin);\nurl.searchParams.set(\"q\", termo);\nnew Intl.DateTimeFormat(\"pt-BR\").format(new Date());", cards: [["Como evitar XSS ao mostrar texto do usuário?", "textContent em vez de innerHTML; se precisar de HTML, sanitize com biblioteca confiável."], ["CSRF é o quê e como se defende?", "Site malicioso dispara ação usando seu login; defesa: token anti-CSRF e cookies SameSite."], ["Web Worker serve para quê?", "Rodar JS pesado fora da thread principal, sem travar a interface; comunica por mensagens."]] }
+  };
+
+  /* ---------- glossário PT <-> EN ---------- */
+  var GLOSSARY = [
+    ["variável", "variable", "Nome que guarda um valor."],
+    ["constante", "constant", "Nome cujo vínculo não muda (const)."],
+    ["função", "function", "Bloco reutilizável que recebe entradas e pode devolver um valor."],
+    ["retorno", "return value", "Valor que a função devolve a quem chamou."],
+    ["argumento / parâmetro", "argument / parameter", "Parâmetro é o nome na declaração; argumento é o valor na chamada."],
+    ["laço / repetição", "loop", "Estrutura que repete um bloco (for, while)."],
+    ["condicional", "conditional", "Desvio baseado numa condição (if, ternário, switch)."],
+    ["lista / vetor", "array", "Coleção ordenada de valores indexada a partir do zero."],
+    ["objeto", "object", "Coleção de pares chave-valor."],
+    ["propriedade", "property", "Par chave-valor dentro de um objeto."],
+    ["método", "method", "Função guardada numa propriedade de objeto."],
+    ["texto / cadeia de caracteres", "string", "Sequência de caracteres entre aspas ou crases."],
+    ["modelo de texto", "template literal", "String com crases que interpola ${expressões}."],
+    ["escopo", "scope", "Região do programa onde um nome é visível."],
+    ["fechamento", "closure", "Função que lembra do ambiente onde foi criada."],
+    ["chamada de retorno", "callback", "Função passada para ser chamada depois."],
+    ["promessa", "promise", "Objeto que representa um valor futuro (sucesso ou erro)."],
+    ["assíncrono", "asynchronous", "Que não bloqueia: conclui depois, avisando por promessa/evento."],
+    ["evento", "event", "Sinal de algo que aconteceu (clique, tecla, carregamento)."],
+    ["ouvinte de evento", "event listener", "Função registrada para reagir a um evento."],
+    ["delegação de eventos", "event delegation", "Ouvir no ancestral e identificar o alvo real."],
+    ["classe", "class", "Molde para criar objetos com dados e métodos."],
+    ["instância", "instance", "Objeto concreto criado a partir de uma classe."],
+    ["herança", "inheritance", "Reaproveitar e estender comportamento de outra classe/protótipo."],
+    ["protótipo", "prototype", "Objeto do qual outro herda propriedades."],
+    ["módulo", "module", "Arquivo com escopo próprio que exporta/importa valores."],
+    ["importar / exportar", "import / export", "Trazer valores de outro módulo / oferecê-los."],
+    ["desestruturação", "destructuring", "Extrair valores de objeto/array para variáveis numa linha."],
+    ["espalhamento", "spread", "... que espalha itens de array/objeto numa cópia ou chamada."],
+    ["parâmetros restantes", "rest parameters", "...args que coleta os argumentos restantes num array."],
+    ["valor padrão", "default value", "Valor usado quando nenhum é fornecido."],
+    ["nulo / indefinido", "null / undefined", "Ausência intencional / ausência automática de valor."],
+    ["verdadeiro/falso implícito", "truthy / falsy", "Valores tratados como true/false em condições."],
+    ["coerção de tipo", "type coercion", "Conversão automática entre tipos (\"5\" - 3 vira 2)."],
+    ["igualdade estrita", "strict equality", "=== compara sem converter tipos."],
+    ["imutabilidade", "immutability", "Não alterar dados existentes; criar novos."],
+    ["mutação", "mutation", "Alterar um objeto/array existente no lugar."],
+    ["referência", "reference", "Apontamento para um objeto; copiar a referência não copia o objeto."],
+    ["cópia rasa / profunda", "shallow / deep copy", "Rasa copia um nível; profunda copia todos os aninhados."],
+    ["pilha de chamadas", "call stack", "Pilha das funções em execução no momento."],
+    ["laço de eventos", "event loop", "Mecanismo que agenda tarefas e microtarefas."],
+    ["microtarefa", "microtask", "Tarefa prioritária (then de promessa) executada antes das macrotarefas."],
+    ["expressão regular", "regular expression (regex)", "Padrão de texto para buscar/validar/substituir."],
+    ["iterável / iterador", "iterable / iterator", "Quem pode ser percorrido / quem entrega os valores um a um."],
+    ["gerador", "generator", "Função que pausa com yield e gera valores sob demanda."],
+    ["tipo (TypeScript)", "type", "Descrição estática da forma de um valor, checada antes de rodar."],
+    ["interface", "interface", "Contrato da forma de um objeto em TypeScript."],
+    ["união de tipos", "union type", "Valor que pode ser de um tipo ou de outro (string | number)."],
+    ["genérico", "generic", "Tipo parametrizado reutilizável, como Array<T>."],
+    ["estreitamento", "narrowing", "Reduzir uma união ao tipo exato com testes."],
+    ["teste automatizado", "automated test", "Código que verifica comportamento e falha se quebrar."],
+    ["simulação / dublê", "mock / stub", "Substituto controlado de uma dependência em testes."],
+    ["cobertura de testes", "test coverage", "Percentual de linhas/ramos executados pelos testes."],
+    ["requisição / resposta", "request / response", "Pedido HTTP do cliente / resposta do servidor."],
+    ["cabeçalho HTTP", "header", "Metadado de uma requisição ou resposta HTTP."],
+    ["armazenamento local", "local storage", "Cofre de strings do navegador por origem (localStorage)."],
+    ["origem", "origin", "Esquema + domínio + porta; base das regras de segurança do navegador."],
+    ["injeção de script", "cross-site scripting (XSS)", "Ataque que injeta script na página via dados não escapados."],
+    ["falsificação de requisição", "cross-site request forgery (CSRF)", "Ataque que dispara ação usando o login da vítima."],
+    ["política de segurança de conteúdo", "content security policy (CSP)", "Cabeçalho que limita de onde a página pode carregar recursos."],
+    ["acessibilidade", "accessibility (a11y)", "Projetar para todos: teclado, leitor de tela, contraste, foco."],
+    ["leitor de tela", "screen reader", "Tecnologia assistiva que lê a interface em voz alta."],
+    ["foco", "focus", "Elemento que recebe o teclado no momento."],
+    ["trabalhador web", "web worker", "Thread separada para JS pesado sem travar a página."],
+    ["observador", "observer", "API que avisa mudanças (IntersectionObserver, MutationObserver)."],
+    ["estado", "state", "Dados que descrevem a aplicação num instante."],
+    ["efeito colateral", "side effect", "Mudança fora da função: rede, DOM, variável externa."],
+    ["função pura", "pure function", "Mesma entrada, mesma saída, sem efeitos colaterais."],
+    ["composição", "composition", "Montar funções ligando saída de uma na entrada da outra."],
+    ["memoização", "memoization", "Guardar resultados de função pura para reusar."],
+    ["complexidade", "complexity (Big O)", "Como o custo cresce com o tamanho da entrada."],
+    ["árvore de sintaxe abstrata", "abstract syntax tree (AST)", "Estrutura do programa como árvore de dados."],
+    ["analisador sintático", "parser", "Quem transforma texto/tokens em estrutura (AST)."],
+    ["máquina de estados", "state machine", "Estados e transições explícitas de um fluxo."],
+    ["reatividade", "reactivity", "Atualizar dependentes automaticamente quando o estado muda."],
+    ["sinal", "signal", "Valor reativo com leitores rastreados."],
+    ["ambiente de execução", "runtime", "Onde o código roda (navegador, Node)."],
+    ["gerenciador de pacotes", "package manager", "Ferramenta que instala dependências (npm)."],
+    ["dependência", "dependency", "Biblioteca da qual o projeto precisa para funcionar."],
+    ["implantação / publicação", "deploy", "Colocar a aplicação no ar para os usuários."],
+    ["aplicativo web instalável", "progressive web app (PWA)", "Site instalável, com ícone e funcionamento offline."],
+    ["trabalhador de serviço", "service worker", "Script que intercepta rede e permite cache/offline no PWA."],
+    ["certificado", "certificate", "Documento que comprova a conclusão de um nível."],
+    ["portfólio", "portfolio", "Coleção de projetos que mostra o que você sabe fazer."],
+    ["revisão espaçada", "spaced repetition", "Revisar em intervalos crescentes para fixar na memória."],
+    ["cartão de memorização", "flashcard", "Cartão de pergunta/resposta para estudo ativo."]
+  ];
+
+  /* ---------- utilidades ---------- */
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>\"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function norm(s) {
+    return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  }
+  function todayLabel() {
+    return new Date().toLocaleDateString("pt-BR", { day: "numeric", month: "long", year: "numeric" });
+  }
+  function readJSON(key, fallback) {
+    try { var raw = window.localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
+    catch (e) { return fallback; }
+  }
+  function readProgress() {
+    var d = readJSON(PROGRESS_KEY, {});
+    return { exercises: d.exercises || {}, chaptersRead: d.chaptersRead || [] };
+  }
+  var store = readJSON(STORE_KEY, {});
+  if (typeof store.name !== "string") store.name = "";
+  if (!store.knownCards) store.knownCards = {};
+  if (!store.certDownloaded) store.certDownloaded = {};
+  function saveStore() { try { window.localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) {} }
+
+  function chapterSolved(chId, progress) {
+    var n = 0;
+    EXERCISES.forEach(function (e) {
+      if (e.chapter === chId && progress.exercises[e.id] && progress.exercises[e.id].solved) n++;
+    });
+    return Math.min(n, CH[chId] ? CH[chId].expected : n);
+  }
+  function levelStats(progress) {
+    progress = progress || readProgress();
+    return LEVELS.map(function (level) {
+      var chapters = CHAPTERS.filter(function (c) { return c.level === level; });
+      var total = chapters.reduce(function (n, c) { return n + c.expected; }, 0);
+      var done = chapters.reduce(function (n, c) { return n + chapterSolved(c.id, progress); }, 0);
+      return { level: level, chapters: chapters, total: total, done: done, closed: total > 0 && done >= total };
+    });
+  }
+  function solvedExercises(progress) {
+    progress = progress || readProgress();
+    return EXERCISES.filter(function (e) {
+      var p = progress.exercises[e.id];
+      return p && p.solved && typeof p.code === "string" && p.code.trim();
+    }).map(function (e) {
+      return { ex: e, chapter: CH[e.chapter], code: progress.exercises[e.id].code,
+        updatedAt: progress.exercises[e.id].updatedAt || "" };
+    });
+  }
+  function progressSummary() {
+    var progress = readProgress();
+    var levels = levelStats(progress);
+    var done = levels.reduce(function (n, l) { return n + l.done; }, 0);
+    var xp = 0;
+    EXERCISES.forEach(function (e) {
+      var p = progress.exercises[e.id];
+      if (p && p.solved) xp += XP_BY_DIFF[e.difficulty] || 10;
+    });
+    var retention = readJSON(RETENTION_KEY, {});
+    var bonus = retention.bonusXP || 0;
+    var closed = levels.filter(function (l) { return l.closed; }).map(function (l) { return l.level; });
+    return { done: done, total: TOTAL, pct: TOTAL ? Math.round(done / TOTAL * 100) : 0,
+      xp: xp + bonus, bonus: bonus, levels: levels, closed: closed,
+      chaptersRead: (progress.chaptersRead || []).length };
+  }
+  function shareText() {
+    var s = progressSummary();
+    var lines = ["Estou estudando JavaScript do zero ao ultra avançado: " + s.done + " de " + s.total +
+      " exercícios resolvidos (" + s.pct + "%), " + s.xp.toLocaleString("pt-BR") + " XP."];
+    if (s.closed.length) lines.push("Nível(is) fechado(s): " + s.closed.join(", ") + ".");
+    lines.push("Curso gratuito, com exercícios executáveis no navegador: " + SITE_URL);
+    return lines.join("\n");
+  }
+
+  /* ---------- downloads / ZIP (sem compressão, com CRC32) ---------- */
+  function downloadBlob(blob, filename) {
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url; a.download = filename;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+  }
+  function downloadText(text, filename, type) {
+    downloadBlob(new Blob([text], { type: type || "text/plain;charset=utf-8" }), filename);
+  }
+  var CRC_TABLE = null;
+  function crc32(bytes) {
+    if (!CRC_TABLE) {
+      CRC_TABLE = [];
+      for (var n = 0; n < 256; n++) {
+        var c = n;
+        for (var k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+        CRC_TABLE[n] = c >>> 0;
+      }
+    }
+    var crc = 0xFFFFFFFF;
+    for (var i = 0; i < bytes.length; i++) crc = CRC_TABLE[(crc ^ bytes[i]) & 0xFF] ^ (crc >>> 8);
+    return (crc ^ 0xFFFFFFFF) >>> 0;
+  }
+  function makeZip(files) {
+    /* files: [{name, text}] -> Blob application/zip (STORE) */
+    var encoder = new TextEncoder();
+    var chunks = [], central = [], offset = 0;
+    var now = new Date();
+    var dosTime = ((now.getHours() << 11) | (now.getMinutes() << 5) | Math.floor(now.getSeconds() / 2)) & 0xFFFF;
+    var dosDate = (((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate()) & 0xFFFF;
+    files.forEach(function (f) {
+      var nameBytes = encoder.encode(f.name);
+      var data = encoder.encode(f.text);
+      var crc = crc32(data);
+      var local = new DataView(new ArrayBuffer(30));
+      local.setUint32(0, 0x04034b50, true);
+      local.setUint16(4, 20, true);
+      local.setUint16(6, 0x0800, true); /* UTF-8 */
+      local.setUint16(8, 0, true);      /* STORE */
+      local.setUint16(10, dosTime, true);
+      local.setUint16(12, dosDate, true);
+      local.setUint32(14, crc, true);
+      local.setUint32(18, data.length, true);
+      local.setUint32(22, data.length, true);
+      local.setUint16(26, nameBytes.length, true);
+      local.setUint16(28, 0, true);
+      chunks.push(new Uint8Array(local.buffer), nameBytes, data);
+      var cen = new DataView(new ArrayBuffer(46));
+      cen.setUint32(0, 0x02014b50, true);
+      cen.setUint16(4, 20, true);
+      cen.setUint16(6, 20, true);
+      cen.setUint16(8, 0x0800, true);
+      cen.setUint16(10, 0, true);
+      cen.setUint16(12, dosTime, true);
+      cen.setUint16(14, dosDate, true);
+      cen.setUint32(16, crc, true);
+      cen.setUint32(20, data.length, true);
+      cen.setUint32(24, data.length, true);
+      cen.setUint16(28, nameBytes.length, true);
+      cen.setUint32(42, offset, true);
+      central.push(new Uint8Array(cen.buffer), nameBytes);
+      offset += 30 + nameBytes.length + data.length;
+    });
+    var centralSize = central.reduce(function (n, c) { return n + c.length; }, 0);
+    var end = new DataView(new ArrayBuffer(22));
+    end.setUint32(0, 0x06054b50, true);
+    end.setUint16(8, files.length, true);
+    end.setUint16(10, files.length, true);
+    end.setUint32(12, centralSize, true);
+    end.setUint32(16, offset, true);
+    return new Blob(chunks.concat(central, [new Uint8Array(end.buffer)]), { type: "application/zip" });
+  }
+  function slugify(s) {
+    return norm(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "item";
+  }
+  var PROJECT_CHAPTERS = { "projeto-linguagem": 1, "projeto-plataforma": 1, "projeto-pixel-art": 1,
+    "projeto-troca-habilidades": 1, "projeto-final": 1, "node": 1 };
+  function exportFiles() {
+    var solved = solvedExercises();
+    var s = progressSummary();
+    var name = store.name.trim();
+    var readme = [];
+    readme.push("# " + (name ? name + " — " : "") + "Portfólio do Curso de JavaScript");
+    readme.push("");
+    readme.push("Soluções e projetos exportados do [Curso de JavaScript — do zero ao ultra avançado](" + SITE_URL + ") em " + todayLabel() + ".");
+    readme.push("");
+    readme.push("- Exercícios resolvidos: **" + s.done + " de " + s.total + "** (" + s.pct + "%)");
+    readme.push("- XP: **" + s.xp.toLocaleString("pt-BR") + "**" + (s.bonus ? " (inclui " + s.bonus + " XP de bônus sem dicas)" : ""));
+    readme.push("- Capítulos lidos: **" + s.chaptersRead + " de " + CHAPTERS.length + "**");
+    if (s.closed.length) readme.push("- Níveis fechados: **" + s.closed.join(", ") + "**");
+    readme.push("");
+    readme.push("## Estrutura");
+    readme.push("");
+    readme.push("- `solucoes/` — um arquivo `.js` por exercício resolvido, organizado por capítulo.");
+    readme.push("- `projetos/` — soluções dos capítulos-projeto (linguagem própria, jogo de plataforma, pixel art, Node, site de troca de habilidades e projeto final).");
+    readme.push("");
+    readme.push("## Progresso por nível");
+    readme.push("");
+    s.levels.forEach(function (l) {
+      readme.push("- **" + l.level + "**: " + l.done + "/" + l.total + " exercícios" + (l.closed ? " — fechado" : ""));
+    });
+    readme.push("");
+    readme.push("## Capítulos");
+    readme.push("");
+    var progress = readProgress();
+    CHAPTERS.forEach(function (c) {
+      readme.push("- " + c.title + " (" + c.level + "): " + chapterSolved(c.id, progress) + "/" + c.expected);
+    });
+    readme.push("");
+    var files = [{ name: "README.md", text: readme.join("\n") }];
+    solved.forEach(function (item) {
+      var folder = PROJECT_CHAPTERS[item.ex.chapter] ? "projetos" : "solucoes";
+      var header = "// " + item.ex.title + "\n// Capítulo: " + (item.chapter ? item.chapter.title : item.ex.chapter) +
+        " (" + (item.chapter ? item.chapter.level : "") + ") · Dificuldade: " + (item.ex.difficulty || "") +
+        "\n// Exportado do Curso de JavaScript em " + todayLabel() + "\n\n";
+      files.push({ name: folder + "/" + slugify(item.chapter ? item.chapter.title : item.ex.chapter) +
+        "/" + item.ex.id + "-" + slugify(item.ex.title) + ".js", text: header + item.code.trim() + "\n" });
+    });
+    return { files: files, solved: solved, summary: s };
+  }
+  function solutionsMarkdown() {
+    var data = exportFiles();
+    var out = ["# Soluções — Curso de JavaScript", "",
+      data.summary.done + " de " + data.summary.total + " exercícios resolvidos · exportado em " + todayLabel() + ".", ""];
+    var lastChapter = null;
+    data.solved.forEach(function (item) {
+      if (item.ex.chapter !== lastChapter) {
+        lastChapter = item.ex.chapter;
+        out.push("## " + (item.chapter ? item.chapter.title : lastChapter), "");
+      }
+      out.push("### " + item.ex.title, "", "```js", item.code.trim(), "```", "");
+    });
+    if (!data.solved.length) out.push("Nenhum exercício resolvido ainda — resolva o primeiro e exporte de novo.", "");
+    return out.join("\n");
+  }
+
+  /* ---------- certificado (canvas) ---------- */
+  function certCode(name, level) {
+    var raw = norm(name) + "|" + norm(level) + "|" + new Date().toISOString().slice(0, 10);
+    var h = 5381;
+    for (var i = 0; i < raw.length; i++) h = ((h << 5) + h + raw.charCodeAt(i)) >>> 0;
+    return "JS-" + h.toString(36).toUpperCase().padStart(6, "0");
+  }
+  function drawCertificate(canvas, levelStat, previewOnly) {
+    var W = 1600, H = 1131;
+    canvas.width = W; canvas.height = H;
+    var ctx = canvas.getContext("2d");
+    var name = store.name.trim() || "Seu nome aqui";
+    ctx.fillStyle = "#fbfbf8"; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#171713"; ctx.fillRect(0, 0, W, 26); ctx.fillRect(0, H - 26, W, 26);
+    ctx.strokeStyle = "#171713"; ctx.lineWidth = 4; ctx.strokeRect(56, 56, W - 112, H - 112);
+    ctx.fillStyle = "#f7df1e"; ctx.fillRect(56, 56, W - 112, 150);
+    ctx.fillStyle = "#171713";
+    ctx.textAlign = "left"; ctx.textBaseline = "middle";
+    ctx.font = "800 44px Archivo, Arial, sans-serif";
+    ctx.fillText("Curso de JavaScript", 110, 118);
+    ctx.font = "600 30px Archivo, Arial, sans-serif";
+    ctx.fillText("do zero ao ultra avançado", 110, 168);
+    /* selo JS */
+    ctx.fillStyle = "#171713";
+    var bx = W - 250, by = 82;
+    ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(bx, by, 140, 100, 16); else ctx.rect(bx, by, 140, 100);
+    ctx.fill();
+    ctx.fillStyle = "#f7df1e"; ctx.textAlign = "center";
+    ctx.font = "800 56px Archivo, Arial, sans-serif";
+    ctx.fillText("JS", bx + 70, by + 54);
+    ctx.fillStyle = "#171713"; ctx.textAlign = "center";
+    ctx.font = "700 34px Archivo, Arial, sans-serif";
+    ctx.fillText("CERTIFICADO DE CONCLUSÃO", W / 2, 300);
+    ctx.font = "400 32px Archivo, Arial, sans-serif"; ctx.fillStyle = "#5d5d54";
+    ctx.fillText("Certificamos que", W / 2, 372);
+    ctx.fillStyle = "#171713";
+    var size = 84;
+    ctx.font = "800 " + size + "px Archivo, Arial, sans-serif";
+    while (ctx.measureText(name).width > W - 320 && size > 40) {
+      size -= 6; ctx.font = "800 " + size + "px Archivo, Arial, sans-serif";
+    }
+    ctx.fillText(name, W / 2, 452);
+    ctx.fillStyle = "#f7df1e"; ctx.fillRect(W / 2 - 220, 505, 440, 10);
+    ctx.fillStyle = "#171713"; ctx.font = "400 34px Archivo, Arial, sans-serif";
+    ctx.fillText("concluiu o nível", W / 2, 572);
+    ctx.font = "800 64px Archivo, Arial, sans-serif";
+    ctx.fillText(levelStat.level, W / 2, 648);
+    ctx.font = "400 30px Archivo, Arial, sans-serif"; ctx.fillStyle = "#5d5d54";
+    var chapterTitles = levelStat.chapters.map(function (c) { return c.title; }).join(" · ");
+    wrapText(ctx, levelStat.total + " exercícios resolvidos em " + levelStat.chapters.length +
+      " capítulo(s): " + chapterTitles, W / 2, 716, W - 340, 40, 3);
+    ctx.font = "600 30px Archivo, Arial, sans-serif"; ctx.fillStyle = "#171713";
+    ctx.fillText(todayLabel(), W / 2, 918);
+    ctx.font = "500 24px 'JetBrains Mono', monospace"; ctx.fillStyle = "#5d5d54";
+    ctx.fillText("Código do certificado: " + certCode(name, levelStat.level) + "  ·  " + SITE_URL.replace("https://", ""), W / 2, 972);
+    if (previewOnly) {
+      ctx.save();
+      ctx.translate(W / 2, H / 2); ctx.rotate(-0.32);
+      ctx.font = "800 110px Archivo, Arial, sans-serif";
+      ctx.fillStyle = "rgba(201,58,58,0.16)"; ctx.textAlign = "center";
+      ctx.fillText("PRÉVIA", 0, -30);
+      ctx.font = "700 40px Archivo, Arial, sans-serif";
+      ctx.fillStyle = "rgba(201,58,58,0.35)";
+      ctx.fillText("nível ainda não fechado", 0, 40);
+      ctx.restore();
+    }
+    return canvas;
+  }
+  function wrapText(ctx, text, x, y, maxWidth, lineHeight, maxLines) {
+    var words = String(text).split(/\s+/), lines = [], line = "";
+    words.forEach(function (w) {
+      var test = line ? line + " " + w : w;
+      if (ctx.measureText(test).width > maxWidth && line) { lines.push(line); line = w; }
+      else line = test;
+    });
+    if (line) lines.push(line);
+    if (lines.length > maxLines) {
+      lines = lines.slice(0, maxLines);
+      lines[maxLines - 1] = lines[maxLines - 1].replace(/\s+\S*$/, "") + "…";
+    }
+    lines.forEach(function (l, i) { ctx.fillText(l, x, y + i * lineHeight); });
+  }
+
+  /* ---------- flashcards / cheat sheet / Anki ---------- */
+  function ankiTSV(chapterId) {
+    var rows = [];
+    CHAPTERS.forEach(function (c) {
+      if (chapterId && c.id !== chapterId) return;
+      var data = CARDS[c.id];
+      if (!data) return;
+      data.cards.forEach(function (card) {
+        rows.push([card[0], card[1], "curso-javascript " + slugify(c.level) + " " + c.id]
+          .map(function (v) { return String(v).replace(/\t/g, " ").replace(/\r?\n/g, "<br>"); }).join("\t"));
+      });
+    });
+    return rows.join("\n") + "\n";
+  }
+  function cheatMarkdown(chapterId) {
+    var out = ["# Cheat sheet — Curso de JavaScript", ""];
+    CHAPTERS.forEach(function (c) {
+      if (chapterId && c.id !== chapterId) return;
+      var data = CARDS[c.id];
+      if (!data) return;
+      out.push("## " + c.title + " (" + c.level + ")", "", data.cheat, "", "```js", data.code, "```", "");
+    });
+    return out.join("\n");
+  }
+
+  /* ---------- PWA: manifest + service worker (só onde os arquivos existem) ---------- */
+  var deferredInstall = null;
+  var pwaState = { installable: false, installed: false, swRegistered: false, eligible: false };
+  function pwaEligible() {
+    try {
+      if (window.self !== window.top) return false; /* prévia embutida: não registra nada */
+      var host = window.location.hostname;
+      return host === "localhost" || host === "127.0.0.1" || /\.github\.io$/.test(host);
+    } catch (e) { return false; }
+  }
+  function setupPWA() {
+    pwaState.eligible = pwaEligible();
+    pwaState.installed = !!(window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+      window.navigator.standalone === true;
+    window.addEventListener("beforeinstallprompt", function (e) {
+      e.preventDefault();
+      deferredInstall = e;
+      pwaState.installable = true;
+      if (overlay && currentTab === "app") renderPanel();
+      refreshLauncher();
+    });
+    window.addEventListener("appinstalled", function () {
+      deferredInstall = null; pwaState.installable = false; pwaState.installed = true;
+      toast("App instalado. Bom estudo, mesmo offline!");
+      if (overlay && currentTab === "app") renderPanel();
+      refreshLauncher();
+    });
+    if (!pwaState.eligible) return;
+    if (!document.querySelector('link[rel="manifest"]')) {
+      var link = document.createElement("link");
+      link.rel = "manifest"; link.href = "manifest.webmanifest";
+      document.head.appendChild(link);
+    }
+    if (!document.querySelector('link[rel="apple-touch-icon"]')) {
+      var touch = document.createElement("link");
+      touch.rel = "apple-touch-icon"; touch.href = "og-image.png";
+      document.head.appendChild(touch);
+    }
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("sw.js").then(function () {
+          pwaState.swRegistered = true;
+          if (overlay && currentTab === "app") renderPanel();
+        }).catch(function () { /* sem sw.js neste diretório: segue sem offline */ });
+      });
+    }
+  }
+
+  /* ---------- acessibilidade do editor e da navegação ---------- */
+  var editorEscapeArmed = false;
+  function setupAccessibility() {
+    var css = document.createElement("style");
+    css.textContent = [
+      ":focus-visible{outline:3px solid var(--accent-ink,#8a7a00)!important;outline-offset:2px!important}",
+      "#root button{min-height:44px}",
+      "#root input,#root select,#root textarea{font-size:16px}",
+      "@media(max-width:640px){#root button{min-width:44px}}",
+      ":root{--editor-dim:#a8a894}",
+      "@media(prefers-color-scheme:dark){:root{--editor-dim:#9a9a8c}}",
+      ".p3-skip{position:fixed;left:12px;top:-80px;z-index:100;background:var(--text,#171713);color:var(--accent,#f7df1e);",
+      "padding:12px 18px;border-radius:999px;font-weight:800;text-decoration:none;transition:top .15s}",
+      ".p3-skip:focus{top:12px}",
+      ".p3-editor-hint{font-size:13px;color:var(--dim,#5d5d54);margin-top:8px;line-height:1.5}",
+      ".p3-editor-hint kbd{font-family:'JetBrains Mono',monospace;background:var(--surface-alt,#f1f1ea);",
+      "border:1px solid var(--border,#e3e3d8);border-bottom-width:2px;border-radius:6px;padding:0 6px;font-size:12px}",
+      ".p3-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}",
+      "@media(prefers-reduced-motion:reduce){#root *,#root *::before,#root *::after{animation-duration:.01ms!important;",
+      "animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}"
+    ].join("\n");
+    document.head.appendChild(css);
+
+    var skip = document.createElement("a");
+    skip.className = "p3-skip"; skip.href = "#p3-conteudo";
+    skip.textContent = "Pular para o conteúdo";
+    skip.addEventListener("click", function (e) {
+      e.preventDefault();
+      var main = document.querySelector("#root main") || document.querySelector("#root h1");
+      if (main) { main.setAttribute("tabindex", "-1"); main.focus(); main.scrollIntoView(); }
+    });
+    document.body.insertBefore(skip, document.body.firstChild);
+
+    var live = document.createElement("div");
+    live.className = "p3-sr-only"; live.setAttribute("aria-live", "polite"); live.setAttribute("role", "status");
+    document.body.appendChild(live);
+    window.__p3Announce = function (msg) { live.textContent = ""; setTimeout(function () { live.textContent = msg; }, 30); };
+
+    /* Esc + Tab sai do editor (Tab sozinho indenta) */
+    document.addEventListener("keydown", function (e) {
+      var t = e.target;
+      var isEditor = t && t.tagName === "TEXTAREA" && t.getAttribute("aria-label") === "Editor de código do exercício";
+      if (!isEditor) { editorEscapeArmed = false; return; }
+      if (e.key === "Escape") {
+        editorEscapeArmed = true;
+        window.__p3Announce("Pressione Tab para sair do editor, ou continue digitando para ficar.");
+        return;
+      }
+      if (e.key === "Tab" && editorEscapeArmed) {
+        editorEscapeArmed = false;
+        e.stopPropagation(); /* não deixa o editor indentar: o foco anda normalmente */
+        return;
+      }
+      if (e.key !== "Shift") editorEscapeArmed = false;
+    }, true);
+
+    enhanceDom();
+    var queued = false;
+    var observer = new MutationObserver(function () {
+      if (queued) return;
+      queued = true;
+      setTimeout(function () { queued = false; enhanceDom(); }, 120);
+    });
+    observer.observe(document.getElementById("root") || document.body, { childList: true, subtree: true });
+  }
+  var lastAnnounced = "";
+  function enhanceDom() {
+    var main = document.querySelector("#root main");
+    if (main && !main.id) main.id = "p3-conteudo";
+    var editor = document.querySelector('#root textarea[aria-label="Editor de código do exercício"]');
+    if (editor && !editor.dataset.p3Enhanced) {
+      editor.dataset.p3Enhanced = "1";
+      editor.setAttribute("aria-keyshortcuts", "Control+Enter");
+      editor.setAttribute("aria-describedby", "p3-editor-hint");
+      var hint = document.createElement("p");
+      hint.className = "p3-editor-hint"; hint.id = "p3-editor-hint";
+      hint.innerHTML = "Atalhos do editor: <kbd>Ctrl</kbd>+<kbd>Enter</kbd> executa os testes · " +
+        "<kbd>Tab</kbd> indenta · <kbd>Esc</kbd> e depois <kbd>Tab</kbd> sai do editor pelo teclado.";
+      var box = editor.closest("div");
+      var anchor = box && box.parentElement ? box : editor;
+      if (anchor.parentElement) anchor.parentElement.insertBefore(hint, anchor.nextSibling);
+    }
+    /* anuncia resultado para leitor de tela */
+    var root = document.getElementById("root");
+    if (root) {
+      var text = root.textContent || "";
+      var sig = null;
+      if (text.indexOf("Exercício resolvido!") >= 0) sig = "ok";
+      else if (/Ainda não|testes? (falh|não pass)/i.test(text)) sig = "fail";
+      if (sig && sig !== lastAnnounced) {
+        lastAnnounced = sig;
+        window.__p3Announce(sig === "ok" ? "Exercício resolvido. Todos os testes passaram."
+          : "Ainda não passou. Veja o resultado dos testes abaixo do editor.");
+      } else if (!sig) lastAnnounced = "";
+    }
+  }
+
+  /* ---------- interface ---------- */
+  var overlay = null, currentTab = "certificado";
+  var certLevel = null, flashChapter = CHAPTERS[0].id, flashIndex = 0, flashFlipped = false, flashOrder = null;
+  var glossaryQuery = "";
+  var launcher = null, toastEl = null, toastTimer = null;
+
+  function toast(msg) {
+    if (toastEl) toastEl.remove();
+    toastEl = document.createElement("div");
+    toastEl.className = "p3-toast"; toastEl.setAttribute("role", "status");
+    toastEl.textContent = msg;
+    document.body.appendChild(toastEl);
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { if (toastEl) toastEl.remove(); }, 5200);
+  }
+  function refreshLauncher() {
+    if (!launcher) return;
+    var s = progressSummary();
+    var pendingCert = s.closed.filter(function (l) { return !store.certDownloaded[l]; }).length;
+    launcher.innerHTML = '<span class="p3-launcher-full">Certificado e ferramentas</span><span class="p3-launcher-short">Ferramentas</span>' +
+      (pendingCert ? '<span class="p3-badge">' + pendingCert + "</span>" : "");
+    launcher.setAttribute("aria-label", "Abrir certificado, compartilhar, exportar, flashcards, glossário e app offline." +
+      (pendingCert ? " Você tem " + pendingCert + " certificado(s) de nível fechado para baixar." : ""));
+  }
+  function setupUI() {
+    var css = document.createElement("style");
+    css.textContent = [
+      ".p3-launcher{position:fixed;left:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;",
+      "background:var(--accent,#f7df1e);color:#171713;border:2px solid var(--text,#171713);border-radius:999px;",
+      "padding:10px 16px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25);min-height:44px}",
+      ".p3-badge{background:#171713;color:#f7df1e;border-radius:999px;padding:0 8px;margin-left:6px}",
+      ".p3-overlay{position:fixed;inset:0;z-index:70;background:rgba(10,10,8,.55);display:flex;align-items:flex-end;justify-content:center}",
+      "@media(min-width:720px){.p3-overlay{align-items:center;padding:24px}}",
+      ".p3-panel{background:var(--bg,#fbfbf8);color:var(--text,#171713);width:100%;max-width:880px;max-height:92dvh;overflow:auto;",
+      "border-radius:20px 20px 0 0;padding:20px 20px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}",
+      "@media(min-width:720px){.p3-panel{border-radius:20px}}",
+      ".p3-panel h2{font-size:24px;font-weight:800;margin:0}",
+      ".p3-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}",
+      ".p3-tab{border:1px solid var(--border,#ccc);background:var(--surface,#fff);color:var(--text,#171713);border-radius:999px;",
+      "padding:8px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}",
+      ".p3-tab[aria-selected=true]{background:var(--text,#171713);color:var(--accent,#f7df1e);border-color:var(--text,#171713)}",
+      ".p3-card{border:1px solid var(--border,#e3e3d8);background:var(--surface,#fff);border-radius:16px;padding:16px;margin:12px 0}",
+      ".p3-card h3{margin:0 0 6px;font-size:17px}.p3-dim{color:var(--dim,#5d5d54);font-size:14px;line-height:1.55}",
+      ".p3-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}",
+      ".p3-btn{background:var(--accent,#f7df1e);color:#171713;border:2px solid var(--text,#171713);border-radius:999px;",
+      "padding:8px 16px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;min-height:44px}",
+      ".p3-btn:disabled{opacity:.45;cursor:not-allowed}",
+      ".p3-btn-ghost{background:transparent;color:var(--text,#171713);border:1px solid var(--border,#ccc);border-radius:999px;",
+      "padding:8px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}",
+      ".p3-chip{background:var(--surface-alt,#f1f1ea);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700;display:inline-block;margin:2px 4px 2px 0}",
+      ".p3-chip-hot{background:var(--accent,#f7df1e);color:#171713}",
+      ".p3-progress{height:10px;border-radius:999px;background:var(--surface-alt,#f1f1ea);overflow:hidden;margin:8px 0}",
+      ".p3-progress>div{height:100%;background:var(--accent,#f7df1e)}",
+      ".p3-input,.p3-select{width:100%;max-width:420px;padding:10px 12px;border-radius:12px;border:1px solid var(--border,#ccc);",
+      "font:inherit;font-size:16px;background:var(--surface,#fff);color:var(--text,#171713);min-height:44px}",
+      ".p3-label{display:block;font-weight:700;font-size:14px;margin:10px 0 6px}",
+      ".p3-code{background:var(--editor-bg,#171713);color:var(--editor-text,#f2f2e9);border-radius:12px;padding:12px 14px;",
+      "font-family:'JetBrains Mono',monospace;font-size:13px;white-space:pre-wrap;overflow-x:auto;margin:10px 0}",
+      ".p3-cert{width:100%;height:auto;border:1px solid var(--border,#e3e3d8);border-radius:12px;background:#fbfbf8}",
+      ".p3-level{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%;text-align:left;margin:8px 0;padding:12px 14px;",
+      "border-radius:12px;border:1px solid var(--border,#ccc);background:var(--surface,#fff);color:var(--text,#171713);font:inherit;cursor:pointer;min-height:44px}",
+      ".p3-level[aria-checked=true]{border-color:var(--text,#171713);background:var(--surface-alt,#f1f1ea);font-weight:700}",
+      ".p3-flash{width:100%;min-height:180px;border-radius:16px;border:2px solid var(--text,#171713);cursor:pointer;",
+      "background:var(--surface,#fff);color:var(--text,#171713);font:inherit;padding:22px;text-align:left}",
+      ".p3-flash .p3-flash-kind{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--dim,#5d5d54)}",
+      ".p3-flash .p3-flash-text{font-size:20px;font-weight:700;line-height:1.45;margin-top:10px}",
+      ".p3-gloss{border-bottom:1px solid var(--border,#e3e3d8);padding:10px 0}",
+      ".p3-gloss:last-child{border-bottom:none}",
+      ".p3-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));",
+      "z-index:80;background:var(--text,#171713);color:var(--bg,#fbfbf8);border-radius:999px;padding:10px 18px;font-weight:700;font-size:14px;max-width:92vw;text-align:center}",
+      ".p3-launcher-short{display:none}",
+      "@media(max-width:640px){.p3-launcher{font-size:13px;padding:8px 12px;left:auto;right:10px;bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}.p3-launcher-full{display:none}.p3-launcher-short{display:inline}}"
+    ].join("\n");
+    document.head.appendChild(css);
+    launcher = document.createElement("button");
+    launcher.type = "button";
+    launcher.className = "p3-launcher";
+    launcher.setAttribute("aria-haspopup", "dialog");
+    document.body.appendChild(launcher);
+    launcher.addEventListener("click", function () { openPanel("certificado"); });
+    refreshLauncher();
+    setInterval(refreshLauncher, 60000);
+  }
+  function openPanel(tab) {
+    currentTab = tab || currentTab;
+    if (!overlay) {
+      overlay = document.createElement("div");
+      overlay.className = "p3-overlay";
+      overlay.addEventListener("click", function (e) { if (e.target === overlay) closePanel(); });
+      document.body.appendChild(overlay);
+      document.addEventListener("keydown", onPanelKey);
+    }
+    renderPanel();
+    var close = overlay.querySelector('[data-p3="close"]');
+    if (close) close.focus();
+  }
+  function onPanelKey(e) {
+    if (e.key === "Escape") { closePanel(); return; }
+    if (e.key === "Tab" && overlay) {
+      var focusables = overlay.querySelectorAll('button:not(:disabled),input,select,[tabindex]');
+      if (!focusables.length) return;
+      var first = focusables[0], last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+  function closePanel() {
+    if (overlay) { overlay.remove(); overlay = null; document.removeEventListener("keydown", onPanelKey); }
+    if (launcher) launcher.focus();
+  }
+  function renderPanel() {
+    if (!overlay) return;
+    var tabs = [["certificado", "Certificado"], ["exportar", "Compartilhar e exportar"],
+      ["flashcards", "Flashcards"], ["glossario", "Glossário PT ↔ EN"], ["app", "App offline"]];
+    var body = currentTab === "certificado" ? certHTML()
+      : currentTab === "exportar" ? exportHTML()
+      : currentTab === "flashcards" ? flashHTML()
+      : currentTab === "glossario" ? glossaryHTML() : appHTML();
+    overlay.innerHTML = '<div class="p3-panel" role="dialog" aria-modal="true" aria-label="Certificado, compartilhar, exportar, flashcards, glossário e app offline">' +
+      '<div class="p3-row"><h2>Certificado e ferramentas</h2>' +
+      '<button type="button" class="p3-btn-ghost" data-p3="close">Fechar</button></div>' +
+      '<div class="p3-tabs" role="tablist">' + tabs.map(function (t) {
+        return '<button type="button" role="tab" class="p3-tab" data-p3-tab="' + t[0] + '" aria-selected="' +
+          (currentTab === t[0]) + '">' + esc(t[1]) + "</button>";
+      }).join("") + "</div>" + body + "</div>";
+    bindPanel();
+    if (currentTab === "certificado") paintCertificate();
+  }
+  function selectedLevelStat() {
+    var levels = levelStats();
+    var found = levels.filter(function (l) { return l.level === certLevel; })[0];
+    if (found) return found;
+    var closed = levels.filter(function (l) { return l.closed; });
+    return closed.length ? closed[closed.length - 1] : levels[0];
+  }
+  function paintCertificate() {
+    var canvas = overlay && overlay.querySelector("#p3-cert-canvas");
+    if (!canvas) return;
+    var stat = selectedLevelStat();
+    drawCertificate(canvas, stat, !stat.closed);
+  }
+  function certHTML() {
+    var levels = levelStats();
+    var stat = selectedLevelStat();
+    certLevel = stat.level;
+    var html = '<div class="p3-card"><h3>Certificado por nível fechado</h3>' +
+      '<p class="p3-dim">Feche todos os exercícios de um nível e baixe o certificado em imagem (PNG), ' +
+      'pronto para postar. Enquanto o nível não fecha, você vê a prévia com marca d\'água e o quanto falta.</p>' +
+      '<label class="p3-label" for="p3-name">Nome no certificado</label>' +
+      '<input class="p3-input" id="p3-name" type="text" autocomplete="name" placeholder="Ex.: Alberto Sena" value="' + esc(store.name) + '">' +
+      '<div role="radiogroup" aria-label="Nível do certificado" style="margin-top:12px">' +
+      levels.map(function (l) {
+        return '<button type="button" role="radio" class="p3-level" data-p3-level="' + esc(l.level) +
+          '" aria-checked="' + (l.level === stat.level) + '">' +
+          "<strong>" + esc(l.level) + "</strong>" +
+          '<span class="p3-chip' + (l.closed ? " p3-chip-hot" : "") + '">' +
+          (l.closed ? "fechado" : l.done + "/" + l.total + " exercícios") + "</span>" +
+          (store.certDownloaded[l.level] ? '<span class="p3-dim">baixado em ' + esc(store.certDownloaded[l.level]) + "</span>" : "") +
+          "</button>";
+      }).join("") + "</div></div>";
+    html += '<div class="p3-card"><canvas class="p3-cert" id="p3-cert-canvas" width="1600" height="1131" ' +
+      'role="img" aria-label="Prévia do certificado do nível ' + esc(stat.level) + '"></canvas>' +
+      '<div class="p3-row" style="margin-top:12px">' +
+      '<span class="p3-dim">' + (stat.closed
+        ? "Nível fechado: pode baixar e compartilhar."
+        : "Faltam " + (stat.total - stat.done) + " exercício(s) para fechar " + esc(stat.level) + ".") + "</span>" +
+      '<span style="display:flex;gap:8px;flex-wrap:wrap">' +
+      '<button type="button" class="p3-btn" data-p3="cert-download"' + (stat.closed ? "" : " disabled") + ">Baixar certificado (PNG)</button>" +
+      '<button type="button" class="p3-btn-ghost" data-p3="cert-share"' + (stat.closed ? "" : " disabled") + ">Compartilhar imagem</button>" +
+      "</span></div></div>";
+    return html;
+  }
+  function exportHTML() {
+    var s = progressSummary();
+    var solved = solvedExercises();
+    var projects = solved.filter(function (i) { return PROJECT_CHAPTERS[i.ex.chapter]; }).length;
+    return '<div class="p3-card"><h3>Seu progresso</h3>' +
+      '<p><span class="p3-chip p3-chip-hot">' + s.done + "/" + s.total + " exercícios (" + s.pct + '%)</span>' +
+      '<span class="p3-chip">' + s.xp.toLocaleString("pt-BR") + " XP</span>" +
+      '<span class="p3-chip">' + s.chaptersRead + "/" + CHAPTERS.length + " capítulos lidos</span>" +
+      (s.closed.length ? '<span class="p3-chip">Níveis fechados: ' + esc(s.closed.join(", ")) + "</span>" : "") + "</p>" +
+      '<div class="p3-progress" role="progressbar" aria-valuenow="' + s.pct + '" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do curso"><div style="width:' + s.pct + '%"></div></div>' +
+      '<div class="p3-row"><span class="p3-dim">Compartilhe onde quiser; se o navegador não tiver compartilhamento, copiamos o texto.</span>' +
+      '<span style="display:flex;gap:8px;flex-wrap:wrap">' +
+      '<button type="button" class="p3-btn" data-p3="share">Compartilhar progresso</button>' +
+      '<button type="button" class="p3-btn-ghost" data-p3="copy-share">Copiar texto</button></span></div></div>' +
+      '<div class="p3-card"><h3>Exportar portfólio (GitHub)</h3>' +
+      '<p class="p3-dim">' + solved.length + " solução(ões) resolvida(s) com código, incluindo " + projects +
+      ' de capítulos-projeto. O ZIP traz <strong>README.md</strong> gerado com seu progresso, ' +
+      "<strong>solucoes/</strong> e <strong>projetos/</strong> organizados por capítulo — crie um repositório, " +
+      "descompacte e suba os arquivos: vira portfólio.</p>" +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
+      '<button type="button" class="p3-btn" data-p3="export-zip">Baixar portfólio (.zip)</button>' +
+      '<button type="button" class="p3-btn-ghost" data-p3="export-readme">Só o README.md</button>' +
+      '<button type="button" class="p3-btn-ghost" data-p3="export-md">Soluções em Markdown</button>' +
+      "</div></div>";
+  }
+  function flashCardsFor(chapterId) {
+    var data = CARDS[chapterId];
+    return data ? data.cards : [];
+  }
+  function flashHTML() {
+    var chapter = CH[flashChapter] || CHAPTERS[0];
+    var data = CARDS[chapter.id] || { cheat: "", code: "", cards: [] };
+    var cards = flashCardsFor(chapter.id);
+    if (!flashOrder || flashOrder.chapter !== chapter.id) {
+      flashOrder = { chapter: chapter.id, order: cards.map(function (_, i) { return i; }) };
+      flashIndex = 0; flashFlipped = false;
+    }
+    var cardIdx = flashOrder.order[flashIndex % Math.max(cards.length, 1)] || 0;
+    var card = cards[cardIdx] || ["", ""];
+    var knownKey = chapter.id + ":" + cardIdx;
+    var knownCount = Object.keys(store.knownCards).filter(function (k) { return store.knownCards[k]; }).length;
+    var totalCards = CHAPTERS.reduce(function (n, c) { return n + flashCardsFor(c.id).length; }, 0);
+    var options = CHAPTERS.map(function (c) {
+      return '<option value="' + esc(c.id) + '"' + (c.id === chapter.id ? " selected" : "") + ">" +
+        esc(c.title) + " (" + esc(c.level) + ")</option>";
+    }).join("");
+    return '<div class="p3-card"><h3>Flashcards e cheat sheet</h3>' +
+      '<p class="p3-dim">' + totalCards + " cartões em " + CHAPTERS.length + " capítulos · " + knownCount +
+      ' marcados como "já sei". Toque no cartão para virar.</p>' +
+      '<label class="p3-label" for="p3-flash-chapter">Capítulo</label>' +
+      '<select class="p3-select" id="p3-flash-chapter">' + options + "</select>" +
+      '<p style="margin-top:14px"><strong>Cheat sheet:</strong> ' + esc(data.cheat) + "</p>" +
+      '<div class="p3-code">' + esc(data.code) + "</div></div>" +
+      '<div class="p3-card">' +
+      '<button type="button" class="p3-flash" data-p3="flash-flip" aria-pressed="' + flashFlipped + '" ' +
+      'aria-label="Cartão ' + (flashIndex + 1) + " de " + cards.length + ". " +
+      (flashFlipped ? "Resposta visível. Toque para voltar à pergunta." : "Pergunta visível. Toque para ver a resposta.") + '">' +
+      '<span class="p3-flash-kind">' + (flashFlipped ? "Resposta" : "Pergunta") + " · " + (flashIndex + 1) + "/" + cards.length + "</span>" +
+      '<span class="p3-flash-text" style="display:block">' + esc(flashFlipped ? card[1] : card[0]) + "</span></button>" +
+      '<div class="p3-row" style="margin-top:12px">' +
+      '<span style="display:flex;gap:8px;flex-wrap:wrap">' +
+      '<button type="button" class="p3-btn-ghost" data-p3="flash-prev">Anterior</button>' +
+      '<button type="button" class="p3-btn-ghost" data-p3="flash-next">Próximo</button>' +
+      '<button type="button" class="p3-btn-ghost" data-p3="flash-shuffle">Embaralhar</button></span>' +
+      '<button type="button" class="p3-btn" data-p3="flash-known" aria-pressed="' + !!store.knownCards[knownKey] + '">' +
+      (store.knownCards[knownKey] ? "Já sei ✓ (desmarcar)" : "Marcar como já sei") + "</button></div></div>" +
+      '<div class="p3-card"><h3>Exportar</h3>' +
+      '<p class="p3-dim">Anki: arquivo TSV (frente, verso, tags) para importar em Arquivo → Importar. ' +
+      "Cheat sheet em Markdown para guardar ou imprimir.</p>" +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap">' +
+      '<button type="button" class="p3-btn" data-p3="anki-chapter">Anki deste capítulo</button>' +
+      '<button type="button" class="p3-btn-ghost" data-p3="anki-all">Anki do curso todo</button>' +
+      '<button type="button" class="p3-btn-ghost" data-p3="cheat-md">Cheat sheet (.md)</button>' +
+      "</div></div>";
+  }
+  function glossaryHTML() {
+    var q = norm(glossaryQuery.trim());
+    var items = GLOSSARY.filter(function (g) {
+      return !q || norm(g[0]).indexOf(q) >= 0 || norm(g[1]).indexOf(q) >= 0 || norm(g[2]).indexOf(q) >= 0;
+    });
+    return '<div class="p3-card"><h3>Glossário PT ↔ EN</h3>' +
+      '<p class="p3-dim">' + GLOSSARY.length + " termos do curso nos dois idiomas. Busque em português ou inglês, com ou sem acento.</p>" +
+      '<label class="p3-label" for="p3-glossary-q">Buscar termo</label>' +
+      '<input class="p3-input" id="p3-glossary-q" type="search" placeholder="Ex.: closure, laço, promessa..." value="' + esc(glossaryQuery) + '">' +
+      '<p class="p3-dim" role="status">' + items.length + " termo(s) encontrado(s).</p>" +
+      (items.length ? items.map(function (g) {
+        return '<div class="p3-gloss"><strong>' + esc(g[0]) + "</strong> · <em>" + esc(g[1]) + "</em>" +
+          '<div class="p3-dim">' + esc(g[2]) + "</div></div>";
+      }).join("") : '<p class="p3-dim">Nada com esse termo. Tente parte da palavra, em PT ou EN.</p>') +
+      "</div>";
+  }
+  function appHTML() {
+    var status, action = "";
+    if (pwaState.installed) {
+      status = "Você já está usando o app instalado. Depois da primeira visita, o curso abre offline.";
+    } else if (pwaState.installable) {
+      status = "Este navegador oferece a instalação agora: um toque e o curso vira app, com ícone e offline.";
+      action = '<button type="button" class="p3-btn" data-p3="install">Instalar app</button>';
+    } else if (pwaState.eligible) {
+      status = "No site publicado, o navegador oferece a instalação pelo menu (⋮ → Instalar app / Adicionar à tela inicial). " +
+        "Depois de instalado e aberto uma vez, funciona offline" + (pwaState.swRegistered ? " — service worker já registrado nesta visita." : ".");
+    } else {
+      status = "A instalação fica disponível no site publicado do curso (GitHub Pages), onde manifest e service worker " +
+        "moram ao lado da página. Nesta prévia embutida nada é registrado, para não quebrar nada.";
+    }
+    return '<div class="p3-card"><h3>App instalável e offline (PWA)</h3>' +
+      '<p class="p3-dim">' + esc(status) + "</p>" +
+      (action ? '<p style="margin-top:10px">' + action + "</p>" : "") +
+      '<p class="p3-dim" style="margin-top:10px"><strong>Android/Chrome:</strong> menu ⋮ → Instalar app. ' +
+      "<strong>iPhone/Safari:</strong> Compartilhar → Adicionar à Tela de Início. " +
+      "<strong>Computador:</strong> ícone de instalar na barra de endereço.</p>" +
+      '<p class="p3-dim">Seu progresso continua salvo neste navegador/aparelho, instalado ou não.</p></div>' +
+      '<div class="p3-card"><h3>Acessibilidade</h3>' +
+      '<p class="p3-dim">Link “Pular para o conteúdo” no topo (Tab), foco visível reforçado, alvos de toque de pelo menos 44px, ' +
+      "resultado dos testes anunciado para leitor de tela e editor operável só com teclado: " +
+      "<strong>Ctrl+Enter</strong> executa, <strong>Tab</strong> indenta, <strong>Esc</strong> e depois <strong>Tab</strong> sai do editor. " +
+      "Movimento reduzido do sistema é respeitado.</p></div>";
+  }
+  function copyText(text, okMsg) {
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); toast(okMsg); }
+      catch (e) { toast("Não consegui copiar automaticamente. Selecione o texto e copie manualmente."); }
+      ta.remove();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { toast(okMsg); }, fallback);
+    } else fallback();
+  }
+  function bindPanel() {
+    overlay.querySelector('[data-p3="close"]').addEventListener("click", closePanel);
+    overlay.querySelectorAll("[data-p3-tab]").forEach(function (b) {
+      b.addEventListener("click", function () { currentTab = b.dataset.p3Tab; renderPanel(); });
+    });
+    overlay.querySelectorAll("[data-p3-level]").forEach(function (b) {
+      b.addEventListener("click", function () { certLevel = b.dataset.p3Level; renderPanel(); });
+    });
+    var nameInput = overlay.querySelector("#p3-name");
+    if (nameInput) nameInput.addEventListener("input", function () {
+      store.name = nameInput.value; saveStore(); paintCertificate();
+    });
+    var flashSelect = overlay.querySelector("#p3-flash-chapter");
+    if (flashSelect) flashSelect.addEventListener("change", function () {
+      flashChapter = flashSelect.value; flashOrder = null; renderPanel();
+    });
+    var glossInput = overlay.querySelector("#p3-glossary-q");
+    if (glossInput) glossInput.addEventListener("input", function () {
+      glossaryQuery = glossInput.value;
+      var pos = glossInput.selectionStart;
+      renderPanel();
+      var again = overlay.querySelector("#p3-glossary-q");
+      if (again) { again.focus(); try { again.setSelectionRange(pos, pos); } catch (e) {} }
+    });
+    overlay.querySelectorAll("[data-p3]").forEach(function (b) {
+      if (b.dataset.p3 === "close") return;
+      b.addEventListener("click", function () { handleAction(b.dataset.p3); });
+    });
+  }
+  function handleAction(action) {
+    var stat, canvas;
+    if (action === "cert-download" || action === "cert-share") {
+      stat = selectedLevelStat();
+      if (!stat.closed) { toast("Feche o nível " + stat.level + " para baixar o certificado."); return; }
+      canvas = document.createElement("canvas");
+      drawCertificate(canvas, stat, false);
+      canvas.toBlob(function (blob) {
+        if (!blob) { toast("Não consegui gerar a imagem do certificado."); return; }
+        var filename = "certificado-javascript-" + slugify(stat.level) + ".png";
+        if (action === "cert-share" && navigator.canShare) {
+          var file = new File([blob], filename, { type: "image/png" });
+          if (navigator.canShare({ files: [file] })) {
+            navigator.share({ files: [file], title: "Certificado — Curso de JavaScript",
+              text: "Fechei o nível " + stat.level + " do Curso de JavaScript! " + SITE_URL })
+              .catch(function () {});
+            return;
+          }
+        }
+        downloadBlob(blob, filename);
+        store.certDownloaded[stat.level] = new Date().toLocaleDateString("pt-BR");
+        saveStore(); refreshLauncher(); renderPanel();
+        toast("Certificado do nível " + stat.level + " baixado. Parabéns!");
+      }, "image/png");
+    } else if (action === "share") {
+      var text = shareText();
+      if (navigator.share) {
+        navigator.share({ title: "Meu progresso no Curso de JavaScript", text: text, url: SITE_URL })
+          .catch(function () {});
+      } else copyText(text, "Texto do progresso copiado — cole onde quiser compartilhar.");
+    } else if (action === "copy-share") {
+      copyText(shareText(), "Texto do progresso copiado.");
+    } else if (action === "export-zip") {
+      var data = exportFiles();
+      downloadBlob(makeZip(data.files), "curso-javascript-portfolio.zip");
+      toast(data.solved.length
+        ? "Portfólio baixado: README + " + data.solved.length + " solução(ões). Suba para um repositório no GitHub."
+        : "Portfólio baixado com o README. Resolva exercícios para incluir as soluções.");
+    } else if (action === "export-readme") {
+      downloadText(exportFiles().files[0].text, "README.md", "text/markdown;charset=utf-8");
+      toast("README.md baixado.");
+    } else if (action === "export-md") {
+      downloadText(solutionsMarkdown(), "solucoes-curso-javascript.md", "text/markdown;charset=utf-8");
+      toast("Soluções em Markdown baixadas.");
+    } else if (action === "flash-flip") {
+      flashFlipped = !flashFlipped; renderPanel();
+      var flip = overlay.querySelector('[data-p3="flash-flip"]');
+      if (flip) flip.focus();
+    } else if (action === "flash-next" || action === "flash-prev") {
+      var cards = flashCardsFor(flashChapter);
+      flashIndex = (flashIndex + (action === "flash-next" ? 1 : -1) + cards.length) % cards.length;
+      flashFlipped = false; renderPanel();
+    } else if (action === "flash-shuffle") {
+      var order = flashOrder.order.slice();
+      for (var i = order.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = order[i]; order[i] = order[j]; order[j] = tmp;
+      }
+      flashOrder.order = order; flashIndex = 0; flashFlipped = false; renderPanel();
+      toast("Cartões embaralhados.");
+    } else if (action === "flash-known") {
+      var cardIdx = flashOrder.order[flashIndex] || 0;
+      var key = flashChapter + ":" + cardIdx;
+      if (store.knownCards[key]) delete store.knownCards[key]; else store.knownCards[key] = true;
+      saveStore(); renderPanel();
+    } else if (action === "anki-chapter") {
+      downloadText(ankiTSV(flashChapter), "flashcards-" + flashChapter + ".tsv", "text/tab-separated-values;charset=utf-8");
+      toast("TSV do capítulo baixado — importe no Anki (Arquivo → Importar).");
+    } else if (action === "anki-all") {
+      downloadText(ankiTSV(null), "flashcards-curso-javascript.tsv", "text/tab-separated-values;charset=utf-8");
+      toast("TSV do curso todo baixado — importe no Anki (Arquivo → Importar).");
+    } else if (action === "cheat-md") {
+      downloadText(cheatMarkdown(null), "cheat-sheet-curso-javascript.md", "text/markdown;charset=utf-8");
+      toast("Cheat sheet de todos os capítulos baixada.");
+    } else if (action === "install") {
+      if (!deferredInstall) { toast("O navegador ainda não ofereceu a instalação; use o menu dele."); return; }
+      deferredInstall["prompt"]();
+      deferredInstall.userChoice.then(function (choice) {
+        if (choice && choice.outcome === "accepted") toast("Instalando o app do curso...");
+        deferredInstall = null; pwaState.installable = false;
+        if (overlay && currentTab === "app") renderPanel();
+      }).catch(function () {});
+    }
+  }
+
+  /* ---------- inicialização ---------- */
+  setupPWA();
+  setupAccessibility();
+  setupUI();
+  window.__CURSO_PACOTE3__ = { makeZip: makeZip, crc32: crc32, ankiTSV: ankiTSV,
+    cheatMarkdown: cheatMarkdown, shareText: shareText, levelStats: levelStats,
+    drawCertificate: drawCertificate, glossary: GLOSSARY, cards: CARDS };
+})();
 </script>
 </body>
 </html>
