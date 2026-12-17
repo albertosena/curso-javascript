@@ -7,7 +7,7 @@ Plataforma de curso de JavaScript em português, com exercícios de fixação ex
 ## O que tem dentro
 
 - **26 capítulos** em cinco níveis: Fundamentos, Intermediário, Avançado, Projeto final e **Ultra avançado**
-- **141 exercícios** com editor de código no navegador, testes automáticos, dicas progressivas e solução opcional
+- **148 exercícios** com editor de código no navegador, testes automáticos, dicas progressivas e solução opcional
 - Um **desafio especialista** fechando cada capítulo — nível de entrevista sênior e código de produção
 - Teoria completa em cada módulo: tudo o que o aluno precisa para resolver os exercícios está na parte teórica, com exemplos executáveis
 - Nível ultra avançado com metaprogramação (Proxy/Reflect/Symbol), concorrência de produção, estruturas de dados avançadas, parsers e máquinas de estado, reatividade/arquitetura e performance/imutabilidade
