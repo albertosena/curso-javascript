@@ -6712,5 +6712,727 @@ window.addEventListener("message", async function (event) {
 `);return y.jsxDEV("div",{className:"flex flex-col gap-3",children:d.map((h,x)=>{let E=h.split(`
 `);if(E.every((R)=>R.startsWith("- ")))return y.jsxDEV("ul",{className:"flex list-disc flex-col gap-1.5 pl-6",children:E.map((R,k)=>y.jsxDEV("li",{className:"leading-relaxed",children:y.jsxDEV(nm,{text:R.slice(2)},void 0,!1,void 0,this)},k,!1,void 0,this))},x,!1,void 0,this);return y.jsxDEV("p",{className:"max-w-prose leading-relaxed",children:y.jsxDEV(nm,{text:h},void 0,!1,void 0,this)},x,!1,void 0,this)})},void 0,!1,void 0,this)}var Nh=r(rm()),rX=new Ob({defaultOptions:{queries:{retry:!1,refetchOnWindowFocus:!1}}}),AV=document.getElementById("root");if(!AV)throw Error("missing root element");LV.createRoot(AV).render(Nh.jsxDEV(CV.StrictMode,{children:Nh.jsxDEV(zb,{client:rX,children:Nh.jsxDEV(bV,{},void 0,!1,void 0,this)},void 0,!1,void 0,this)},void 0,!1,void 0,this));})();
 </script>
-  </body>
+  
+<script>
+/* Pacote 1 — Retenção + feedback (camada aditiva; não altera capítulos nem IDs) */
+(function () {
+  "use strict";
+  var CATALOG = {"chapters": [{"id": "variaveis", "title": "Variáveis e tipos de dados", "level": "Fundamentos", "expected": 10}, {"id": "funcoes", "title": "Funções", "level": "Fundamentos", "expected": 9}, {"id": "condicionais", "title": "Operadores e condicionais", "level": "Fundamentos", "expected": 7}, {"id": "loops", "title": "Laços de repetição", "level": "Fundamentos", "expected": 7}, {"id": "arrays", "title": "Arrays e seus métodos", "level": "Fundamentos", "expected": 7}, {"id": "objetos", "title": "Objetos", "level": "Fundamentos", "expected": 5}, {"id": "strings-moderno", "title": "Strings e sintaxe moderna", "level": "Fundamentos", "expected": 6}, {"id": "assincrono", "title": "JavaScript assíncrono", "level": "Fundamentos", "expected": 7}, {"id": "escopo-closures", "title": "Escopo, closures e callbacks", "level": "Intermediário", "expected": 9}, {"id": "manipulacao-dados", "title": "Manipulação de dados no mundo real", "level": "Intermediário", "expected": 6}, {"id": "classes", "title": "Classes e orientação a objetos", "level": "Intermediário", "expected": 8}, {"id": "estruturas-dia-a-dia", "title": "Map, Set, JSON e datas", "level": "Intermediário", "expected": 6}, {"id": "dom-eventos", "title": "DOM e eventos: JavaScript na página", "level": "Intermediário", "expected": 13}, {"id": "async-avancado", "title": "Assíncrono avançado e APIs", "level": "Intermediário", "expected": 7}, {"id": "funcional", "title": "Programação funcional", "level": "Avançado", "expected": 5}, {"id": "regex", "title": "Expressões regulares", "level": "Avançado", "expected": 9}, {"id": "modulos", "title": "Módulos: organizando programas grandes", "level": "Avançado", "expected": 4}, {"id": "como-funciona", "title": "Como o JavaScript funciona por dentro", "level": "Avançado", "expected": 8}, {"id": "geradores", "title": "Iteradores e geradores", "level": "Avançado", "expected": 5}, {"id": "algoritmos", "title": "Algoritmos e estruturas de dados", "level": "Avançado", "expected": 10}, {"id": "projeto-linguagem", "title": "Projeto: sua própria linguagem", "level": "Avançado", "expected": 4}, {"id": "projeto-plataforma", "title": "Projeto: o jogo de plataforma", "level": "Avançado", "expected": 5}, {"id": "canvas-svg", "title": "Desenhando com canvas e SVG", "level": "Avançado", "expected": 5}, {"id": "http-formularios", "title": "HTTP e formulários", "level": "Avançado", "expected": 5}, {"id": "projeto-pixel-art", "title": "Projeto: o editor de pixel art", "level": "Avançado", "expected": 5}, {"id": "node", "title": "Node.js: JavaScript fora do navegador", "level": "Avançado", "expected": 5}, {"id": "projeto-troca-habilidades", "title": "Projeto: o site de troca de habilidades", "level": "Avançado", "expected": 5}, {"id": "projeto-final", "title": "Projeto final: um sistema completo", "level": "Projeto final", "expected": 5}, {"id": "metaprogramacao", "title": "Metaprogramação: Proxy, Reflect e Symbol", "level": "Ultra avançado", "expected": 5}, {"id": "concorrencia-producao", "title": "Concorrência de produção", "level": "Ultra avançado", "expected": 5}, {"id": "estruturas-avancadas", "title": "Estruturas de dados avançadas", "level": "Ultra avançado", "expected": 5}, {"id": "parsers-estado", "title": "Parsers e máquinas de estado", "level": "Ultra avançado", "expected": 5}, {"id": "reatividade-arquitetura", "title": "Reatividade e arquitetura", "level": "Ultra avançado", "expected": 5}, {"id": "performance-imutabilidade", "title": "Performance, memória e imutabilidade", "level": "Ultra avançado", "expected": 5}], "exercises": [{"id": "variaveis-4", "title": "Do formulário para o cálculo", "difficulty": "médio", "chapter": "variaveis", "sol_chars": 239, "sol_lines": 7, "methods": ["const"]}, {"id": "funcoes-4", "title": "Compondo funções", "difficulty": "médio", "chapter": "funcoes", "sol_chars": 255, "sol_lines": 10, "methods": []}, {"id": "condicionais-4", "title": "Dia da semana com switch", "difficulty": "médio", "chapter": "condicionais", "sol_chars": 375, "sol_lines": 16, "methods": []}, {"id": "loops-4", "title": "Somando só os pares", "difficulty": "médio", "chapter": "loops", "sol_chars": 204, "sol_lines": 11, "methods": ["let"]}, {"id": "arrays-4", "title": "Ordenando sem bagunçar o original", "difficulty": "médio", "chapter": "arrays", "sol_chars": 176, "sol_lines": 7, "methods": ["sort", "...", "=>", "const"]}, {"id": "objetos-4", "title": "Somando os valores de um objeto", "difficulty": "médio", "chapter": "objetos", "sol_chars": 180, "sol_lines": 6, "methods": ["reduce", "Object.values", "=>"]}, {"id": "strings-4", "title": "Acessando dados que podem não existir", "difficulty": "médio", "chapter": "strings-moderno", "sol_chars": 214, "sol_lines": 6, "methods": ["?.", "??"]}, {"id": "assincrono-4", "title": "Tratando o erro da busca", "difficulty": "médio", "chapter": "assincrono", "sol_chars": 369, "sol_lines": 16, "methods": ["async", "await", "const"]}, {"id": "closures-1", "title": "Contador com memória", "difficulty": "médio", "chapter": "escopo-closures", "sol_chars": 187, "sol_lines": 11, "methods": ["const", "let"]}, {"id": "closures-2", "title": "Fábrica de multiplicadores", "difficulty": "médio", "chapter": "escopo-closures", "sol_chars": 182, "sol_lines": 7, "methods": ["=>", "const"]}, {"id": "closures-3", "title": "Seu próprio map", "difficulty": "médio", "chapter": "escopo-closures", "sol_chars": 260, "sol_lines": 10, "methods": ["=>", "const"]}, {"id": "closures-4", "title": "Fibonacci recursivo", "difficulty": "difícil", "chapter": "escopo-closures", "sol_chars": 150, "sol_lines": 7, "methods": []}, {"id": "closures-limitador", "title": "Limitador com memória", "difficulty": "médio", "chapter": "escopo-closures", "sol_chars": 219, "sol_lines": 10, "methods": ["=>", "const", "let"]}, {"id": "pilha-ordem", "title": "Quem espera quem na pilha", "difficulty": "médio", "chapter": "escopo-closures", "sol_chars": 424, "sol_lines": 24, "methods": ["const"]}, {"id": "recursao-caminho", "title": "Encontrando um caminho", "difficulty": "difícil", "chapter": "escopo-closures", "sol_chars": 383, "sol_lines": 15, "methods": ["??"]}, {"id": "closures-laco", "title": "Seu próprio laço", "difficulty": "médio", "chapter": "escopo-closures", "sol_chars": 182, "sol_lines": 8, "methods": ["test", "=>", "while"]}, {"id": "dados-1", "title": "Total das vendas aprovadas", "difficulty": "médio", "chapter": "manipulacao-dados", "sol_chars": 395, "sol_lines": 13, "methods": ["map", "filter", "reduce", "=>", "const"]}, {"id": "dados-2", "title": "Agrupando por categoria", "difficulty": "difícil", "chapter": "manipulacao-dados", "sol_chars": 395, "sol_lines": 14, "methods": ["reduce", "??", "=>", "const"]}, {"id": "dados-3", "title": "Top alunos da turma", "difficulty": "médio", "chapter": "manipulacao-dados", "sol_chars": 293, "sol_lines": 13, "methods": ["map", "slice", "sort", "...", "=>", "const"]}, {"id": "dados-4", "title": "Atualizando um preço sem mutar", "difficulty": "médio", "chapter": "manipulacao-dados", "sol_chars": 316, "sol_lines": 12, "methods": ["map", "...", "=>", "const"]}, {"id": "dados-correlacao", "title": "Da tabela de frequências à correlação", "difficulty": "difícil", "chapter": "manipulacao-dados", "sol_chars": 1093, "sol_lines": 39, "methods": ["includes", "const", "let"]}, {"id": "dados-direcao", "title": "A direção de escrita dominante", "difficulty": "difícil", "chapter": "manipulacao-dados", "sol_chars": 1227, "sol_lines": 27, "methods": ["reduce", "find", "some", "=>", "const"]}, {"id": "classes-1", "title": "Conta bancária", "difficulty": "médio", "chapter": "classes", "sol_chars": 476, "sol_lines": 23, "methods": ["class", "const"]}, {"id": "classes-2", "title": "Gerente herda de funcionário", "difficulty": "médio", "chapter": "classes", "sol_chars": 494, "sol_lines": 24, "methods": ["class", "extends", "const"]}, {"id": "classes-3", "title": "Retângulo com getter e fábrica", "difficulty": "médio", "chapter": "classes", "sol_chars": 421, "sol_lines": 22, "methods": ["class", "get ", "const"]}, {"id": "classes-vetor", "title": "Um tipo vetor", "difficulty": "médio", "chapter": "classes", "sol_chars": 557, "sol_lines": 22, "methods": ["class", "get ", "const"]}, {"id": "classes-conjunto", "title": "Um conjunto feito à mão", "difficulty": "médio", "chapter": "classes", "sol_chars": 688, "sol_lines": 30, "methods": ["filter", "includes", "class", "=>", "const"]}, {"id": "classes-conjunto-iteravel", "title": "Conjunto iterável", "difficulty": "difícil", "chapter": "classes", "sol_chars": 827, "sol_lines": 41, "methods": ["filter", "includes", "class", "Symbol", "=>", "const", "let"]}, {"id": "classes-polimorfismo", "title": "Formas que se descrevem", "difficulty": "médio", "chapter": "classes", "sol_chars": 635, "sol_lines": 34, "methods": ["reduce", "class", "get ", "=>", "const"]}, {"id": "estruturas-1", "title": "Contando palavras com Map", "difficulty": "médio", "chapter": "estruturas-dia-a-dia", "sol_chars": 294, "sol_lines": 10, "methods": ["map", "split", "Map", "??", "const"]}, {"id": "estruturas-2", "title": "Interseção de listas", "difficulty": "médio", "chapter": "estruturas-dia-a-dia", "sol_chars": 211, "sol_lines": 7, "methods": ["filter", "Set", "...", "=>", "const"]}, {"id": "estruturas-3", "title": "Cópia profunda com JSON", "difficulty": "médio", "chapter": "estruturas-dia-a-dia", "sol_chars": 252, "sol_lines": 8, "methods": ["JSON.parse", "JSON.stringify", "const"]}, {"id": "estruturas-4", "title": "Dias entre duas datas", "difficulty": "médio", "chapter": "estruturas-dia-a-dia", "sol_chars": 276, "sol_lines": 7, "methods": ["const"]}, {"id": "estruturas-mapa-seguro", "title": "Contando palavras sem cair na armadilha", "difficulty": "médio", "chapter": "estruturas-dia-a-dia", "sol_chars": 433, "sol_lines": 11, "methods": ["split", "JSON.stringify", "...", "const"]}, {"id": "dom-1", "title": "Mudando título e destaque", "difficulty": "fácil", "chapter": "dom-eventos", "sol_chars": 178, "sol_lines": 5, "methods": ["class", "const"]}, {"id": "dom-2", "title": "Contador de cliques", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 201, "sol_lines": 8, "methods": ["=>", "const", "let"]}, {"id": "dom-3", "title": "Adicionando itens à lista", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 415, "sol_lines": 16, "methods": ["=>", "const"]}, {"id": "dom-4", "title": "Saudação a partir do formulário", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 301, "sol_lines": 8, "methods": ["=>", "const"]}, {"id": "dom-5", "title": "Dissecando uma URL", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 419, "sol_lines": 17, "methods": ["slice", "let"]}, {"id": "dom-6", "title": "Tabela a partir dos dados", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 1030, "sol_lines": 30, "methods": ["Object.keys", "const"]}, {"id": "dom-7", "title": "Buscando elementos pela tag, na mão", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 489, "sol_lines": 16, "methods": ["const"]}, {"id": "dom-8", "title": "Órbita dupla: sol e lua", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 671, "sol_lines": 22, "methods": ["const", "let"]}, {"id": "dom-9", "title": "Abas com um ouvinte só", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 510, "sol_lines": 13, "methods": ["class", "=>", "const"]}, {"id": "dom-10", "title": "Termômetro controlado pelas setas", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 625, "sol_lines": 21, "methods": ["=>", "const", "let"]}, {"id": "dom-11", "title": "Busca com debounce", "difficulty": "difícil", "chapter": "dom-eventos", "sol_chars": 418, "sol_lines": 15, "methods": ["=>", "const", "let"]}, {"id": "dom-12", "title": "Rastro do ponteiro", "difficulty": "médio", "chapter": "dom-eventos", "sol_chars": 737, "sol_lines": 23, "methods": ["class", "=>", "const", "let"]}, {"id": "async-avancado-1", "title": "Buscando vários em paralelo", "difficulty": "médio", "chapter": "async-avancado", "sol_chars": 320, "sol_lines": 14, "methods": ["map", "Promise.all", "async", "await", "=>"]}, {"id": "async-avancado-2", "title": "Impondo um prazo com race", "difficulty": "difícil", "chapter": "async-avancado", "sol_chars": 306, "sol_lines": 9, "methods": ["Promise.race", "=>", "const"]}, {"id": "async-avancado-3", "title": "Tentando de novo: retry", "difficulty": "difícil", "chapter": "async-avancado", "sol_chars": 394, "sol_lines": 18, "methods": ["async", "await", "=>", "const", "let"]}, {"id": "async-avancado-4", "title": "Resumo com allSettled", "difficulty": "médio", "chapter": "async-avancado", "sol_chars": 441, "sol_lines": 14, "methods": ["map", "filter", "Set", "Promise.all", "Promise.allSettled", "async", "await", "=>", "const"]}, {"id": "async-avancado-5", "title": "Movimento por hora do dia", "difficulty": "difícil", "chapter": "async-avancado", "sol_chars": 706, "sol_lines": 25, "methods": ["async", "await", "=>", "const"]}, {"id": "async-avancado-6", "title": "Relatório sem perder linhas", "difficulty": "difícil", "chapter": "async-avancado", "sol_chars": 411, "sol_lines": 16, "methods": ["map", "join", "Promise.all", "async", "await", "=>", "const"]}, {"id": "funcional-1", "title": "Implementando o pipe", "difficulty": "difícil", "chapter": "funcional", "sol_chars": 197, "sol_lines": 10, "methods": ["reduce", "...", "=>", "const"]}, {"id": "funcional-2", "title": "Currying na prática", "difficulty": "médio", "chapter": "funcional", "sol_chars": 168, "sol_lines": 8, "methods": ["=>", "const"]}, {"id": "funcional-3", "title": "Memoizando uma função lenta", "difficulty": "difícil", "chapter": "funcional", "sol_chars": 427, "sol_lines": 18, "methods": ["Map", "=>", "const", "let"]}, {"id": "funcional-conjunto-persistente", "title": "Conjunto persistente", "difficulty": "difícil", "chapter": "funcional", "sol_chars": 752, "sol_lines": 28, "methods": ["filter", "includes", "class", "=>", "const"]}, {"id": "regex-1", "title": "Validando formato de e-mail", "difficulty": "médio", "chapter": "regex", "sol_chars": 179, "sol_lines": 6, "methods": ["test"]}, {"id": "regex-2", "title": "Extraindo hashtags", "difficulty": "médio", "chapter": "regex", "sol_chars": 256, "sol_lines": 7, "methods": ["map", "slice", "match", "??", "=>", "const"]}, {"id": "regex-3", "title": "Formatando telefone com grupos", "difficulty": "difícil", "chapter": "regex", "sol_chars": 196, "sol_lines": 6, "methods": ["replace"]}, {"id": "regex-4", "title": "Extraindo a data da frase", "difficulty": "médio", "chapter": "regex", "sol_chars": 347, "sol_lines": 12, "methods": ["const"]}, {"id": "regex-5", "title": "Procurando um termo qualquer", "difficulty": "difícil", "chapter": "regex", "sol_chars": 276, "sol_lines": 7, "methods": ["replace", "test", "const"]}, {"id": "regex-6", "title": "Reajustando preços no texto", "difficulty": "médio", "chapter": "regex", "sol_chars": 336, "sol_lines": 9, "methods": ["replace", "=>", "const"]}, {"id": "regex-7", "title": "Extraindo falas entre aspas", "difficulty": "médio", "chapter": "regex", "sol_chars": 292, "sol_lines": 10, "methods": ["match", "const"]}, {"id": "regex-8", "title": "Lendo a configuração da loja", "difficulty": "difícil", "chapter": "regex", "sol_chars": 619, "sol_lines": 24, "methods": ["split", "match", "test", "const", "let"]}, {"id": "modulos-1", "title": "Um módulo com estado privado", "difficulty": "médio", "chapter": "modulos", "sol_chars": 529, "sol_lines": 20, "methods": ["Object.keys", "??", "=>", "const"]}, {"id": "modulos-2", "title": "Seu próprio require", "difficulty": "difícil", "chapter": "modulos", "sol_chars": 672, "sol_lines": 27, "methods": ["=>", "const"]}, {"id": "modulos-3", "title": "Ordem de carregamento", "difficulty": "difícil", "chapter": "modulos", "sol_chars": 644, "sol_lines": 25, "methods": ["Set", "??", "const", "let"]}, {"id": "modulos-4", "title": "Um bundler em miniatura", "difficulty": "difícil", "chapter": "modulos", "sol_chars": 837, "sol_lines": 35, "methods": ["map", "filter", "join", "split", "replace", "match", "Set", "=>", "const"]}, {"id": "interno-1", "title": "Amarrando o this com bind", "difficulty": "difícil", "chapter": "como-funciona", "sol_chars": 177, "sol_lines": 9, "methods": ["const"]}, {"id": "interno-2", "title": "Herdando via protótipo", "difficulty": "médio", "chapter": "como-funciona", "sol_chars": 170, "sol_lines": 11, "methods": ["const"]}, {"id": "interno-3", "title": "Prevendo a ordem do event loop", "difficulty": "difícil", "chapter": "como-funciona", "sol_chars": 296, "sol_lines": 10, "methods": ["async", "await", "=>", "const"]}, {"id": "interno-testes", "title": "Um mini executor de testes", "difficulty": "médio", "chapter": "como-funciona", "sol_chars": 565, "sol_lines": 20, "methods": ["test", "=>", "const", "let"]}, {"id": "interno-retry", "title": "Tentando de novo, só no erro certo", "difficulty": "difícil", "chapter": "como-funciona", "sol_chars": 627, "sol_lines": 26, "methods": ["class", "extends", "let"]}, {"id": "interno-finally", "title": "O cofre que sempre fecha", "difficulty": "difícil", "chapter": "como-funciona", "sol_chars": 708, "sol_lines": 39, "methods": ["class", "get ", "=>", "const"]}, {"id": "interno-assert", "title": "Asserções que falham alto", "difficulty": "médio", "chapter": "como-funciona", "sol_chars": 253, "sol_lines": 10, "methods": []}, {"id": "geradores-1", "title": "Gerador de intervalo", "difficulty": "médio", "chapter": "geradores", "sol_chars": 149, "sol_lines": 7, "methods": ["function*", "yield", "...", "let"]}, {"id": "geradores-2", "title": "Pegando os primeiros N", "difficulty": "difícil", "chapter": "geradores", "sol_chars": 331, "sol_lines": 16, "methods": ["function*", "yield", "const", "let", "while"]}, {"id": "geradores-3", "title": "Objeto iterável à mão", "difficulty": "difícil", "chapter": "geradores", "sol_chars": 143, "sol_lines": 8, "methods": ["yield", "Symbol", "...", "const"]}, {"id": "geradores-4", "title": "Uma classe iterável", "difficulty": "médio", "chapter": "geradores", "sol_chars": 395, "sol_lines": 15, "methods": ["class", "yield", "Symbol", "...", "const", "let"]}, {"id": "algoritmos-1", "title": "Busca binária", "difficulty": "difícil", "chapter": "algoritmos", "sol_chars": 412, "sol_lines": 14, "methods": ["const", "let", "while"]}, {"id": "algoritmos-2", "title": "Uma pilha de verdade", "difficulty": "médio", "chapter": "algoritmos", "sol_chars": 439, "sol_lines": 27, "methods": ["class", "get ", "const"]}, {"id": "algoritmos-3", "title": "Dois números que somam o alvo", "difficulty": "difícil", "chapter": "algoritmos", "sol_chars": 361, "sol_lines": 12, "methods": ["Map", "const", "let"]}, {"id": "algoritmos-4", "title": "Palíndromo com dois ponteiros", "difficulty": "médio", "chapter": "algoritmos", "sol_chars": 381, "sol_lines": 15, "methods": ["replace", "const", "let", "while"]}, {"id": "algoritmos-grafo", "title": "Montando o grafo do bairro", "difficulty": "médio", "chapter": "algoritmos", "sol_chars": 461, "sol_lines": 16, "methods": ["map", "split", "=>", "const"]}, {"id": "algoritmos-estado", "title": "O estado que não se altera", "difficulty": "difícil", "chapter": "algoritmos", "sol_chars": 1318, "sol_lines": 40, "methods": ["map", "filter", "includes", "split", "class", "=>", "const"]}, {"id": "algoritmos-rota", "title": "Encontrando a rota mais curta", "difficulty": "difícil", "chapter": "algoritmos", "sol_chars": 745, "sol_lines": 24, "methods": ["some", "=>", "const", "let"]}, {"id": "algoritmos-compara", "title": "Medindo robôs com justiça", "difficulty": "difícil", "chapter": "algoritmos", "sol_chars": 2995, "sol_lines": 86, "methods": ["map", "filter", "reduce", "some", "includes", "slice", "split", "class", "=>", "const", "let"]}, {"id": "algoritmos-robo-eficiente", "title": "Um robô mais esperto", "difficulty": "difícil", "chapter": "algoritmos", "sol_chars": 2620, "sol_lines": 78, "methods": ["map", "filter", "some", "includes", "slice", "sort", "split", "class", "=>", "const", "let"]}, {"id": "linguagem-1", "title": "O parser da Ciranda", "difficulty": "difícil", "chapter": "projeto-linguagem", "sol_chars": 1604, "sol_lines": 48, "methods": ["slice", "const", "let", "while"]}, {"id": "linguagem-2", "title": "O avaliador e as formas especiais", "difficulty": "difícil", "chapter": "projeto-linguagem", "sol_chars": 4059, "sol_lines": 125, "methods": ["map", "slice", "...", "=>", "const", "let", "while"]}, {"id": "linguagem-3", "title": "Funções e closures na Ciranda", "difficulty": "difícil", "chapter": "projeto-linguagem", "sol_chars": 4739, "sol_lines": 147, "methods": ["map", "slice", "...", "=>", "const", "let", "while"]}, {"id": "linguagem-4", "title": "Listas e atribuição de verdade", "difficulty": "difícil", "chapter": "projeto-linguagem", "sol_chars": 5382, "sol_lines": 166, "methods": ["map", "slice", "...", "=>", "const", "let", "while"]}, {"id": "plataforma-1", "title": "Lendo o plano do nível", "difficulty": "médio", "chapter": "projeto-plataforma", "sol_chars": 781, "sol_lines": 28, "methods": ["map", "split", "...", "=>", "const"]}, {"id": "plataforma-2", "title": "O retângulo toca a grade?", "difficulty": "médio", "chapter": "projeto-plataforma", "sol_chars": 925, "sol_lines": 26, "methods": ["const", "let"]}, {"id": "plataforma-3", "title": "Gravidade, corrida e pulo", "difficulty": "difícil", "chapter": "projeto-plataforma", "sol_chars": 1774, "sol_lines": 52, "methods": ["...", "const", "let"]}, {"id": "plataforma-4", "title": "Atualizando o estado do jogo", "difficulty": "difícil", "chapter": "projeto-plataforma", "sol_chars": 3015, "sol_lines": 78, "methods": ["map", "filter", "find", "some", "...", "=>", "const", "let"]}, {"id": "plataforma-5", "title": "O jogo jogável: Serra Estrelada", "difficulty": "difícil", "chapter": "projeto-plataforma", "sol_chars": 0, "sol_lines": 0, "methods": []}, {"id": "canvas-1", "title": "Uma cena com formas", "difficulty": "fácil", "chapter": "canvas-svg", "sol_chars": 433, "sol_lines": 20, "methods": ["const"]}, {"id": "canvas-2", "title": "Gráfico de barras com rótulos", "difficulty": "médio", "chapter": "canvas-svg", "sol_chars": 719, "sol_lines": 23, "methods": ["map", "...", "=>", "const"]}, {"id": "canvas-3", "title": "Estrela e espiral", "difficulty": "médio", "chapter": "canvas-svg", "sol_chars": 1070, "sol_lines": 37, "methods": ["const", "let"]}, {"id": "canvas-4", "title": "Espelhando com transformações", "difficulty": "difícil", "chapter": "canvas-svg", "sol_chars": 614, "sol_lines": 25, "methods": ["Set", "const"]}, {"id": "canvas-5", "title": "A bola que quica: estado e desenho separados", "difficulty": "médio", "chapter": "canvas-svg", "sol_chars": 939, "sol_lines": 30, "methods": ["const", "let"]}, {"id": "http-1", "title": "Montando e lendo a query string", "difficulty": "médio", "chapter": "http-formularios", "sol_chars": 1152, "sol_lines": 32, "methods": ["indexOf", "slice", "join", "split", "Object.entries", "const"]}, {"id": "http-2", "title": "fetch que trata erro de verdade", "difficulty": "médio", "chapter": "http-formularios", "sol_chars": 410, "sol_lines": 14, "methods": ["async", "await", "=>", "const"]}, {"id": "http-3", "title": "Formulário sem recarregar a página", "difficulty": "médio", "chapter": "http-formularios", "sol_chars": 681, "sol_lines": 20, "methods": ["includes", "...", "=>", "const"]}, {"id": "http-4", "title": "Preferências que sobrevivem ao fechar a página", "difficulty": "médio", "chapter": "http-formularios", "sol_chars": 702, "sol_lines": 28, "methods": ["JSON.parse", "JSON.stringify", "??", "const", "let"]}, {"id": "http-5", "title": "Lendo o arquivo que a pessoa escolheu", "difficulty": "difícil", "chapter": "http-formularios", "sol_chars": 852, "sol_lines": 27, "methods": ["split", "JSON.stringify", "async", "await", "=>", "const"]}, {"id": "pixel-1", "title": "A classe Imagem, imutável", "difficulty": "médio", "chapter": "projeto-pixel-art", "sol_chars": 736, "sol_lines": 28, "methods": ["slice", "class", "const"]}, {"id": "pixel-2", "title": "O balde de tinta", "difficulty": "difícil", "chapter": "projeto-pixel-art", "sol_chars": 1618, "sol_lines": 46, "methods": ["slice", "Set", "class", "const", "let"]}, {"id": "pixel-3", "title": "Ferramentas que geram pixels: retângulo e círculo", "difficulty": "médio", "chapter": "projeto-pixel-art", "sol_chars": 1047, "sol_lines": 32, "methods": ["const", "let"]}, {"id": "pixel-4", "title": "Desfazer sem guardar cada pixel", "difficulty": "difícil", "chapter": "projeto-pixel-art", "sol_chars": 810, "sol_lines": 26, "methods": ["slice", "...", "let"]}, {"id": "pixel-5", "title": "O editor funcionando na prévia", "difficulty": "difícil", "chapter": "projeto-pixel-art", "sol_chars": 3126, "sol_lines": 83, "methods": ["slice", "Set", "class", "...", "=>", "const", "let"]}, {"id": "node-1", "title": "Argumentos da linha de comando", "difficulty": "fácil", "chapter": "node", "sol_chars": 846, "sol_lines": 28, "methods": ["indexOf", "slice", "...", "const", "let"]}, {"id": "node-2", "title": "Sistema de arquivos simulado", "difficulty": "médio", "chapter": "node", "sol_chars": 1558, "sol_lines": 43, "methods": ["some", "slice", "sort", "split", "Set", "Object.keys", "async", "...", "=>", "const"]}, {"id": "node-3", "title": "O roteador de requisições", "difficulty": "médio", "chapter": "node", "sol_chars": 1047, "sol_lines": 28, "methods": ["map", "slice", "split", "async", "...", "=>", "const", "let"]}, {"id": "node-4", "title": "Servidor de arquivos simulado, com segurança", "difficulty": "difícil", "chapter": "node", "sol_chars": 2201, "sol_lines": 52, "methods": ["some", "slice", "sort", "join", "split", "Set", "Object.keys", "async", "...", "??", "=>", "const", "let"]}, {"id": "node-5", "title": "Streams: juntando os pedaços", "difficulty": "difícil", "chapter": "node", "sol_chars": 880, "sol_lines": 30, "methods": ["join", "??", "=>", "const", "let"]}, {"id": "saberes-1", "title": "O servidor de palestras, simulado", "difficulty": "difícil", "chapter": "projeto-troca-habilidades", "sol_chars": 2412, "sol_lines": 61, "methods": ["split", "Object.values", "async", "=>", "const", "let"]}, {"id": "saberes-2", "title": "Long polling em miniatura", "difficulty": "difícil", "chapter": "projeto-troca-habilidades", "sol_chars": 1087, "sol_lines": 35, "methods": ["filter", "includes", "get ", "...", "=>", "const", "let"]}, {"id": "saberes-3", "title": "O cliente: ações viram requisições", "difficulty": "médio", "chapter": "projeto-troca-habilidades", "sol_chars": 1240, "sol_lines": 42, "methods": ["async", "await", "=>", "const"]}, {"id": "saberes-4", "title": "Servidor que lembra: persistência em disco simulada", "difficulty": "difícil", "chapter": "projeto-troca-habilidades", "sol_chars": 2695, "sol_lines": 71, "methods": ["split", "Object.values", "JSON.parse", "JSON.stringify", "async", "=>", "const", "let"]}, {"id": "saberes-5", "title": "A página das palestras, funcionando", "difficulty": "difícil", "chapter": "projeto-troca-habilidades", "sol_chars": 2448, "sol_lines": 72, "methods": ["map", "Object.assign", "class", "...", "=>", "const", "let"]}, {"id": "projeto-1", "title": "Carrinho de compras completo", "difficulty": "difícil", "chapter": "projeto-final", "sol_chars": 995, "sol_lines": 44, "methods": ["filter", "reduce", "find", "class", "get ", "=>", "const"]}, {"id": "projeto-2", "title": "Biblioteca com empréstimos", "difficulty": "difícil", "chapter": "projeto-final", "sol_chars": 894, "sol_lines": 33, "methods": ["map", "filter", "find", "class", "=>", "const"]}, {"id": "projeto-3", "title": "Relatório de vendas assíncrono", "difficulty": "difícil", "chapter": "projeto-final", "sol_chars": 682, "sol_lines": 22, "methods": ["filter", "reduce", "async", "await", "=>", "const"]}, {"id": "projeto-4", "title": "Validação de cadastro completa", "difficulty": "difícil", "chapter": "projeto-final", "sol_chars": 484, "sol_lines": 16, "methods": ["test", "const"]}, {"id": "variaveis-especialista", "title": "Desafio especialista: o conversor de entrada", "difficulty": "especialista", "chapter": "variaveis", "sol_chars": 746, "sol_lines": 28, "methods": ["slice", "replace", "test", "const"]}, {"id": "funcoes-especialista", "title": "Desafio especialista: a soma em parcelas", "difficulty": "especialista", "chapter": "funcoes", "sol_chars": 286, "sol_lines": 10, "methods": ["reduce", "...", "=>", "const"]}, {"id": "condicionais-especialista", "title": "Desafio especialista: o motor de frete", "difficulty": "especialista", "chapter": "condicionais", "sol_chars": 886, "sol_lines": 28, "methods": ["const", "let"]}, {"id": "loops-especialista", "title": "Desafio especialista: o melhor período", "difficulty": "especialista", "chapter": "loops", "sol_chars": 775, "sol_lines": 28, "methods": ["const", "let"]}, {"id": "arrays-especialista", "title": "Desafio especialista: fundindo intervalos", "difficulty": "especialista", "chapter": "arrays", "sol_chars": 564, "sol_lines": 19, "methods": ["map", "sort", "...", "=>", "const"]}, {"id": "objetos-especialista", "title": "Desafio especialista: o clone profundo", "difficulty": "especialista", "chapter": "objetos", "sol_chars": 706, "sol_lines": 22, "methods": ["Map", "WeakMap", "Object.entries", "const"]}, {"id": "strings-especialista", "title": "Desafio especialista: o parser de CSV", "difficulty": "especialista", "chapter": "strings-moderno", "sol_chars": 1098, "sol_lines": 52, "methods": ["const", "let", "while"]}, {"id": "assincrono-especialista", "title": "Desafio especialista: seu próprio Promise.all", "difficulty": "especialista", "chapter": "assincrono", "sol_chars": 695, "sol_lines": 24, "methods": ["=>", "const", "let"]}, {"id": "closures-especialista", "title": "Desafio especialista: o emissor de eventos", "difficulty": "especialista", "chapter": "escopo-closures", "sol_chars": 1104, "sol_lines": 44, "methods": ["Set", "Map", "...", "??", "=>", "const", "let"]}, {"id": "dados-especialista", "title": "Desafio especialista: o ranking de vendedores", "difficulty": "especialista", "chapter": "manipulacao-dados", "sol_chars": 932, "sol_lines": 32, "methods": ["map", "sort", "Map", "...", "??", "=>", "const"]}, {"id": "classes-especialista", "title": "Desafio especialista: a classe Dinheiro", "difficulty": "especialista", "chapter": "classes", "sol_chars": 1227, "sol_lines": 46, "methods": ["replace", "class", "get ", "const"]}, {"id": "estruturas-especialista", "title": "Desafio especialista: o cache LRU", "difficulty": "especialista", "chapter": "estruturas-dia-a-dia", "sol_chars": 835, "sol_lines": 33, "methods": ["map", "Map", "const", "let"]}, {"id": "dom-especialista", "title": "Desafio especialista: a lista de tarefas completa", "difficulty": "especialista", "chapter": "dom-eventos", "sol_chars": 1263, "sol_lines": 41, "methods": ["class", "=>", "const"]}, {"id": "async-avancado-especialista", "title": "Desafio especialista: map com limite de concorrência", "difficulty": "especialista", "chapter": "async-avancado", "sol_chars": 844, "sol_lines": 31, "methods": ["map", "Promise.all", "async", "await", "=>", "const", "let", "while"]}, {"id": "funcional-especialista", "title": "Desafio especialista: curry com placeholder", "difficulty": "especialista", "chapter": "funcional", "sol_chars": 698, "sol_lines": 27, "methods": ["filter", "Symbol", "...", "=>", "const", "let", "while"]}, {"id": "regex-especialista", "title": "Desafio especialista: o parser de atributos HTML", "difficulty": "especialista", "chapter": "regex", "sol_chars": 570, "sol_lines": 16, "methods": ["replace", "match", "??", "const"]}, {"id": "interno-especialista", "title": "Desafio especialista: seu próprio bind", "difficulty": "especialista", "chapter": "como-funciona", "sol_chars": 605, "sol_lines": 20, "methods": ["...", "const"]}, {"id": "geradores-especialista", "title": "Desafio especialista: o pipeline preguiçoso", "difficulty": "especialista", "chapter": "geradores", "sol_chars": 805, "sol_lines": 40, "methods": ["map", "filter", "function*", "yield", "...", "=>", "const", "let"]}, {"id": "algoritmos-especialista", "title": "Desafio especialista: o caminho mais curto no labirinto", "difficulty": "especialista", "chapter": "algoritmos", "sol_chars": 1291, "sol_lines": 49, "methods": ["Set", "Map", "=>", "const", "let", "while"]}, {"id": "projeto-especialista", "title": "Desafio especialista: o avaliador de expressões", "difficulty": "especialista", "chapter": "projeto-final", "sol_chars": 3038, "sol_lines": 109, "methods": ["some", "includes", "test", "=>", "const", "let", "var", "while"]}, {"id": "ultra-meta-1", "title": "Objeto validado por regras", "difficulty": "ultra", "chapter": "metaprogramacao", "sol_chars": 986, "sol_lines": 31, "methods": ["Proxy", "Object.entries", "=>", "const", "let"]}, {"id": "ultra-meta-2", "title": "Observável profundo com caminhos", "difficulty": "ultra", "chapter": "metaprogramacao", "sol_chars": 1621, "sol_lines": 53, "methods": ["test", "Map", "WeakMap", "Proxy", "=>", "const", "let"]}, {"id": "ultra-meta-3", "title": "Visão somente-leitura revogável", "difficulty": "ultra", "chapter": "metaprogramacao", "sol_chars": 1139, "sol_lines": 43, "methods": ["Map", "WeakMap", "Proxy", "const", "let"]}, {"id": "ultra-meta-4", "title": "Dinheiro imutável com protocolos", "difficulty": "ultra", "chapter": "metaprogramacao", "sol_chars": 1886, "sol_lines": 64, "methods": ["replace", "class", "Symbol", "??", "=>", "const"]}, {"id": "ultra-meta-5", "title": "Função monitorada com cache", "difficulty": "ultra", "chapter": "metaprogramacao", "sol_chars": 1375, "sol_lines": 49, "methods": ["Map", "Proxy", "JSON.stringify", "=>", "const", "let"]}, {"id": "ultra-conc-1", "title": "Fila prioritária pausável", "difficulty": "ultra", "chapter": "concorrencia-producao", "sol_chars": 1206, "sol_lines": 41, "methods": ["sort", "Promise.all", "await", "=>", "const", "let", "while"]}, {"id": "ultra-conc-2", "title": "Cancelamento cooperativo com timeout", "difficulty": "ultra", "chapter": "concorrencia-producao", "sol_chars": 1968, "sol_lines": 82, "methods": ["Set", "await", "get ", "...", "??", "=>", "const", "let"]}, {"id": "ultra-conc-3", "title": "Retry com backoff e jitter", "difficulty": "ultra", "chapter": "concorrencia-producao", "sol_chars": 912, "sol_lines": 34, "methods": ["async", "await", "=>", "const", "let"]}, {"id": "ultra-conc-4", "title": "Circuit breaker", "difficulty": "ultra", "chapter": "concorrencia-producao", "sol_chars": 1501, "sol_lines": 62, "methods": ["async", "await", "...", "=>", "const", "let"]}, {"id": "ultra-conc-5", "title": "Debounce completo: leading, trailing e maxWait", "difficulty": "ultra", "chapter": "concorrencia-producao", "sol_chars": 1692, "sol_lines": 74, "methods": ["...", "=>", "const", "let"]}, {"id": "ultra-estruturas-1", "title": "Heap com atualização e remoção", "difficulty": "ultra", "chapter": "estruturas-avancadas", "sol_chars": 2504, "sol_lines": 105, "methods": ["Map", "class", "get ", "const", "let", "while"]}, {"id": "ultra-estruturas-2", "title": "Trie com remoção e poda", "difficulty": "ultra", "chapter": "estruturas-avancadas", "sol_chars": 2064, "sol_lines": 84, "methods": ["sort", "Map", "class", "...", "=>", "const", "let"]}, {"id": "ultra-estruturas-3", "title": "Union-find completo", "difficulty": "ultra", "chapter": "estruturas-avancadas", "sol_chars": 1509, "sol_lines": 69, "methods": ["sort", "Map", "class", "...", "=>", "const", "let", "while"]}, {"id": "ultra-estruturas-4", "title": "Árvore de Fenwick com busca por soma", "difficulty": "ultra", "chapter": "estruturas-avancadas", "sol_chars": 1585, "sol_lines": 59, "methods": ["class", "...", "const", "let", "while"]}, {"id": "ultra-estruturas-5", "title": "Dijkstra com reconstrução de caminho", "difficulty": "ultra", "chapter": "estruturas-avancadas", "sol_chars": 2344, "sol_lines": 89, "methods": ["Set", "Object.keys", "Object.entries", "??", "const", "let", "while"]}, {"id": "ultra-parsers-1", "title": "Parser JSON completo do zero", "difficulty": "ultra", "chapter": "parsers-estado", "sol_chars": 3303, "sol_lines": 112, "methods": ["includes", "slice", "test", "const", "let", "while"]}, {"id": "ultra-parsers-2", "title": "Motor de templates com blocos aninhados", "difficulty": "ultra", "chapter": "parsers-estado", "sol_chars": 4051, "sol_lines": 115, "methods": ["filter", "slice", "split", "replace", "=>", "const", "let", "while"]}, {"id": "ultra-parsers-3", "title": "Máquina de estados com guardas e ações", "difficulty": "ultra", "chapter": "parsers-estado", "sol_chars": 1777, "sol_lines": 58, "methods": ["Set", "...", "?.", "=>", "const", "let"]}, {"id": "ultra-parsers-4", "title": "Emissor de eventos com curingas", "difficulty": "ultra", "chapter": "parsers-estado", "sol_chars": 2315, "sol_lines": 78, "methods": ["filter", "find", "findIndex", "includes", "indexOf", "slice", "splice", "async", "await", "...", "=>", "const"]}, {"id": "ultra-parsers-5", "title": "Parser CSV de verdade (RFC 4180)", "difficulty": "ultra", "chapter": "parsers-estado", "sol_chars": 2053, "sol_lines": 86, "methods": ["map", "slice", "test", "=>", "const", "let"]}, {"id": "ultra-reativo-1", "title": "Signals com derivados preguiçosos e efeitos", "difficulty": "ultra", "chapter": "reatividade-arquitetura", "sol_chars": 3082, "sol_lines": 133, "methods": ["Set", "...", "=>", "const", "let", "while"]}, {"id": "ultra-reativo-2", "title": "Observables e operadores", "difficulty": "ultra", "chapter": "reatividade-arquitetura", "sol_chars": 4311, "sol_lines": 174, "methods": ["map", "reduce", "every", "get ", "...", "?.", "??", "=>", "const", "let"]}, {"id": "ultra-reativo-3", "title": "Container de injeção de dependência", "difficulty": "ultra", "chapter": "reatividade-arquitetura", "sol_chars": 1703, "sol_lines": 56, "methods": ["map", "indexOf", "slice", "join", "Map", "...", "??", "=>", "const", "let"]}, {"id": "ultra-reativo-4", "title": "Validação por schemas combináveis", "difficulty": "ultra", "chapter": "reatividade-arquitetura", "sol_chars": 4197, "sol_lines": 136, "methods": ["test", "Object.keys", "Object.entries", "...", "=>", "const"]}, {"id": "ultra-reativo-5", "title": "Store com middlewares e seletores", "difficulty": "ultra", "chapter": "reatividade-arquitetura", "sol_chars": 2548, "sol_lines": 86, "methods": ["map", "reduce", "Set", "Object.keys", "...", "?.", "=>", "const", "let"]}, {"id": "ultra-perf-1", "title": "Igualdade profunda completa", "difficulty": "ultra", "chapter": "performance-imutabilidade", "sol_chars": 2650, "sol_lines": 76, "methods": ["find", "findIndex", "every", "Set", "Map", "Object.keys", "...", "?.", "=>", "const", "let"]}, {"id": "ultra-perf-2", "title": "Diff e patch estrutural", "difficulty": "ultra", "chapter": "performance-imutabilidade", "sol_chars": 2485, "sol_lines": 81, "methods": ["splice", "Object.keys", "...", "?.", "const", "let"]}, {"id": "ultra-perf-3", "title": "Atualização imutável por caminho", "difficulty": "ultra", "chapter": "performance-imutabilidade", "sol_chars": 1173, "sol_lines": 37, "methods": ["map", "match", "test", "...", "?.", "=>", "const"]}, {"id": "ultra-perf-4", "title": "Trampolim contra estouro de pilha", "difficulty": "ultra", "chapter": "performance-imutabilidade", "sol_chars": 679, "sol_lines": 25, "methods": ["Symbol", "...", "const", "let", "while"]}, {"id": "ultra-perf-5", "title": "Memoização estrutural com LRU", "difficulty": "ultra", "chapter": "performance-imutabilidade", "sol_chars": 2667, "sol_lines": 87, "methods": ["map", "sort", "join", "Set", "Map", "Object.keys", "JSON.stringify", "...", "=>", "const", "let"]}, {"id": "variaveis-1", "title": "Cartão de apresentação", "difficulty": "", "chapter": "variaveis", "sol_chars": 151, "sol_lines": 6, "methods": ["const"]}, {"id": "variaveis-2", "title": "Total da compra", "difficulty": "", "chapter": "variaveis", "sol_chars": 146, "sol_lines": 6, "methods": ["const"]}, {"id": "variaveis-3", "title": "Descobrindo tipos", "difficulty": "", "chapter": "variaveis", "sol_chars": 268, "sol_lines": 10, "methods": ["const"]}, {"id": "variaveis-numeros", "title": "Precedência, resto e notação científica", "difficulty": "", "chapter": "variaveis", "sol_chars": 386, "sol_lines": 11, "methods": ["const"]}, {"id": "variaveis-textos", "title": "Escapes, concatenação e coerção", "difficulty": "", "chapter": "variaveis", "sol_chars": 378, "sol_lines": 11, "methods": ["const"]}, {"id": "variaveis-logica", "title": "Valores reserva com || e ??", "difficulty": "", "chapter": "variaveis", "sol_chars": 451, "sol_lines": 12, "methods": ["??", "const"]}, {"id": "variaveis-regex-cep", "title": "Reconhecendo um CEP com regex", "difficulty": "", "chapter": "variaveis", "sol_chars": 339, "sol_lines": 9, "methods": ["test", "const"]}, {"id": "variaveis-estado", "title": "Acompanhando o saldo", "difficulty": "fácil", "chapter": "variaveis", "sol_chars": 170, "sol_lines": 8, "methods": ["const", "let"]}, {"id": "funcoes-1", "title": "Somando dois números", "difficulty": "", "chapter": "funcoes", "sol_chars": 65, "sol_lines": 5, "methods": []}, {"id": "funcoes-2", "title": "Saudação personalizada", "difficulty": "", "chapter": "funcoes", "sol_chars": 120, "sol_lines": 6, "methods": []}, {"id": "funcoes-3", "title": "Média de três notas", "difficulty": "", "chapter": "funcoes", "sol_chars": 73, "sol_lines": 3, "methods": ["=>", "const"]}, {"id": "funcoes-valor", "title": "Função entregue como argumento", "difficulty": "médio", "chapter": "funcoes", "sol_chars": 177, "sol_lines": 10, "methods": ["=>", "const"]}, {"id": "funcoes-argumentos", "title": "Opcionais de verdade", "difficulty": "fácil", "chapter": "funcoes", "sol_chars": 362, "sol_lines": 12, "methods": []}, {"id": "funcoes-rest", "title": "Média de quantos vierem", "difficulty": "médio", "chapter": "funcoes", "sol_chars": 252, "sol_lines": 8, "methods": ["reduce", "...", "=>", "const"]}, {"id": "funcoes-decomposicao", "title": "Extraindo o conceito", "difficulty": "médio", "chapter": "funcoes", "sol_chars": 310, "sol_lines": 11, "methods": []}, {"id": "condicionais-1", "title": "Classificando idades", "difficulty": "", "chapter": "condicionais", "sol_chars": 315, "sol_lines": 11, "methods": ["class"]}, {"id": "condicionais-2", "title": "Regra da portaria", "difficulty": "", "chapter": "condicionais", "sol_chars": 278, "sol_lines": 8, "methods": []}, {"id": "condicionais-3", "title": "Desconto progressivo", "difficulty": "", "chapter": "condicionais", "sol_chars": 251, "sol_lines": 9, "methods": []}, {"id": "condicionais-rotulo", "title": "Rótulo do número", "difficulty": "médio", "chapter": "condicionais", "sol_chars": 333, "sol_lines": 11, "methods": []}, {"id": "condicionais-switch-grupo", "title": "Fim de semana com switch", "difficulty": "médio", "chapter": "condicionais", "sol_chars": 426, "sol_lines": 19, "methods": []}, {"id": "loops-1", "title": "Somando de 1 até n", "difficulty": "", "chapter": "loops", "sol_chars": 158, "sol_lines": 10, "methods": ["let"]}, {"id": "loops-2", "title": "Fatorial", "difficulty": "", "chapter": "loops", "sol_chars": 175, "sol_lines": 10, "methods": ["let"]}, {"id": "loops-3", "title": "Contando vogais", "difficulty": "", "chapter": "loops", "sol_chars": 251, "sol_lines": 12, "methods": ["includes", "const", "let"]}, {"id": "loops-dobra", "title": "Dobrar até passar, pelo menos uma vez", "difficulty": "médio", "chapter": "loops", "sol_chars": 217, "sol_lines": 10, "methods": ["let", "while"]}, {"id": "loops-grade", "title": "Grade alternada", "difficulty": "difícil", "chapter": "loops", "sol_chars": 369, "sol_lines": 15, "methods": ["let"]}, {"id": "arrays-1", "title": "Dobro de cada número", "difficulty": "", "chapter": "arrays", "sol_chars": 105, "sol_lines": 5, "methods": ["map", "=>"]}, {"id": "arrays-2", "title": "Só os pares", "difficulty": "", "chapter": "arrays", "sol_chars": 125, "sol_lines": 5, "methods": ["filter", "=>"]}, {"id": "arrays-3", "title": "Maior número da lista", "difficulty": "", "chapter": "arrays", "sol_chars": 203, "sol_lines": 9, "methods": ["reduce", "=>"]}, {"id": "arrays-fila", "title": "Fila de atendimento sem bagunçar a original", "difficulty": "médio", "chapter": "arrays", "sol_chars": 374, "sol_lines": 16, "methods": ["...", "const"]}, {"id": "arrays-posicoes", "title": "Todas as posições de um valor", "difficulty": "médio", "chapter": "arrays", "sol_chars": 394, "sol_lines": 14, "methods": ["indexOf", "const", "let", "while"]}, {"id": "arrays-remove", "title": "Removendo sem mutar, com slice e concat", "difficulty": "fácil", "chapter": "arrays", "sol_chars": 289, "sol_lines": 8, "methods": ["slice", "const", "let"]}, {"id": "arrays-achata", "title": "Achatando listas de listas", "difficulty": "médio", "chapter": "arrays", "sol_chars": 144, "sol_lines": 5, "methods": ["reduce", "=>"]}, {"id": "arrays-todos", "title": "Todos passam? Duas versões", "difficulty": "médio", "chapter": "arrays", "sol_chars": 352, "sol_lines": 13, "methods": ["some", "test", "=>", "const"]}, {"id": "objetos-1", "title": "Criando uma pessoa", "difficulty": "", "chapter": "objetos", "sol_chars": 178, "sol_lines": 10, "methods": []}, {"id": "objetos-2", "title": "Preço total do item", "difficulty": "", "chapter": "objetos", "sol_chars": 151, "sol_lines": 5, "methods": []}, {"id": "objetos-3", "title": "Baixando o estoque sem alterar o original", "difficulty": "", "chapter": "objetos", "sol_chars": 233, "sol_lines": 7, "methods": ["...", "const"]}, {"id": "objetos-campos", "title": "Ajustando um registro por nome de campo", "difficulty": "médio", "chapter": "objetos", "sol_chars": 396, "sol_lines": 14, "methods": ["...", "const", "let"]}, {"id": "objetos-referencias", "title": "Cópia rasa e o que ela compartilha", "difficulty": "médio", "chapter": "objetos", "sol_chars": 288, "sol_lines": 9, "methods": ["...", "const"]}, {"id": "strings-1", "title": "Invertendo um texto", "difficulty": "", "chapter": "strings-moderno", "sol_chars": 119, "sol_lines": 5, "methods": ["join", "split"]}, {"id": "strings-2", "title": "Capitalizando uma frase", "difficulty": "", "chapter": "strings-moderno", "sol_chars": 241, "sol_lines": 9, "methods": ["map", "slice", "join", "split", "=>"]}, {"id": "strings-3", "title": "Juntando sem repetir", "difficulty": "", "chapter": "strings-moderno", "sol_chars": 124, "sol_lines": 5, "methods": ["Set", "..."]}, {"id": "strings-recorte", "title": "Recortando um e-mail e montando um separador", "difficulty": "fácil", "chapter": "strings-moderno", "sol_chars": 334, "sol_lines": 13, "methods": ["indexOf", "slice", "const"]}, {"id": "strings-codigos", "title": "Contando caracteres de verdade", "difficulty": "médio", "chapter": "strings-moderno", "sol_chars": 364, "sol_lines": 14, "methods": ["const", "let"]}, {"id": "assincrono-1", "title": "Uma Promise que espera", "difficulty": "", "chapter": "assincrono", "sol_chars": 166, "sol_lines": 7, "methods": ["=>"]}, {"id": "assincrono-2", "title": "Somando com async/await", "difficulty": "", "chapter": "assincrono", "sol_chars": 112, "sol_lines": 5, "methods": ["async", "=>"]}, {"id": "assincrono-3", "title": "Buscando um usuário (simulado)", "difficulty": "", "chapter": "assincrono", "sol_chars": 241, "sol_lines": 10, "methods": ["async", "await", "=>"]}, {"id": "assincrono-5", "title": "Promisificando um callback", "difficulty": "difícil", "chapter": "assincrono", "sol_chars": 526, "sol_lines": 20, "methods": ["=>", "const"]}, {"id": "assincrono-6", "title": "Encadeando buscas com then", "difficulty": "médio", "chapter": "assincrono", "sol_chars": 536, "sol_lines": 21, "methods": ["=>", "const"]}]};
+  var CHAPTERS = CATALOG.chapters, EXERCISES = CATALOG.exercises;
+  var EX = {}, CH = {}, EX_BY_TITLE = {};
+  CHAPTERS.forEach(function (c) { CH[c.id] = c; });
+  EXERCISES.forEach(function (e) { EX[e.id] = e; EX_BY_TITLE[e.title] = e; });
+  var INTERVALS = [1, 3, 7, 21];
+  var PROGRESS_KEY = "curso-javascript:progresso:v1";
+  var STORE_KEY = "curso-javascript:retencao:v1";
+
+  function todayKey(d) {
+    d = d || new Date();
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+  function addDays(key, n) {
+    var p = key.split("-"), d = new Date(+p[0], +p[1] - 1, +p[2] + n);
+    return todayKey(d);
+  }
+  function fmtDate(key) {
+    if (!key) return "";
+    var p = key.split("-");
+    return p[2] + "/" + p[1] + "/" + p[0];
+  }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function readProgress() {
+    try {
+      var raw = window.localStorage.getItem(PROGRESS_KEY);
+      if (!raw) return { exercises: {}, chaptersRead: [] };
+      var d = JSON.parse(raw);
+      return { exercises: d.exercises || {}, chaptersRead: d.chaptersRead || [] };
+    } catch (e) { return { exercises: {}, chaptersRead: [] }; }
+  }
+  function writeProgress(p) {
+    try { window.localStorage.setItem(PROGRESS_KEY, JSON.stringify(p)); } catch (e) {}
+  }
+  var store = loadStore();
+  function loadStore() {
+    var base = { review: {}, weeklyGoal: 10, activity: {}, noHints: false, bonusXP: 0, bonusAwarded: {},
+      hintUsed: {}, solutionSeen: {}, solveLog: {}, diag: null, achievements: {}, seeded: false, graduated: 0 };
+    try {
+      var raw = window.localStorage.getItem(STORE_KEY);
+      if (raw) { var d = JSON.parse(raw); for (var k in base) if (d[k] !== undefined) base[k] = d[k]; }
+    } catch (e) {}
+    return base;
+  }
+  function save() { try { window.localStorage.setItem(STORE_KEY, JSON.stringify(store)); } catch (e) {} }
+
+  /* ---------- semeadura a partir do histórico existente (uma vez) ---------- */
+  function seedFromHistory() {
+    if (store.seeded) return;
+    store.seeded = true;
+    var p = readProgress(), cands = [];
+    Object.keys(p.exercises).forEach(function (id) {
+      var ex = p.exercises[id];
+      if (ex.updatedAt) store.activity[todayKey(new Date(ex.updatedAt))] = (store.activity[todayKey(new Date(ex.updatedAt))] || 0) + 1;
+      if (!EX[id]) return;
+      if ((!ex.solved && (ex.attempts || 0) >= 2) || (ex.solved && (ex.attempts || 0) >= 3)) {
+        cands.push({ id: id, attempts: ex.attempts || 0, updatedAt: ex.updatedAt || "" });
+      }
+    });
+    cands.sort(function (a, b) { return b.updatedAt.localeCompare(a.updatedAt); });
+    cands.slice(0, 10).forEach(function (c) {
+      store.review[c.id] = { stage: 0, due: todayKey(), reason: "histórico: " + c.attempts + " tentativas", addedAt: todayKey() };
+    });
+    save();
+  }
+
+  /* ---------- revisão espaçada ---------- */
+  function enqueue(id, reason) {
+    if (!EX[id]) return;
+    var cur = store.review[id];
+    if (cur && cur.due <= todayKey()) { /* errou na revisão: volta ao início */ }
+    store.review[id] = { stage: 0, due: addDays(todayKey(), INTERVALS[0]), reason: reason,
+      addedAt: cur ? cur.addedAt : todayKey() };
+    save(); refreshChrome();
+  }
+  function advanceReview(id) {
+    var cur = store.review[id];
+    if (!cur) return null;
+    var next = cur.stage + 1;
+    if (next >= INTERVALS.length) {
+      delete store.review[id];
+      store.graduated = (store.graduated || 0) + 1;
+      save(); refreshChrome();
+      return "graduated";
+    }
+    store.review[id] = { stage: next, due: addDays(todayKey(), INTERVALS[next]), reason: cur.reason, addedAt: cur.addedAt };
+    save(); refreshChrome();
+    return INTERVALS[next];
+  }
+  function dueList() {
+    var t = todayKey();
+    return Object.keys(store.review).filter(function (id) { return store.review[id].due <= t && EX[id]; })
+      .sort(function (a, b) { return store.review[a].due.localeCompare(store.review[b].due); });
+  }
+  function upcomingList() {
+    var t = todayKey();
+    return Object.keys(store.review).filter(function (id) { return store.review[id].due > t && EX[id]; })
+      .sort(function (a, b) { return store.review[a].due.localeCompare(store.review[b].due); });
+  }
+
+  /* ---------- plano, sequência, semana ---------- */
+  function markActivity() {
+    var t = todayKey();
+    store.activity[t] = (store.activity[t] || 0) + 1;
+    save();
+  }
+  function streak() {
+    var days = {};
+    Object.keys(store.activity).forEach(function (k) { days[k] = true; });
+    var p = readProgress();
+    Object.keys(p.exercises).forEach(function (id) {
+      var u = p.exercises[id].updatedAt;
+      if (u) days[todayKey(new Date(u))] = true;
+    });
+    var cur = todayKey();
+    if (!days[cur]) cur = addDays(cur, -1);
+    var n = 0;
+    while (days[cur]) { n++; cur = addDays(cur, -1); }
+    return n;
+  }
+  function weekSolved() {
+    var now = new Date(), dow = (now.getDay() + 6) % 7; /* segunda = 0 */
+    var monday = addDays(todayKey(), -dow), sunday = addDays(monday, 6);
+    var p = readProgress(), ids = {};
+    Object.keys(store.solveLog).forEach(function (id) {
+      var d = store.solveLog[id];
+      if (d >= monday && d <= sunday) ids[id] = true;
+    });
+    Object.keys(p.exercises).forEach(function (id) {
+      var ex = p.exercises[id];
+      if (ex.solved && ex.updatedAt && !store.solveLog[id]) {
+        var d = todayKey(new Date(ex.updatedAt));
+        if (d >= monday && d <= sunday) ids[id] = true;
+      }
+    });
+    return { count: Object.keys(ids).length, monday: monday, sunday: sunday };
+  }
+  function solvedCount() {
+    var p = readProgress();
+    return Object.keys(p.exercises).filter(function (id) { return p.exercises[id].solved; }).length;
+  }
+
+  /* ---------- conquistas ---------- */
+  function chapterSolved(chId) {
+    var p = readProgress(), n = 0;
+    EXERCISES.forEach(function (e) { if (e.chapter === chId && p.exercises[e.id] && p.exercises[e.id].solved) n++; });
+    return n;
+  }
+  function computeAchievements() {
+    var list = [], p = readProgress();
+    CHAPTERS.forEach(function (c) {
+      var done = c.expected > 0 && chapterSolved(c.id) >= c.expected;
+      list.push({ id: "cap-" + c.id, kind: "Capítulo", title: "Capítulo fechado: " + c.title,
+        detail: chapterSolved(c.id) + "/" + c.expected + " exercícios", unlocked: done });
+    });
+    ["Fundamentos", "Intermediário", "Avançado", "Projeto final", "Ultra avançado"].forEach(function (level) {
+      var total = 0, doneN = 0;
+      CHAPTERS.forEach(function (c) {
+        if (c.level !== level) return;
+        total += c.expected; doneN += Math.min(chapterSolved(c.id), c.expected);
+      });
+      if (total) list.push({ id: "nivel-" + level, kind: "Nível", title: "Nível fechado: " + level,
+        detail: doneN + "/" + total + " exercícios", unlocked: doneN >= total });
+    });
+    var sc = solvedCount();
+    list.push({ id: "primeiro", kind: "Marco", title: "Primeiro exercício resolvido", detail: sc + " resolvidos", unlocked: sc >= 1 });
+    list.push({ id: "cem", kind: "Marco", title: "100 exercícios resolvidos", detail: sc + "/100", unlocked: sc >= 100 });
+    list.push({ id: "diag", kind: "Marco", title: "Diagnóstico feito", detail: store.diag ? "feito em " + fmtDate(store.diag.date) : "ainda não feito", unlocked: !!store.diag });
+    list.push({ id: "streak7", kind: "Marco", title: "Sequência de 7 dias", detail: streak() + " dias seguidos", unlocked: streak() >= 7 });
+    list.push({ id: "sem-dicas", kind: "Marco", title: "Especialista sem dicas", detail: store.bonusXP + " XP de bônus acumulados", unlocked: store.bonusXP > 0 });
+    list.push({ id: "revisao", kind: "Marco", title: "Revisão concluída (ciclo de 21 dias)", detail: (store.graduated || 0) + " exercício(s) graduado(s)", unlocked: (store.graduated || 0) > 0 });
+    list.forEach(function (a) {
+      if (a.unlocked && !store.achievements[a.id]) store.achievements[a.id] = todayKey();
+      a.date = store.achievements[a.id] || null;
+    });
+    save();
+    return list;
+  }
+
+  /* ---------- análise da solução (feedback) ---------- */
+  var IDIOMATIC = [
+    ["map", ".map("], ["filter", ".filter("], ["reduce", ".reduce("], ["find", ".find("],
+    ["some", ".some("], ["every", ".every("], ["includes", ".includes("], ["Set", "new Set"],
+    ["Map", "new Map"], ["Object.entries", "Object.entries"], ["Object.keys", "Object.keys"],
+    ["...", "..."], ["?.", "?."], ["??", "??"], ["=>", "=>"], ["const", "const "],
+    ["for...of", "for ("], ["async", "async "], ["await", "await "], ["class", "class "]
+  ];
+  function analyze(code) {
+    var lines = code.split("\n").filter(function (l) { return l.trim(); }).length;
+    var loops = (code.match(/\b(for|while)\s*\(/g) || []).length;
+    var nested = /\b(for|while)\s*\([^)]*\)\s*\{[^}]*\b(for|while)\s*\(/.test(code) ||
+      (loops >= 1 && /\.includes\(|\.indexOf\(/.test(code));
+    var methods = IDIOMATIC.filter(function (m) { return code.indexOf(m[1]) >= 0; }).map(function (m) { return m[0]; });
+    var complexity = nested ? "O(n²) — há busca dentro de laço (ou laços aninhados); com listas grandes isso pesa"
+      : loops > 0 || /\.(map|filter|reduce|forEach)\(/.test(code) ? "O(n) — percorre a lista uma vez (ou poucas)"
+      : "O(1) a O(n) — sem laços explícitos sobre os dados";
+    return { chars: code.length, lines: lines, loops: loops, nested: nested, methods: methods, complexity: complexity,
+      usesVar: /\bvar\s/.test(code), usesLet: /\blet\s/.test(code) };
+  }
+  function feedbackHTML(ex, code, bonus) {
+    var a = analyze(code);
+    var refChars = ex.sol_chars || 0, refLines = ex.sol_lines || 0;
+    var sizeMsg;
+    if (!refChars) sizeMsg = "Não temos o tamanho da referência deste exercício para comparar.";
+    else {
+      var ratio = a.chars / refChars;
+      sizeMsg = ratio < 0.7 ? "Sua solução é bem mais enxuta que a de referência (" + a.chars + " × " + refChars + " caracteres). Confira se não ficou críptica demais para reler depois."
+        : ratio <= 1.4 ? "Tamanho parecido com a referência (" + a.chars + " × " + refChars + " caracteres, " + a.lines + " × " + refLines + " linhas). Bom sinal de que você foi direto ao ponto."
+        : "Sua solução é maior que a de referência (" + a.chars + " × " + refChars + " caracteres, " + a.lines + " × " + refLines + " linhas). Vale abrir “Ver uma solução possível” e procurar o que dá para encurtar.";
+    }
+    var refMethods = (ex.methods || []).filter(function (m) { return ["const", "let", "var"].indexOf(m) < 0; });
+    var missing = refMethods.filter(function (m) { return a.methods.indexOf(m) < 0; });
+    var idiomMsg = "Você usou: " + (a.methods.length ? a.methods.join(", ") : "nenhum método de lista/objeto detectado") + ".";
+    if (missing.length) idiomMsg += " A referência usa também: " + missing.slice(0, 5).join(", ") + " — experimente numa revisão.";
+    else if (refMethods.length) idiomMsg += " Você cobriu os mesmos recursos idiomáticos da referência.";
+    if (a.usesVar) idiomMsg += " Troque “var” por “const”/“let”: escopo de bloco evita surpresas.";
+    return '<div class="rt-feedback" role="status">' +
+      '<p class="rt-feedback-title">Além do passou/falhou — sua solução × referência</p>' +
+      (bonus ? '<p class="rt-bonus">Modo sem dicas: +50 XP de bônus neste desafio especialista. Total de bônus: ' + store.bonusXP + ' XP.</p>' : "") +
+      '<ul><li><strong>Tamanho:</strong> ' + esc(sizeMsg) + '</li>' +
+      '<li><strong>Complexidade estimada:</strong> ' + esc(a.complexity) + '.</li>' +
+      '<li><strong>Jeito idiomático:</strong> ' + esc(idiomMsg) + '</li></ul></div>';
+  }
+
+  /* ---------- diagnóstico ---------- */
+  var DIAG = [
+    { band: "Fundamentos", q: "O que “typeof null” devolve?", code: "typeof null", opts: ['"null"', '"object"', '"undefined"', '"boolean"'], ok: 1, why: "É um bug histórico da linguagem: null é um valor primitivo, mas typeof devolve \"object\"." },
+    { band: "Fundamentos", q: "Qual é o resultado?", code: "const lista = [1, 2];\nlista.push(3);\nlista.length", opts: ["Erro: const não pode mudar", "2", "3", "undefined"], ok: 2, why: "const trava o nome, não o conteúdo: dá para empurrar itens para o array." },
+    { band: "Fundamentos", q: "Qual é o resultado?", code: '"5" + 3  // e também\n"5" - 3', opts: ['"53" e 2', "8 e 2", '"53" e "2"', "Erro nos dois"], ok: 0, why: "+ com texto concatena; - força conversão para número." },
+    { band: "Fundamentos", q: "Qual é o resultado?", code: "function soma(a, b = 10) { return a + b; }\nsoma(5)", opts: ["5", "10", "15", "NaN"], ok: 2, why: "Parâmetro com valor padrão: b vale 10 quando não é passado." },
+    { band: "Fundamentos", q: "O que acontece com “nums”?", code: "const nums = [1, 2, 3];\nconst dobros = nums.map(n => n * 2);", opts: ["nums vira [2, 4, 6]", "nums continua [1, 2, 3] e dobros é [2, 4, 6]", "dobros é o mesmo array que nums", "Erro: map precisa de function"], ok: 1, why: "map cria um array novo e não altera o original." },
+    { band: "Intermediário", q: "Qual é o resultado?", code: "function contador() {\n  let n = 0;\n  return () => ++n;\n}\nconst c = contador();\nc(); c(); c()", opts: ["1", "2", "3", "Erro: n não existe mais"], ok: 2, why: "Closure: a função interna lembra do ambiente onde nasceu, incluindo n." },
+    { band: "Intermediário", q: "Qual é o valor de “a.x” no fim?", code: "const a = { x: 1 };\nconst b = a;\nb.x = 2;", opts: ["1", "2", "undefined", "Erro"], ok: 1, why: "Objetos são referências: a e b apontam para o mesmo objeto." },
+    { band: "Intermediário", q: "Em que ordem imprime?", code: 'console.log("a");\nPromise.resolve().then(() => console.log("b"));\nconsole.log("c");', opts: ["a, b, c", "a, c, b", "b, a, c", "c, a, b"], ok: 1, why: "O código síncrono roda primeiro; o then espera a pilha esvaziar (microtarefa)." },
+    { band: "Intermediário", q: "Para que serve “super(...)” numa classe filha?", code: "class Gerente extends Funcionario {\n  constructor(nome, equipe) {\n    super(nome);\n    this.equipe = equipe;\n  }\n}", opts: ["Chama o construtor da classe mãe", "Cria um método estático", "Torna a classe abstrata", "Copia os métodos da mãe"], ok: 0, why: "super(...) inicializa a parte herdada antes de usar this." },
+    { band: "Avançado", q: "O que “sort” faz com o array original?", code: "const nums = [3, 1, 2];\nconst ordenados = nums.sort();", opts: ["Nada: sort devolve cópia", "Ordena nums no lugar; ordenados é o mesmo array", "Apaga nums", "Só ordena textos"], ok: 1, why: "sort muta o original. Para não mutar: [...nums].sort(...) ou toSorted()." },
+    { band: "Avançado", q: "Quais textos passam neste padrão?", code: "/^\\d{5}-\\d{3}$/.test(texto)", opts: ["Qualquer texto com dígitos", "Só textos no formato 00000-000, do início ao fim", "Só números de telefone", "Textos com 5 dígitos em qualquer lugar"], ok: 1, why: "^ e $ ancoram: cinco dígitos, hífen, três dígitos, e nada além." },
+    { band: "Avançado", q: "Numa lista com 500 itens clicáveis, qual é a vantagem da delegação de eventos?", code: "lista.addEventListener('click', (e) => {\n  const item = e.target.closest('li');\n});", opts: ["Um único ouvinte no pai, que também cobre itens criados depois", "O clique fica mais rápido no navegador", "Dispensa o HTML da lista", "Evita usar preventDefault"], ok: 0, why: "O evento borbulha até o pai: um ouvinte só, e itens novos já nascem cobertos." },
+    { band: "Ultra/especialista", q: "O que um Proxy com armadilha “get” permite?", code: "const p = new Proxy(alvo, {\n  get(obj, prop) { return obj[prop]; }\n});", opts: ["Interceptar a leitura de propriedades do objeto", "Clonar o objeto profundamente", "Tornar o objeto imutável automaticamente", "Rodar o objeto em outra thread"], ok: 0, why: "Proxy intercepta operações fundamentais — é a base da reatividade de frameworks." },
+    { band: "Ultra/especialista", q: "Qual é a complexidade de procurar cada item de A dentro de B com “includes” num laço?", code: "for (const x of a) {\n  if (b.includes(x)) achados.push(x);\n}", opts: ["O(n)", "O(n log n)", "O(n²) — e trocar B por um Set resolve", "O(1)"], ok: 2, why: "includes varre B a cada volta. Com Set, a busca vira O(1) e o total O(n)." },
+    { band: "Ultra/especialista", q: "O que caracteriza um gerador “function*”?", code: "function* ids() {\n  let n = 1;\n  while (true) yield n++;\n}", opts: ["Roda em paralelo", "Pausa no yield e produz valores sob demanda, até infinitos", "É só açúcar para async/await", "Não pode ter laço infinito"], ok: 1, why: "Geradores são preguiçosos: cada next() avança até o próximo yield." }
+  ];
+  function diagResult(answers) {
+    var bands = {};
+    DIAG.forEach(function (q, i) {
+      bands[q.band] = bands[q.band] || { ok: 0, total: 0 };
+      bands[q.band].total++;
+      if (answers[i] === q.ok) bands[q.band].ok++;
+    });
+    var score = DIAG.filter(function (q, i) { return answers[i] === q.ok; }).length;
+    var rec;
+    if (bands["Fundamentos"].ok < 4) rec = { chapter: "variaveis", text: "Comece pelo capítulo 1, Variáveis e tipos de dados, e avance na ordem: sua base ainda tem buracos que cobram caro depois." };
+    else if (bands["Intermediário"].ok < 3) rec = { chapter: "escopo-closures", text: "Você já tem a base. Comece pelo nível Intermediário, em Escopo, closures e callbacks — é onde o JavaScript vira JavaScript de verdade." };
+    else if (bands["Avançado"].ok < 2) rec = { chapter: "funcional", text: "Base e intermediário firmes. Vá para o nível Avançado, começando por Programação funcional, e encare os desafios especialista dos capítulos que pular." };
+    else if (bands["Ultra/especialista"].ok < 2) rec = { chapter: "metaprogramacao", text: "Você está pronto para o Ultra avançado: comece por Metaprogramação (Proxy, Reflect e Symbol) e faça os especialistas sem dicas." };
+    else rec = { chapter: "projeto-final", text: "Nível alto em tudo. Ataque o Projeto final e os desafios especialista/ultra que faltarem — e use a revisão espaçada para não enferrujar." };
+    return { score: score, bands: bands, rec: rec };
+  }
+
+  /* ---------- navegação simulada (SPA sem rotas) ---------- */
+  function clickByText(text, exact) {
+    var btns = document.querySelectorAll("#root button");
+    for (var i = 0; i < btns.length; i++) {
+      var t = (btns[i].textContent || "").replace(/\s+/g, " ").trim();
+      if (exact ? t === text : t.indexOf(text) >= 0) { btns[i].click(); return true; }
+    }
+    return false;
+  }
+  function goToExercise(ex) {
+    closePanel();
+    var tries = 0;
+    (function attempt() {
+      if (clickByText(ex.title, false) && currentExercise() && currentExercise().id === ex.id) return;
+      var ch = CH[ex.chapter];
+      if (ch && tries === 0) clickByText(ch.title, false);
+      tries++;
+      if (tries < 12) setTimeout(attempt, 350);
+      else toast("Abra o capítulo “" + (ch ? ch.title : "") + "” e o exercício “" + ex.title + "” para revisar.");
+    })();
+  }
+  function goToChapter(chId) {
+    closePanel();
+    var ch = CH[chId];
+    if (ch && !clickByText(ch.title, false)) toast("Procure o capítulo “" + ch.title + "” na trilha do curso.");
+  }
+
+  /* ---------- UI: estilos ---------- */
+  var css = document.createElement("style");
+  css.textContent = [
+    ".rt-launcher{position:fixed;right:16px;bottom:calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:60;",
+    "background:var(--text,#171713);color:var(--accent,#f7df1e);border:2px solid var(--text,#171713);border-radius:999px;",
+    "padding:10px 16px;font:inherit;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.25)}",
+    ".rt-launcher .rt-badge{background:var(--accent,#f7df1e);color:#171713;border-radius:999px;padding:0 8px;margin-left:6px}",
+    ".rt-strip{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 4px;padding:14px 16px;",
+    "border:1px solid var(--border,#e3e3d8);border-radius:16px;background:var(--surface,#fff)}",
+    ".rt-strip strong{font-size:15px}.rt-chip{background:var(--surface-alt,#f1f1ea);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:700}",
+    ".rt-chip.rt-hot{background:var(--accent,#f7df1e);color:#171713}",
+    ".rt-btn{background:var(--accent,#f7df1e);color:#171713;border:2px solid var(--text,#171713);border-radius:999px;",
+    "padding:8px 16px;font:inherit;font-weight:800;font-size:14px;cursor:pointer}",
+    ".rt-btn-ghost{background:transparent;color:var(--text,#171713);border:1px solid var(--border,#ccc);border-radius:999px;",
+    "padding:8px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}",
+    ".rt-overlay{position:fixed;inset:0;z-index:70;background:rgba(10,10,8,.55);display:flex;align-items:flex-end;justify-content:center}",
+    "@media(min-width:720px){.rt-overlay{align-items:center;padding:24px}}",
+    ".rt-panel{background:var(--bg,#fbfbf8);color:var(--text,#171713);width:100%;max-width:880px;max-height:92dvh;overflow:auto;",
+    "border-radius:20px 20px 0 0;padding:20px 20px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}",
+    "@media(min-width:720px){.rt-panel{border-radius:20px}}",
+    ".rt-panel h2{font-size:24px;font-weight:800;margin:0}",
+    ".rt-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}",
+    ".rt-tab{border:1px solid var(--border,#ccc);background:var(--surface,#fff);color:var(--text,#171713);border-radius:999px;",
+    "padding:8px 14px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}",
+    ".rt-tab[aria-selected=true]{background:var(--text,#171713);color:var(--accent,#f7df1e);border-color:var(--text,#171713)}",
+    ".rt-card{border:1px solid var(--border,#e3e3d8);background:var(--surface,#fff);border-radius:16px;padding:16px;margin:12px 0}",
+    ".rt-card h3{margin:0 0 6px;font-size:17px}.rt-dim{color:var(--dim,#5d5d54);font-size:14px;line-height:1.5}",
+    ".rt-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}",
+    ".rt-progress{height:10px;border-radius:999px;background:var(--surface-alt,#f1f1ea);overflow:hidden;margin:8px 0}",
+    ".rt-progress>div{height:100%;background:var(--accent,#f7df1e)}",
+    ".rt-code{background:var(--editor-bg,#171713);color:var(--editor-text,#f2f2e9);border-radius:12px;padding:12px 14px;",
+    "font-family:'JetBrains Mono',monospace;font-size:13px;white-space:pre-wrap;overflow-x:auto;margin:10px 0}",
+    ".rt-opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border-radius:12px;cursor:pointer;",
+    "border:1px solid var(--border,#ccc);background:var(--surface,#fff);color:var(--text,#171713);font:inherit;font-size:15px}",
+    ".rt-opt[aria-checked=true]{border-color:var(--text,#171713);background:var(--surface-alt,#f1f1ea);font-weight:700}",
+    ".rt-opt.rt-right{border-color:var(--ok,#1e9e5a);background:var(--ok-bg,#e5f6ec)}",
+    ".rt-opt.rt-wrong{border-color:var(--err,#c0392b);background:var(--err-bg,#fdecea)}",
+    ".rt-seal{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--border,#e3e3d8)}",
+    ".rt-seal:last-child{border-bottom:none}.rt-seal .rt-medal{flex:none;width:36px;height:36px;border-radius:12px;",
+    "display:flex;align-items:center;justify-content:center;font-weight:800;background:var(--surface-alt,#f1f1ea);color:var(--dim,#5d5d54)}",
+    ".rt-seal.rt-unlocked .rt-medal{background:var(--accent,#f7df1e);color:#171713}",
+    ".rt-feedback{margin-top:16px;border:1px solid var(--border,#e3e3d8);background:var(--surface,#fff);border-radius:16px;padding:16px}",
+    ".rt-feedback-title{font-weight:800;margin:0 0 8px}.rt-feedback ul{margin:0;padding-left:20px;line-height:1.55}",
+    ".rt-bonus{font-weight:800;color:var(--accent-ink,#8a7a00)}",
+    ".rt-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));",
+    "z-index:80;background:var(--text,#171713);color:var(--bg,#fbfbf8);border-radius:999px;padding:10px 18px;font-weight:700;font-size:14px;max-width:92vw;text-align:center}",
+    ".rt-input{width:84px;padding:8px 10px;border-radius:10px;border:1px solid var(--border,#ccc);font:inherit;",
+    "background:var(--surface,#fff);color:var(--text,#171713)}",
+    ".rt-switch{display:flex;gap:10px;align-items:center;font-weight:700;cursor:pointer}",
+    "@media (prefers-reduced-motion:reduce){.rt-launcher,.rt-btn{transition:none}}"
+  ].join("\n");
+  document.head.appendChild(css);
+
+  var launcher = document.createElement("button");
+  launcher.type = "button";
+  launcher.className = "rt-launcher";
+  launcher.setAttribute("aria-haspopup", "dialog");
+  document.body.appendChild(launcher);
+  launcher.addEventListener("click", function () { openPanel("revisao"); });
+
+  var toastEl = null, toastTimer = null;
+  function toast(msg) {
+    if (toastEl) toastEl.remove();
+    toastEl = document.createElement("div");
+    toastEl.className = "rt-toast"; toastEl.setAttribute("role", "status");
+    toastEl.textContent = msg;
+    document.body.appendChild(toastEl);
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { if (toastEl) toastEl.remove(); }, 5000);
+  }
+
+  function refreshChrome() {
+    var due = dueList().length;
+    launcher.innerHTML = due ? "Revisar hoje" + '<span class="rt-badge">' + due + "</span>" : "Revisão e plano";
+    launcher.setAttribute("aria-label", "Abrir revisão espaçada, plano de estudos e conquistas. " +
+      due + " exercício(s) para revisar hoje.");
+    renderStrip();
+  }
+
+  /* faixa na home, antes de "Trilha do curso" */
+  function renderStrip() {
+    var heads = document.querySelectorAll("#root h2");
+    var anchor = null;
+    for (var i = 0; i < heads.length; i++) if (heads[i].textContent.trim() === "Trilha do curso") { anchor = heads[i]; break; }
+    var existing = document.querySelector(".rt-strip");
+    if (!anchor) { if (existing) existing.remove(); return; }
+    var section = anchor.closest("section") || anchor.parentElement;
+    var due = dueList().length, wk = weekSolved();
+    var html = "<strong>Retenção</strong>" +
+      '<span class="rt-chip' + (due ? " rt-hot" : "") + '">Revisar hoje: ' + due + "</span>" +
+      '<span class="rt-chip">Sequência: ' + streak() + (streak() === 1 ? " dia" : " dias") + "</span>" +
+      '<span class="rt-chip">Meta da semana: ' + wk.count + "/" + store.weeklyGoal + " exercícios</span>" +
+      (store.bonusXP ? '<span class="rt-chip">Bônus sem dicas: ' + store.bonusXP + " XP</span>" : "") +
+      '<button type="button" class="rt-btn" data-rt-open="revisao">Abrir revisão e plano</button>';
+    if (existing) { if (existing.dataset.rtSig !== html) { existing.innerHTML = html; existing.dataset.rtSig = html; } }
+    else {
+      var strip = document.createElement("div");
+      strip.className = "rt-strip"; strip.innerHTML = html; strip.dataset.rtSig = html;
+      section.parentElement.insertBefore(strip, section);
+    }
+    var btn = document.querySelector(".rt-strip [data-rt-open]");
+    if (btn && !btn.dataset.rtBound) { btn.dataset.rtBound = "1"; btn.addEventListener("click", function () { openPanel("revisao"); }); }
+  }
+
+  /* ---------- painel ---------- */
+  var overlay = null, currentTab = "revisao", diagAnswers = [], diagDone = false;
+  function openPanel(tab) {
+    currentTab = tab || currentTab;
+    if (!overlay) {
+      overlay = document.createElement("div");
+      overlay.className = "rt-overlay";
+      overlay.addEventListener("click", function (e) { if (e.target === overlay) closePanel(); });
+      document.body.appendChild(overlay);
+      document.addEventListener("keydown", onKey);
+    }
+    renderPanel();
+  }
+  function onKey(e) { if (e.key === "Escape") closePanel(); }
+  function closePanel() {
+    if (overlay) { overlay.remove(); overlay = null; document.removeEventListener("keydown", onKey); }
+  }
+  function renderPanel() {
+    if (!overlay) return;
+    var due = dueList().length;
+    var tabs = [["revisao", "Revisar hoje" + (due ? " (" + due + ")" : "")], ["diagnostico", "Teste diagnóstico"],
+      ["plano", "Plano e sequência"], ["conquistas", "Conquistas"]];
+    var body = currentTab === "revisao" ? reviewHTML()
+      : currentTab === "diagnostico" ? diagHTML()
+      : currentTab === "plano" ? planHTML() : achievementsHTML();
+    overlay.innerHTML = '<div class="rt-panel" role="dialog" aria-modal="true" aria-label="Retenção, diagnóstico, plano e conquistas">' +
+      '<div class="rt-row"><h2>Retenção e progresso</h2>' +
+      '<button type="button" class="rt-btn-ghost" data-rt="close">Fechar</button></div>' +
+      '<p class="rt-dim">Exercício errado ou resolvido com dica/solução volta em 1, 3, 7 e 21 dias. ' +
+      'Acertar na revisão avança o intervalo; errar volta ao início.</p>' +
+      '<div class="rt-tabs" role="tablist">' + tabs.map(function (t) {
+        return '<button type="button" role="tab" class="rt-tab" data-rt-tab="' + t[0] + '" aria-selected="' +
+          (currentTab === t[0]) + '">' + esc(t[1]) + "</button>";
+      }).join("") + "</div>" + body + "</div>";
+    bindPanel();
+  }
+  function bindPanel() {
+    overlay.querySelector('[data-rt="close"]').addEventListener("click", closePanel);
+    overlay.querySelectorAll("[data-rt-tab]").forEach(function (b) {
+      b.addEventListener("click", function () { currentTab = b.dataset.rtTab; renderPanel(); });
+    });
+    overlay.querySelectorAll("[data-rt-review]").forEach(function (b) {
+      b.addEventListener("click", function () { goToExercise(EX[b.dataset.rtReview]); });
+    });
+    overlay.querySelectorAll("[data-rt-chapter]").forEach(function (b) {
+      b.addEventListener("click", function () { goToChapter(b.dataset.rtChapter); });
+    });
+    var goal = overlay.querySelector("#rt-goal");
+    if (goal) goal.addEventListener("change", function () {
+      var v = Math.max(1, Math.min(100, parseInt(goal.value, 10) || 10));
+      store.weeklyGoal = v; save(); refreshChrome(); renderPanel();
+      toast("Meta semanal: " + v + " exercícios.");
+    });
+    var nh = overlay.querySelector("#rt-nohints");
+    if (nh) nh.addEventListener("change", function () {
+      store.noHints = nh.checked; save(); applyNoHints();
+      toast(store.noHints ? "Modo sem dicas ligado: dicas e solução somem nos desafios especialista, valendo +50 XP de bônus."
+        : "Modo sem dicas desligado.");
+    });
+    overlay.querySelectorAll("[data-rt-opt]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var parts = b.dataset.rtOpt.split(":");
+        diagAnswers[+parts[0]] = +parts[1];
+        renderPanel();
+      });
+    });
+    var finish = overlay.querySelector('[data-rt="diag-finish"]');
+    if (finish) finish.addEventListener("click", function () {
+      if (diagAnswers.filter(function (a) { return a !== undefined; }).length < DIAG.length) {
+        toast("Responda as 15 perguntas para ver a recomendação."); return;
+      }
+      diagDone = true;
+      var r = diagResult(diagAnswers);
+      store.diag = { date: todayKey(), score: r.score, chapter: r.rec.chapter };
+      save(); refreshChrome(); renderPanel();
+    });
+    var restart = overlay.querySelector('[data-rt="diag-restart"]');
+    if (restart) restart.addEventListener("click", function () { diagAnswers = []; diagDone = false; renderPanel(); });
+    var mark = overlay.querySelector('[data-rt="diag-mark"]');
+    if (mark) mark.addEventListener("click", function () {
+      if (mark.dataset.confirm !== "1") {
+        mark.dataset.confirm = "1";
+        mark.textContent = "Confirmar: marcar capítulos anteriores como dominados";
+        return;
+      }
+      markDominated();
+    });
+  }
+  function markDominated() {
+    var r = diagResult(diagAnswers);
+    var idx = CHAPTERS.findIndex(function (c) { return c.id === r.rec.chapter; });
+    if (idx <= 0) { toast("Nada para marcar: a recomendação é começar do início."); return; }
+    var p = readProgress(), read = {};
+    p.chaptersRead.forEach(function (id) { read[id] = true; });
+    var marked = 0;
+    CHAPTERS.slice(0, idx).forEach(function (c) {
+      read[c.id] = true;
+      EXERCISES.forEach(function (e) {
+        if (e.chapter !== c.id) return;
+        var cur = p.exercises[e.id];
+        if (!cur || !cur.solved) {
+          p.exercises[e.id] = { code: (cur && cur.code) || "// Marcado como dominado pelo teste diagnóstico.\n",
+            solved: true, attempts: (cur && cur.attempts) || 0, updatedAt: new Date().toISOString() };
+          marked++;
+        }
+      });
+    });
+    p.chaptersRead = Object.keys(read);
+    writeProgress(p);
+    markActivity();
+    toast(marked + " exercício(s) marcados como dominados. Recarregue a página para ver o XP atualizado.");
+    renderPanel(); refreshChrome();
+  }
+
+  function reviewHTML() {
+    var due = dueList(), up = upcomingList();
+    var html = "";
+    if (!due.length && !up.length) {
+      html += '<div class="rt-card"><h3>Fila vazia — bom sinal</h3><p class="rt-dim">Quando você errar um exercício ou resolver com dica/solução, ' +
+        'ele entra aqui e volta em 1, 3, 7 e 21 dias. Também importamos até 10 exercícios do seu histórico com muitas tentativas.</p></div>';
+    }
+    if (due.length) {
+      html += "<h3>Para revisar hoje (" + due.length + ")</h3>" + due.map(function (id) {
+        var e = EX[id], r = store.review[id], ch = CH[e.chapter];
+        return '<div class="rt-card"><div class="rt-row"><div><h3>' + esc(e.title) + '</h3>' +
+          '<p class="rt-dim">' + esc(ch ? ch.title : "") + " · " + esc(e.difficulty || "") + " · motivo: " + esc(r.reason) +
+          "<br>Etapa " + (r.stage + 1) + " de 4 — acertando, o próximo retorno é em " +
+          (r.stage + 1 < INTERVALS.length ? INTERVALS[r.stage + 1] + " dias" : "nunca mais: ciclo concluído") + ".</p></div>" +
+          '<button type="button" class="rt-btn" data-rt-review="' + esc(id) + '">Revisar agora</button></div></div>';
+      }).join("");
+    } else if (up.length) {
+      html += '<div class="rt-card"><h3>Nada para hoje</h3><p class="rt-dim">Próxima revisão em ' +
+        fmtDate(store.review[up[0]].due) + ": “" + esc(EX[up[0]].title) + "”.</p></div>";
+    }
+    if (up.length) {
+      html += "<h3>Próximas revisões</h3>" + up.slice(0, 20).map(function (id) {
+        var e = EX[id], r = store.review[id];
+        return '<div class="rt-seal"><div class="rt-medal">' + INTERVALS[r.stage] + 'd</div><div><strong>' + esc(e.title) +
+          '</strong><div class="rt-dim">volta em ' + fmtDate(r.due) + " · " + esc(r.reason) + "</div></div></div>";
+      }).join("");
+    }
+    return html;
+  }
+  function diagHTML() {
+    var answered = diagAnswers.filter(function (a) { return a !== undefined; }).length;
+    var html = '<div class="rt-card"><h3>Teste diagnóstico — 15 perguntas</h3>' +
+      '<p class="rt-dim">Cobre Fundamentos, Intermediário, Avançado e Ultra/especialista. No fim, recomendamos por onde começar ' +
+      'e você pode, se quiser, marcar os capítulos anteriores como dominados. Respondidas: ' + answered + "/15.</p>" +
+      '<div class="rt-progress"><div style="width:' + Math.round(answered / DIAG.length * 100) + '%"></div></div></div>';
+    html += DIAG.map(function (q, i) {
+      var opts = q.opts.map(function (o, j) {
+        var cls = "rt-opt";
+        if (diagDone && j === q.ok) cls += " rt-right";
+        else if (diagDone && diagAnswers[i] === j) cls += " rt-wrong";
+        return '<button type="button" class="' + cls + '" role="radio" aria-checked="' + (diagAnswers[i] === j) +
+          '" data-rt-opt="' + i + ":" + j + '">' + esc(o) + "</button>";
+      }).join("");
+      return '<div class="rt-card"><p class="rt-dim">' + (i + 1) + "/15 · " + esc(q.band) + "</p><h3>" + esc(q.q) + "</h3>" +
+        '<div class="rt-code">' + esc(q.code) + "</div>" + opts +
+        (diagDone ? '<p class="rt-dim">' + (diagAnswers[i] === q.ok ? "Certo. " : "Não foi dessa vez. ") + esc(q.why) + "</p>" : "") +
+        "</div>";
+    }).join("");
+    if (!diagDone) {
+      html += '<button type="button" class="rt-btn" data-rt="diag-finish">Ver recomendação</button>';
+    } else {
+      var r = diagResult(diagAnswers);
+      var bands = Object.keys(r.bands).map(function (b) {
+        return '<span class="rt-chip">' + esc(b) + ": " + r.bands[b].ok + "/" + r.bands[b].total + "</span>";
+      }).join(" ");
+      var idx = CHAPTERS.findIndex(function (c) { return c.id === r.rec.chapter; });
+      html += '<div class="rt-card"><h3>Você acertou ' + r.score + "/15</h3><p>" + bands + "</p>" +
+        '<p class="rt-dim">' + esc(r.rec.text) + "</p>" +
+        '<div class="rt-row"><button type="button" class="rt-btn" data-rt-chapter="' + esc(r.rec.chapter) + '">Ir para o capítulo recomendado</button>' +
+        '<button type="button" class="rt-btn-ghost" data-rt="diag-restart">Refazer diagnóstico</button></div>' +
+        (idx > 0 ? '<p class="rt-dim" style="margin-top:14px">Opcional: marcar os ' + idx + ' capítulo(s) anteriores como lidos e os exercícios deles como dominados (conta XP; seu código atual é preservado).</p>' +
+          '<button type="button" class="rt-btn-ghost" data-rt="diag-mark">Marcar capítulos anteriores como dominados</button>' : "") +
+        "</div>";
+    }
+    return html;
+  }
+  function planHTML() {
+    var wk = weekSolved(), goal = store.weeklyGoal;
+    var pct = Math.min(100, Math.round(wk.count / goal * 100));
+    var days = [], t = todayKey();
+    for (var i = 6; i >= 0; i--) {
+      var d = addDays(t, -i);
+      days.push({ d: d, on: !!store.activity[d] });
+    }
+    return '<div class="rt-card"><h3>Meta semanal</h3>' +
+      '<p class="rt-dim">Semana de ' + fmtDate(wk.monday) + " a " + fmtDate(wk.sunday) + ": <strong>" + wk.count + "/" + goal +
+      " exercícios resolvidos</strong>" + (wk.count >= goal ? " — meta batida, parabéns!" : " — faltam " + (goal - wk.count) + ".") + "</p>" +
+      '<div class="rt-progress"><div style="width:' + pct + '%"></div></div>' +
+      '<label class="rt-dim">Exercícios por semana: <input class="rt-input" id="rt-goal" type="number" min="1" max="100" value="' + goal + '"></label></div>' +
+      '<div class="rt-card"><h3>Sequência diária: ' + streak() + (streak() === 1 ? " dia" : " dias") + "</h3>" +
+      '<p class="rt-dim">Últimos 7 dias: ' + days.map(function (x) {
+        return '<span class="rt-chip' + (x.on ? " rt-hot" : "") + '">' + x.d.slice(8) + "/" + x.d.slice(5, 7) + (x.on ? " feito" : "") + "</span>";
+      }).join(" ") + "</p>" +
+      '<p class="rt-dim">Resolver ou revisar um exercício por dia mantém a sequência viva. Revisões de hoje: ' + dueList().length + ".</p></div>" +
+      '<div class="rt-card"><h3>Modo sem dicas (desafios especialista)</h3>' +
+      '<label class="rt-switch"><input type="checkbox" id="rt-nohints" ' + (store.noHints ? "checked" : "") +
+      '> Esconder dicas e solução nos especialistas, valendo +50 XP de bônus por desafio</label>' +
+      '<p class="rt-dim">Bônus acumulado: <strong>' + store.bonusXP + ' XP</strong>. O bônus fica registrado aqui e nas conquistas; ' +
+      "o XP principal do curso continua o mesmo.</p></div>";
+  }
+  function achievementsHTML() {
+    var list = computeAchievements();
+    var unlocked = list.filter(function (a) { return a.unlocked; }).length;
+    return '<div class="rt-card"><h3>' + unlocked + " de " + list.length + " selos conquistados</h3>" +
+      '<p class="rt-dim">Selos por capítulo e nível fechados, mais marcos de retenção. Bônus sem dicas: ' + store.bonusXP + " XP.</p></div>" +
+      '<div class="rt-card">' + list.map(function (a) {
+        return '<div class="rt-seal' + (a.unlocked ? " rt-unlocked" : "") + '"><div class="rt-medal">' +
+          (a.unlocked ? "✓" : "·") + '</div><div><strong>' + esc(a.title) + '</strong>' +
+          '<div class="rt-dim">' + esc(a.kind) + " · " + esc(a.detail) +
+          (a.date ? " · conquistado em " + fmtDate(a.date) : "") + "</div></div></div>";
+      }).join("") + "</div>";
+  }
+
+  /* ---------- observação do app (resultados, dicas, solução) ---------- */
+  function currentExercise() {
+    var h1 = document.querySelector("#root h1");
+    if (!h1) return null;
+    var text = (h1.textContent || "").replace(/\s+/g, " ").trim();
+    if (EX_BY_TITLE[text]) return EX_BY_TITLE[text];
+    for (var title in EX_BY_TITLE) if (text.indexOf(title) === 0) return EX_BY_TITLE[title];
+    return null;
+  }
+  var sessionFlags = {}; /* exId -> {hint, solution} nesta visita à tela */
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("button") : null;
+    if (!btn || btn.closest(".rt-panel") || btn.closest(".rt-strip")) return;
+    var label = (btn.textContent || "").replace(/\s+/g, " ").trim();
+    var ex = currentExercise();
+    if (!ex) return;
+    sessionFlags[ex.id] = sessionFlags[ex.id] || {};
+    if (/^(Dica|Próxima dica)/.test(label)) {
+      sessionFlags[ex.id].hint = true;
+      store.hintUsed[ex.id] = todayKey(); save();
+    } else if (/Ver uma solução possível/.test(label)) {
+      sessionFlags[ex.id].solution = true;
+      store.solutionSeen[ex.id] = todayKey(); save();
+    }
+  }, true);
+
+  var lastResultSig = "";
+  function checkResult() {
+    var sec = document.querySelector('#root section[aria-label="Resultado da execução"]');
+    if (!sec) { lastResultSig = ""; return; }
+    var text = (sec.textContent || "").replace(/\s+/g, " ").trim();
+    var ex = currentExercise();
+    if (!ex) return;
+    var success = text.indexOf("Todos os testes passaram") >= 0;
+    var failure = /testes passaram em|Seu código encontrou um erro/.test(text) && !success;
+    if (!success && !failure) return;
+    var sig = ex.id + "|" + (success ? "ok" : "fail") + "|" + text.slice(0, 120);
+    if (sig === lastResultSig) return;
+    lastResultSig = sig;
+    markActivity();
+    var flags = sessionFlags[ex.id] || {};
+    if (failure) {
+      var wasDue = store.review[ex.id] && store.review[ex.id].due <= todayKey();
+      enqueue(ex.id, wasDue ? "errou na revisão" : "errou o exercício");
+      toast(wasDue ? "Revisão não passou: o exercício volta ao início do ciclo (retorna em 1 dia)."
+        : "Entrou na fila de revisão: volta em 1 dia, depois 3, 7 e 21.");
+      return;
+    }
+    /* sucesso */
+    store.solveLog[ex.id] = todayKey();
+    var bonus = false;
+    if (store.noHints && ex.difficulty === "especialista" && !flags.hint && !flags.solution && !store.bonusAwarded[ex.id]) {
+      store.bonusAwarded[ex.id] = todayKey();
+      store.bonusXP += 50;
+      bonus = true;
+    }
+    save();
+    var inReview = store.review[ex.id];
+    if (inReview && inReview.due <= todayKey() && !flags.hint && !flags.solution) {
+      var next = advanceReview(ex.id);
+      toast(next === "graduated" ? "Ciclo de revisão concluído: 1, 3, 7 e 21 dias vencidos. Exercício graduado!"
+        : "Revisão vencida! Próximo retorno em " + next + " dias.");
+    } else if (flags.hint || flags.solution) {
+      enqueue(ex.id, flags.solution ? "resolveu vendo a solução" : "resolveu com dica");
+      toast("Resolvido com ajuda: entra na revisão espaçada (1, 3, 7 e 21 dias) para fixar de verdade.");
+    }
+    /* feedback comparativo */
+    var editor = document.querySelector('#root textarea[aria-label="Editor de código do exercício"]');
+    var code = editor ? editor.value : ((readProgress().exercises[ex.id] || {}).code || "");
+    var old = sec.querySelector(".rt-feedback");
+    if (old) old.remove();
+    var wrap = document.createElement("div");
+    wrap.innerHTML = feedbackHTML(ex, code, bonus);
+    sec.appendChild(wrap.firstChild);
+    computeAchievements();
+    refreshChrome();
+  }
+  function applyNoHints() {
+    var ex = currentExercise();
+    var hide = store.noHints && ex && ex.difficulty === "especialista";
+    document.querySelectorAll("#root button").forEach(function (btn) {
+      var label = (btn.textContent || "").replace(/\s+/g, " ").trim();
+      if (/^(Dica|Próxima dica|Esconder dicas)/.test(label) || /Ver uma solução possível|Esconder solução/.test(label)) {
+        btn.style.display = hide ? "none" : "";
+        btn.setAttribute("aria-hidden", hide ? "true" : "false");
+      }
+    });
+  }
+  var observerQueued = false;
+  var observer = new MutationObserver(function () {
+    if (observerQueued) return;
+    observerQueued = true;
+    setTimeout(function () {
+      observerQueued = false;
+      checkResult();
+      applyNoHints();
+      renderStrip();
+    }, 60);
+  });
+  seedFromHistory();
+  refreshChrome();
+  observer.observe(document.getElementById("root") || document.body, { childList: true, subtree: true });
+  setInterval(refreshChrome, 60000);
+})();
+
+</script>
+</body>
 </html>
