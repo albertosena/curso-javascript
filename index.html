@@ -8486,5 +8486,900 @@ window.addEventListener("message", async function (event) {
     drawCertificate: drawCertificate, glossary: GLOSSARY, cards: CARDS };
 })();
 </script>
+<!-- Pacote mobile: navegação por abas (Curso / Continuar / Ferramentas),
+     teoria do capítulo durante o exercício e acabamento mobile.
+     Camada aditiva: não altera capítulos, exercícios, IDs nem progresso;
+     os painéis dos pacotes 1 e 3 são reaproveitados dentro de Ferramentas. -->
+<style id="mx-style">
+  html,body{overflow-x:clip;-webkit-text-size-adjust:100%}
+  /* launchers flutuantes e faixa da home saem de cena: tudo vive em Ferramentas */
+  .rt-launcher,.p3-launcher,.rt-strip{display:none!important}
+  #root main{padding-bottom:calc(96px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  body.mx-seg-on #root main{padding-top:calc(64px + env(safe-area-inset-top,0px))}
+  .rt-toast,.p3-toast{bottom:calc(88px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))!important}
+  .rt-panel,.p3-panel{max-height:94dvh}
+  .rt-tab,.rt-btn,.rt-btn-ghost{min-height:44px}
+  #root pre{white-space:pre-wrap;overflow-wrap:anywhere}
+  #root button{touch-action:manipulation}
+
+  /* ---------- barra de abas ---------- */
+  .mx-tabbar{position:fixed;left:0;right:0;bottom:0;z-index:60;
+    background:color-mix(in srgb,var(--bg,#fbfbf8) 90%,transparent);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border-top:1px solid var(--border,#e3e3d8);
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+    transition:transform .22s ease}
+  .mx-tabbar-in{display:grid;grid-template-columns:1fr 1fr 1fr;max-width:560px;margin:0 auto}
+  .mx-tab{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    min-height:58px;padding:6px 4px 4px;background:none;border:0;cursor:pointer;
+    font:inherit;font-size:12px;font-weight:700;color:var(--dim,#5d5d54)}
+  .mx-tab svg{width:23px;height:23px}
+  .mx-tab .mx-tab-ico{display:flex;align-items:center;justify-content:center;width:52px;height:30px;border-radius:999px}
+  .mx-tab[aria-current="page"]{color:var(--text,#171713)}
+  .mx-tab[aria-current="page"] .mx-tab-ico{background:var(--accent,#f7df1e);color:#171713}
+  .mx-tab-badge{position:absolute;top:4px;left:calc(50% + 12px);min-width:20px;height:20px;padding:0 6px;
+    border-radius:999px;background:var(--err,#c93a3a);color:#fff;font-size:11px;font-weight:800;
+    display:flex;align-items:center;justify-content:center}
+  .mx-tab-badge[hidden]{display:none!important}
+  body.mx-kb .mx-tabbar{transform:translateY(115%)}
+
+  /* ---------- segmented Exercício | Teoria ---------- */
+  .mx-segbar{position:fixed;left:12px;right:12px;top:calc(8px + env(safe-area-inset-top,0px));z-index:45;
+    max-width:560px;margin:0 auto}
+  .mx-segbar[hidden]{display:none!important}
+  .mx-seg{display:grid;grid-template-columns:1fr 1.35fr;gap:4px;padding:4px;border-radius:999px;
+    background:color-mix(in srgb,var(--surface-alt,#f1f1ea) 92%,transparent);
+    -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+    border:1px solid var(--border,#e3e3d8);box-shadow:0 6px 20px rgba(0,0,0,.12)}
+  .mx-seg.mx-seg-even{grid-template-columns:1fr 1fr}
+  .mx-seg button{min-height:44px;border:0;border-radius:999px;background:transparent;cursor:pointer;
+    font:inherit;font-size:14px;font-weight:800;color:var(--dim,#5d5d54);
+    display:flex;align-items:center;justify-content:center;gap:7px;padding:0 10px}
+  .mx-seg button svg{width:18px;height:18px;flex:none}
+  .mx-seg button[aria-pressed="true"]{background:var(--text,#171713);color:var(--accent,#f7df1e)}
+
+  /* ---------- aba Ferramentas ---------- */
+  .mx-tools{position:fixed;inset:0;z-index:55;background:var(--bg,#fbfbf8);color:var(--text,#171713);
+    overflow-y:auto;overscroll-behavior:contain;
+    padding:calc(20px + env(safe-area-inset-top,0px)) 16px calc(104px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .mx-tools[hidden]{display:none!important}
+  .mx-tools-in{max-width:720px;margin:0 auto}
+  .mx-tools h2{font-size:28px;font-weight:800;margin:0;letter-spacing:-.01em}
+  .mx-tools .mx-tools-sub{color:var(--dim,#5d5d54);line-height:1.55;margin:6px 0 0;font-size:15px}
+  .mx-tools h3{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;letter-spacing:.12em;
+    text-transform:uppercase;color:var(--accent-ink,#8a7a00);margin:26px 0 10px}
+  .mx-tool{display:flex;align-items:center;gap:14px;width:100%;text-align:left;cursor:pointer;
+    background:var(--surface,#fff);border:1px solid var(--border,#e3e3d8);border-radius:16px;
+    padding:14px 16px;margin:0 0 10px;font:inherit;color:var(--text,#171713);min-height:70px}
+  .mx-tool:active{transform:scale(.99)}
+  .mx-tool-ico{flex:none;width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+    background:var(--accent,#f7df1e);color:#171713}
+  .mx-tool-ico svg{width:23px;height:23px}
+  .mx-tool-txt{flex:1;min-width:0}
+  .mx-tool-title{display:flex;align-items:center;gap:8px;font-weight:800;font-size:16px;flex-wrap:wrap}
+  .mx-tool-desc{display:block;color:var(--dim,#5d5d54);font-size:14px;line-height:1.45;margin-top:2px}
+  .mx-tool-badge{background:var(--err,#c93a3a);color:#fff;border-radius:999px;padding:1px 9px;font-size:12px;font-weight:800}
+  .mx-tool-badge[hidden]{display:none!important}
+  .mx-tool-chev{flex:none;color:var(--dim,#5d5d54)}
+  .mx-tool-chev svg{width:20px;height:20px;display:block}
+
+  /* ---------- folha de teoria ---------- */
+  .mx-theory{position:fixed;inset:0;z-index:68}
+  .mx-theory[hidden]{display:none!important}
+  .mx-theory-backdrop{position:absolute;inset:0;background:rgba(10,10,8,.55)}
+  .mx-theory-panel{position:absolute;top:0;right:0;bottom:0;width:min(620px,100vw);
+    background:var(--bg,#fbfbf8);color:var(--text,#171713);display:flex;flex-direction:column;
+    box-shadow:-12px 0 40px rgba(0,0,0,.25);animation:mx-slide .24s ease}
+  @keyframes mx-slide{from{transform:translateX(40px);opacity:.4}to{transform:none;opacity:1}}
+  .mx-theory-head{flex:none;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;
+    border-bottom:1px solid var(--border,#e3e3d8);background:var(--bg,#fbfbf8)}
+  .mx-theory-headrow{display:flex;gap:8px;align-items:stretch}
+  .mx-theory-headrow .mx-seg{flex:1}
+  .mx-theory-close{flex:none;width:52px;border-radius:999px;border:1px solid var(--border,#e3e3d8);
+    background:var(--surface,#fff);color:var(--text,#171713);cursor:pointer;font:inherit;
+    display:flex;align-items:center;justify-content:center}
+  .mx-theory-close svg{width:20px;height:20px}
+  .mx-theory-tools{display:flex;gap:8px;align-items:center;margin-top:10px}
+  .mx-theory-tools select{flex:1;min-width:0;min-height:44px;border-radius:12px;font:inherit;font-size:15px;
+    border:1px solid var(--border,#e3e3d8);background:var(--surface,#fff);color:var(--text,#171713);padding:0 10px}
+  .mx-fontbtn{flex:none;min-width:48px;min-height:44px;border-radius:12px;cursor:pointer;font:inherit;font-weight:800;
+    border:1px solid var(--border,#e3e3d8);background:var(--surface,#fff);color:var(--text,#171713)}
+  .mx-theory-progress{height:3px;background:var(--surface-alt,#f1f1ea);flex:none}
+  .mx-theory-progress>div{height:100%;width:0;background:var(--accent,#f7df1e)}
+  .mx-theory-body{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+    padding:20px 20px calc(28px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    font-size:var(--mx-read,17px);line-height:1.68}
+  .mx-theory-body .mx-ch-kicker{font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;
+    letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink,#8a7a00);margin:0}
+  .mx-theory-body h2.mx-ch-title{font-size:28px;line-height:1.15;font-weight:800;margin:6px 0 0;letter-spacing:-.01em}
+  .mx-theory-body .mx-ch-desc{color:var(--dim,#5d5d54);margin:10px 0 0}
+  .mx-theory-body .mx-topics{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px}
+  .mx-theory-body .mx-topics span{background:var(--surface-alt,#f1f1ea);border-radius:999px;padding:4px 11px;
+    font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600}
+  .mx-theory-body section{margin-top:34px;scroll-margin-top:16px}
+  .mx-theory-body section h3{font-size:21px;font-weight:800;line-height:1.25;margin:0 0 4px}
+  .mx-theory-body section p{margin:12px 0 0}
+  .mx-theory-body code{background:var(--surface-alt,#f1f1ea);border-radius:6px;padding:1px 6px;
+    font-family:'JetBrains Mono',monospace;font-size:.86em;font-weight:600;overflow-wrap:anywhere}
+  .mx-theory-body a{color:inherit;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px}
+  .mx-theory-code{margin-top:14px;background:var(--editor-bg,#171713);border-radius:14px;overflow:hidden}
+  .mx-theory-code .mx-code-label{padding:10px 16px 0;font-family:'JetBrains Mono',monospace;font-size:11px;
+    font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--editor-dim,#a8a894)}
+  .mx-theory-code pre{margin:0;padding:10px 16px 16px;color:var(--editor-text,#f2f2e9);
+    font-family:'JetBrains Mono',monospace;font-size:13px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+  .mx-theory-back{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:54px;
+    margin-top:40px;border:0;border-radius:999px;cursor:pointer;font:inherit;font-weight:800;font-size:16px;
+    background:var(--accent,#f7df1e);color:#171713}
+  .mx-theory-note{color:var(--dim,#5d5d54);font-size:14px;line-height:1.55;margin-top:14px;text-align:center}
+  .mx-theory-back svg{width:20px;height:20px;flex:none}
+
+  /* ---------- editor: símbolos e ações ---------- */
+  .mx-symbols{display:none;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+  .mx-symbols button{min-width:44px;min-height:44px;padding:0 8px;border-radius:10px;cursor:pointer;
+    border:1px solid var(--border,#e3e3d8);background:var(--surface,#fff);color:var(--text,#171713);
+    font-family:'JetBrains Mono',monospace;font-size:16px;font-weight:700}
+  @media (pointer:coarse){.mx-symbols{display:flex}}
+
+  /* ---------- mobile ---------- */
+  @media (max-width:860px){
+    #root main{padding-left:16px;padding-right:16px}
+    .p3-editor-hint{display:none}
+    /* home: hero compacto, continuar em destaque */
+    #root .mx-hero{display:flex;flex-direction:column;align-items:flex-start;padding-top:20px}
+    #root .mx-hero>*:first-child{width:64px;height:64px;flex:none;margin-bottom:14px}
+    #root .mx-hero>*:first-child span{font-size:16px}
+    #root .mx-hero>div{width:100%;min-width:0}
+    #root .mx-hero h1{font-size:28px;line-height:1.14;margin-top:4px}
+    #root .mx-hero>div>p:nth-of-type(2){font-size:15px;line-height:1.55;margin-top:10px;
+      display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+    #root .mx-hero .mx-chips{margin-top:12px}
+    #root .mx-hero .mx-hero-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:16px}
+    #root .mx-hero .mx-hero-actions button{width:100%;min-height:54px;justify-content:center;font-size:16px}
+    #root input[type="search"]{min-height:48px}
+    #root [role="group"][aria-label="Filtrar capítulos"] button{min-height:44px}
+    /* capítulo e exercício: leitura confortável */
+    #root .mx-page-title{font-size:28px;line-height:1.15}
+    #root main p{line-height:1.65}
+    #root main pre{font-size:13px;line-height:1.6}
+    /* editor e ações */
+    #root .mx-editor textarea{font-size:16px;line-height:24px}
+    #root .mx-editor>div:first-child{font-size:13px;line-height:24px;padding-left:12px}
+    #root .mx-actions{gap:10px}
+    #root .mx-actions .mx-run{flex:1 1 100%;min-height:54px;justify-content:center;font-size:16px}
+    #root .mx-actions button:not(.mx-run){flex:1 1 0;min-height:52px;justify-content:center;font-size:15px}
+    #root .mx-actions span[role="status"]{flex:1 1 100%;text-align:right}
+    .rt-panel,.p3-panel{border-radius:20px 20px 0 0}
+  }
+
+  /* ---------- desktop: abas no topo, teoria lado a lado ---------- */
+  @media (min-width:861px){
+    .mx-tabbar{left:50%;right:auto;bottom:auto;top:14px;transform:translateX(-50%);
+      width:min(560px,92vw);border:1px solid var(--border,#e3e3d8);border-radius:999px;
+      padding-bottom:0;box-shadow:0 10px 30px rgba(0,0,0,.14)}
+    .mx-tab{flex-direction:row;min-height:48px;font-size:14px;gap:8px;margin:4px}
+    .mx-tab .mx-tab-ico{width:auto;height:auto;background:none!important}
+    .mx-tab[aria-current="page"]{background:var(--accent,#f7df1e);color:#171713;border-radius:999px}
+    .mx-tab-badge{top:2px;left:auto;right:14px}
+    body.mx-kb .mx-tabbar{transform:translateX(-50%)}
+    #root main{padding-top:92px;padding-bottom:56px}
+    body.mx-seg-on #root main{padding-top:156px}
+    .mx-segbar{top:78px;left:16px;right:auto;width:min(460px,44vw);margin:0}
+    .mx-tools{padding-top:104px;padding-bottom:40px}
+  }
+  @media (min-width:1100px){
+    .mx-theory-backdrop{display:none}
+    .mx-theory{pointer-events:none}
+    .mx-theory-panel{pointer-events:auto;width:min(560px,44vw)}
+    body.mx-theory-open #root main{margin-right:min(560px,44vw)}
+    body.mx-theory-open .mx-tabbar{left:calc((100vw - min(560px,44vw)) / 2)}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .mx-tabbar,.mx-theory-panel{transition:none;animation:none}
+  }
+</style>
+<script>
+/* __MX_MOBILE__ — abas, Ferramentas e teoria durante o exercício */
+(function () {
+  "use strict";
+
+  function $(sel, root) { return (root || document).querySelector(sel); }
+  function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+  function txt(el) { return el ? (el.textContent || "").replace(/\s+/g, " ").trim() : ""; }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  var ICO = {
+    book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg>',
+    play: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4z" fill="currentColor" stroke="none"/></svg>',
+    grid: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>',
+    code: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6"/><path d="m16 6 6 6-6 6"/></svg>',
+    chev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>',
+    x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>',
+    refresh: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>',
+    target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/></svg>',
+    flame: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg>',
+    award: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>',
+    badge: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="m9 15 2 2 4-4"/></svg>',
+    share: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>',
+    layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5-9 5-9-5z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg>',
+    bookA: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="m9 13 2.5-6L14 13"/><path d="M10 11h3"/></svg>',
+    phone: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg>'
+  };
+
+  /* ================= barra de abas ================= */
+  var tabbar = document.createElement("nav");
+  tabbar.className = "mx-tabbar";
+  tabbar.setAttribute("aria-label", "Navegação principal");
+  tabbar.innerHTML = '<div class="mx-tabbar-in">' +
+    '<button type="button" class="mx-tab" data-mx-tab="curso"><span class="mx-tab-ico">' + ICO.book + '</span>Curso</button>' +
+    '<button type="button" class="mx-tab" data-mx-tab="continuar"><span class="mx-tab-ico">' + ICO.play + '</span>Continuar</button>' +
+    '<button type="button" class="mx-tab" data-mx-tab="ferramentas"><span class="mx-tab-ico">' + ICO.grid + '</span>Ferramentas' +
+    '<span class="mx-tab-badge" data-mx-badge hidden></span></button></div>';
+  document.body.appendChild(tabbar);
+
+  /* ================= segmented (capítulo / exercício) ================= */
+  var segbar = document.createElement("div");
+  segbar.className = "mx-segbar";
+  segbar.hidden = true;
+  document.body.appendChild(segbar);
+
+  /* ================= aba Ferramentas ================= */
+  var TOOLS = [
+    { group: "Retenção e progresso", items: [
+      { kind: "rt", tab: "revisao", icon: "refresh", title: "Revisar hoje", badge: "due",
+        desc: "Revisão espaçada: o que você errou ou resolveu com ajuda volta em 1, 3, 7 e 21 dias." },
+      { kind: "rt", tab: "diagnostico", icon: "target", title: "Teste diagnóstico",
+        desc: "15 questões rápidas para descobrir por onde começar ou retomar." },
+      { kind: "rt", tab: "plano", icon: "flame", title: "Plano e sequência",
+        desc: "Meta semanal, dias seguidos de estudo e o modo sem dicas com XP extra." },
+      { kind: "rt", tab: "conquistas", icon: "award", title: "Conquistas",
+        desc: "Selos por capítulo e nível fechados, e marcos de retenção." }
+    ]},
+    { group: "Mostrar, exportar e revisar", items: [
+      { kind: "p3", tab: "certificado", icon: "badge", title: "Certificado", badge: "cert",
+        desc: "Certificado em imagem para cada nível fechado, pronto para baixar e postar." },
+      { kind: "p3", tab: "exportar", icon: "share", title: "Compartilhar e exportar",
+        desc: "Compartilhar o progresso e exportar suas soluções e projetos em ZIP com README." },
+      { kind: "p3", tab: "flashcards", icon: "layers", title: "Flashcards e cheat sheet",
+        desc: "Cartões de revisão e resumo de cada capítulo, com exportação para o Anki." },
+      { kind: "p3", tab: "glossario", icon: "bookA", title: "Glossário PT ↔ EN",
+        desc: "Os termos do JavaScript em português e inglês, pesquisáveis." },
+      { kind: "p3", tab: "app", icon: "phone", title: "App offline",
+        desc: "Instalar o curso como aplicativo e estudar sem internet." }
+    ]}
+  ];
+  var tools = document.createElement("section");
+  tools.className = "mx-tools";
+  tools.hidden = true;
+  tools.setAttribute("aria-label", "Ferramentas");
+  tools.innerHTML = '<div class="mx-tools-in">' +
+    '<h2 tabindex="-1" data-mx-tools-title>Ferramentas</h2>' +
+    '<p class="mx-tools-sub">Revisão, diagnóstico, certificado, flashcards e o resto — tudo aqui, ' +
+    'para a tela do curso ficar só com capítulos e exercícios.</p>' +
+    TOOLS.map(function (g) {
+      return "<h3>" + esc(g.group) + "</h3>" + g.items.map(function (it) {
+        return '<button type="button" class="mx-tool" data-mx-tool="' + it.kind + ":" + it.tab + '">' +
+          '<span class="mx-tool-ico">' + ICO[it.icon] + "</span>" +
+          '<span class="mx-tool-txt"><span class="mx-tool-title">' + esc(it.title) +
+          (it.badge ? '<span class="mx-tool-badge" data-mx-tool-badge="' + it.badge + '" hidden></span>' : "") +
+          '</span><span class="mx-tool-desc">' + esc(it.desc) + "</span></span>" +
+          '<span class="mx-tool-chev">' + ICO.chev + "</span></button>";
+      }).join("");
+    }).join("") + "</div>";
+  document.body.appendChild(tools);
+
+  /* ================= folha de teoria ================= */
+  var theory = document.createElement("div");
+  theory.className = "mx-theory";
+  theory.hidden = true;
+  theory.innerHTML =
+    '<div class="mx-theory-backdrop" data-mx-theory-backdrop></div>' +
+    '<div class="mx-theory-panel" role="dialog" aria-modal="true" aria-label="Teoria do capítulo">' +
+      '<div class="mx-theory-head"><div class="mx-theory-headrow">' +
+        '<div class="mx-seg" role="group" aria-label="Exercício ou teoria">' +
+          '<button type="button" data-mx-theory-back aria-pressed="false">' + ICO.code + "Exercício</button>" +
+          '<button type="button" aria-pressed="true">' + ICO.book + "Teoria</button>" +
+        "</div>" +
+        '<button type="button" class="mx-theory-close" data-mx-theory-close aria-label="Fechar teoria e voltar ao exercício">' + ICO.x + "</button>" +
+      "</div>" +
+      '<div class="mx-theory-tools">' +
+        '<select data-mx-theory-index aria-label="Ir para uma seção do capítulo"></select>' +
+        '<button type="button" class="mx-fontbtn" data-mx-font="-1" aria-label="Diminuir a letra">A−</button>' +
+        '<button type="button" class="mx-fontbtn" data-mx-font="1" aria-label="Aumentar a letra">A+</button>' +
+      "</div></div>" +
+      '<div class="mx-theory-progress" aria-hidden="true"><div data-mx-theory-bar></div></div>' +
+      '<div class="mx-theory-body" data-mx-theory-body tabindex="-1"></div>' +
+    "</div>";
+  document.body.appendChild(theory);
+  var theoryBody = $("[data-mx-theory-body]", theory);
+  var theoryIndex = $("[data-mx-theory-index]", theory);
+  var theoryBar = $("[data-mx-theory-bar]", theory);
+
+  /* ================= estado ================= */
+  var toolsOpen = false;
+  var theoryOpen = false;
+  var theoryTitle = "";
+  var theoryScroll = {};      /* título do capítulo -> rolagem da teoria */
+  var readSize = 17;
+  var savedPage = null;       /* rolagem + editor ao abrir a teoria */
+  var lastToolBtn = null;
+  var chaptersByTitle = null; /* teoria extraída do próprio curso */
+
+  /* ================= detecção de tela ================= */
+  function editorEl() { return $('#root textarea[aria-label="Editor de código do exercício"]'); }
+  function backBtn() { return $("#root main button"); }
+  function isHome() {
+    return $$("#root h2").some(function (h) { return txt(h) === "Trilha do curso"; });
+  }
+  function currentView() {
+    if (editorEl()) return "exercise";
+    var b = backBtn();
+    if (b && txt(b) === "Todos os capítulos") return "chapter";
+    if (isHome()) return "home";
+    return "other";
+  }
+  function continueBtn() {
+    return $$("#root main button").filter(function (b) {
+      var t = txt(b);
+      return t.indexOf("Continuar:") === 0 || t === "Começar o primeiro exercício";
+    })[0] || null;
+  }
+
+  /* ================= navegação das abas ================= */
+  function scrollSmart(y) {
+    var far = Math.abs(y - window.scrollY) > 1800;
+    window.scrollTo({ top: y, behavior: far ? "auto" : "smooth" });
+  }
+  function poll(fn, done, tries) {
+    tries = tries == null ? 40 : tries;
+    if (fn()) { if (done) done(true); return; }
+    if (tries <= 0) { if (done) done(false); return; }
+    setTimeout(function () { poll(fn, done, tries - 1); }, 60);
+  }
+  function goHome(done) {
+    closeTools(); closeTheory(true);
+    if (isHome()) { scrollSmart(0); if (done) done(); return; }
+    var step = function () {
+      if (isHome()) return true;
+      var b = backBtn();
+      if (b) b.click();
+      return isHome();
+    };
+    step();
+    poll(function () { return isHome() || step(); }, function () { if (done) done(); });
+  }
+  function goContinue() {
+    closeTools(); closeTheory(true);
+    if (currentView() === "exercise") { scrollSmart(0); return; }
+    var btn = continueBtn();
+    if (btn) { btn.click(); return; }
+    goHome(function () {
+      poll(function () { return !!continueBtn(); }, function (ok) {
+        if (ok) continueBtn().click();
+      });
+    });
+  }
+  tabbar.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-mx-tab]") : null;
+    if (!btn) return;
+    var tab = btn.getAttribute("data-mx-tab");
+    if (tab === "curso") goHome();
+    else if (tab === "continuar") goContinue();
+    else if (toolsOpen) closeTools();
+    else openTools();
+  });
+
+  function openTools() {
+    closeTheory(true);
+    toolsOpen = true;
+    tools.hidden = false;
+    tools.scrollTop = 0;
+    updateBadges(); updateChrome();
+    var title = $("[data-mx-tools-title]", tools);
+    if (title) title.focus({ preventScroll: true });
+  }
+  function closeTools() {
+    if (!toolsOpen) return;
+    toolsOpen = false;
+    tools.hidden = true;
+    updateChrome();
+  }
+
+  /* abrir feature existente (pacotes 1 e 3) numa aba específica do painel dela */
+  tools.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-mx-tool]") : null;
+    if (!btn) return;
+    var parts = btn.getAttribute("data-mx-tool").split(":");
+    var kind = parts[0], tab = parts[1];
+    lastToolBtn = btn;
+    var launcher = $(kind === "rt" ? ".rt-launcher" : ".p3-launcher");
+    if (!launcher) return;
+    launcher.click();
+    poll(function () {
+      var t = $(kind === "rt" ? '[data-rt-tab="' + tab + '"]' : '[data-p3-tab="' + tab + '"]');
+      if (!t) return false;
+      if (t.getAttribute("aria-selected") !== "true") t.click();
+      return true;
+    }, null, 30);
+  });
+
+  /* badges: revisar hoje / certificado pendente (lidos dos launchers ocultos) */
+  function badgeCounts() {
+    var due = 0, cert = 0;
+    var rt = $(".rt-launcher");
+    if (rt) {
+      var m = /(\d+)\s+exercício/.exec(rt.getAttribute("aria-label") || "");
+      if (m) due = parseInt(m[1], 10);
+    }
+    var p3b = $(".p3-launcher .p3-badge");
+    if (p3b) cert = parseInt(txt(p3b), 10) || 0;
+    return { due: due, cert: cert };
+  }
+  function updateBadges() {
+    var c = badgeCounts();
+    var tabBadge = $("[data-mx-badge]", tabbar);
+    if (tabBadge) {
+      tabBadge.hidden = !c.due;
+      tabBadge.textContent = c.due ? String(c.due) : "";
+    }
+    $$("[data-mx-tool-badge]", tools).forEach(function (el) {
+      var n = el.getAttribute("data-mx-tool-badge") === "due" ? c.due : c.cert;
+      el.hidden = !n;
+      el.textContent = n ? n + (el.getAttribute("data-mx-tool-badge") === "due" ? " para hoje" : " novo") : "";
+    });
+  }
+
+  /* ================= teoria: extração do conteúdo do curso ================= */
+  /* Os capítulos já estão na página como dados; lemos a teoria deles sem
+     duplicar o texto e sem executar código (parser de literais). */
+  function parseLiteral(src, pos) {
+    var i = pos;
+    function ws() {
+      while (i < src.length) {
+        var c = src[i];
+        if (c === " " || c === "\n" || c === "\t" || c === "\r") { i++; continue; }
+        if (c === "/" && src[i + 1] === "/") { while (i < src.length && src[i] !== "\n") i++; continue; }
+        if (c === "/" && src[i + 1] === "*") { i += 2; while (i < src.length && !(src[i] === "*" && src[i + 1] === "/")) i++; i += 2; continue; }
+        break;
+      }
+    }
+    function str() {
+      var q = src[i]; i++; var out = "";
+      while (i < src.length) {
+        var c = src[i];
+        if (c === q) { i++; return out; }
+        if (c === "\\") {
+          var n = src[i + 1];
+          if (n === "n") { out += "\n"; i += 2; }
+          else if (n === "t") { out += "\t"; i += 2; }
+          else if (n === "r") { out += "\r"; i += 2; }
+          else if (n === "b") { out += "\b"; i += 2; }
+          else if (n === "f") { out += "\f"; i += 2; }
+          else if (n === "v") { out += "\v"; i += 2; }
+          else if (n === "0") { out += "\0"; i += 2; }
+          else if (n === "u" && src[i + 2] === "{") {
+            var e = src.indexOf("}", i);
+            out += String.fromCodePoint(parseInt(src.slice(i + 3, e), 16)); i = e + 1;
+          }
+          else if (n === "u") { out += String.fromCharCode(parseInt(src.slice(i + 2, i + 6), 16)); i += 6; }
+          else if (n === "x") { out += String.fromCharCode(parseInt(src.slice(i + 2, i + 4), 16)); i += 4; }
+          else if (n === "\n") { i += 2; }
+          else { out += n; i += 2; }
+          continue;
+        }
+        if (q === "`" && c === "$" && src[i + 1] === "{") {
+          var d = 0, st = i;
+          while (i < src.length) {
+            if (src[i] === "{") d++;
+            else if (src[i] === "}") { d--; if (d === 0) { i++; break; } }
+            i++;
+          }
+          out += src.slice(st, i); continue;
+        }
+        out += c; i++;
+      }
+      return out;
+    }
+    function value() {
+      ws();
+      var c = src[i];
+      if (c === '"' || c === "'" || c === "`") return str();
+      if (c === "[") {
+        i++; var arr = []; ws();
+        if (src[i] === "]") { i++; return arr; }
+        while (i < src.length) {
+          arr.push(value()); ws();
+          if (src[i] === ",") { i++; ws(); if (src[i] === "]") { i++; break; } continue; }
+          if (src[i] === "]") { i++; break; }
+          break;
+        }
+        return arr;
+      }
+      if (c === "{") {
+        i++; var obj = {}; ws();
+        if (src[i] === "}") { i++; return obj; }
+        while (i < src.length) {
+          ws(); var key;
+          if (src[i] === '"' || src[i] === "'" || src[i] === "`") key = str();
+          else {
+            var km = /^[A-Za-z_$][\w$]*/.exec(src.slice(i, i + 64));
+            if (!km) throw new Error("chave");
+            key = km[0]; i += key.length;
+          }
+          ws();
+          if (src[i] !== ":") throw new Error("dois-pontos");
+          i++;
+          obj[key] = value(); ws();
+          if (src[i] === ",") { i++; continue; }
+          if (src[i] === "}") { i++; break; }
+          break;
+        }
+        return obj;
+      }
+      if (src.indexOf("true", i) === i) { i += 4; return true; }
+      if (src.indexOf("false", i) === i) { i += 5; return false; }
+      if (src.indexOf("null", i) === i) { i += 4; return null; }
+      if (src.indexOf("undefined", i) === i) { i += 9; return undefined; }
+      if (src.indexOf("void", i) === i) {
+        i += 4; ws();
+        var vm = /^\d+/.exec(src.slice(i, i + 8));
+        if (vm) i += vm[0].length;
+        return undefined;
+      }
+      if (src.indexOf("NaN", i) === i) { i += 3; return NaN; }
+      if (src.indexOf("-Infinity", i) === i) { i += 9; return -Infinity; }
+      if (src.indexOf("Infinity", i) === i) { i += 8; return Infinity; }
+      if (src.indexOf("!0", i) === i) { i += 2; return true; }
+      if (src.indexOf("!1", i) === i) { i += 2; return false; }
+      var nm = /^-?(?:\d+\.?\d*|\.\d+)(?:[eE][+-]?\d+)?/.exec(src.slice(i, i + 32));
+      if (nm) { i += nm[0].length; return parseFloat(nm[0]); }
+      throw new Error("valor");
+    }
+    return value();
+  }
+
+  function ensureChapters() {
+    if (chaptersByTitle) return chaptersByTitle;
+    chaptersByTitle = {};
+    $$("script").forEach(function (script) {
+      var src = script.textContent || "";
+      if (src.length < 10000 || src.indexOf("__MX_MOBILE__") >= 0) return;
+      var re = /\{id:"([a-z0-9-]+)",title:"|\{"id":\s*"([a-z0-9-]+)",\s*"title":\s*"/g;
+      var m;
+      while ((m = re.exec(src))) {
+        var seg = src.slice(m.index, m.index + 700);
+        if (!/description"?\s*:/.test(seg)) continue;
+        try {
+          var obj = parseLiteral(src, m.index);
+          if (obj && obj.title && obj.sections && obj.sections.length && !chaptersByTitle[obj.title]) {
+            chaptersByTitle[obj.title] = obj;
+          }
+        } catch (e) { /* capítulo ilegível: o botão de voltar continua valendo */ }
+      }
+    });
+    return chaptersByTitle;
+  }
+
+  /* mesmo markdown enxuto do curso: **negrito**, `código`, [link](url), listas com "- " */
+  function inline(text) {
+    return String(text).split(/(`[^`]+`|\*\*[^*]+\*\*|\[[^\]]+\]\(https?:\/\/[^)]+\))/g)
+      .map(function (part) {
+        if (part.length > 1 && part[0] === "`" && part[part.length - 1] === "`") {
+          return "<code>" + esc(part.slice(1, -1)) + "</code>";
+        }
+        if (part.length > 3 && part.indexOf("**") === 0 && part.slice(-2) === "**") {
+          return "<strong>" + esc(part.slice(2, -2)) + "</strong>";
+        }
+        var lm = /^\[([^\]]+)\]\((https?:\/\/[^)]+)\)$/.exec(part);
+        if (lm) return '<a href="' + esc(lm[2]) + '" target="_blank" rel="noreferrer">' + esc(lm[1]) + "</a>";
+        return esc(part);
+      }).join("");
+  }
+  function richText(text) {
+    return String(text).split("\n\n").map(function (block) {
+      var lines = block.split("\n");
+      if (lines.every(function (l) { return l.indexOf("- ") === 0; })) {
+        return "<ul>" + lines.map(function (l) {
+          return "<li>" + inline(l.slice(2)) + "</li>";
+        }).join("") + "</ul>";
+      }
+      return "<p>" + inline(block) + "</p>";
+    }).join("");
+  }
+
+  function theoryHTML(ch) {
+    var html = '<p class="mx-ch-kicker">Teoria do capítulo' +
+      (ch.level ? " · " + esc(ch.level) : "") + "</p>" +
+      '<h2 class="mx-ch-title">' + esc(ch.title) + "</h2>" +
+      (ch.description ? '<p class="mx-ch-desc">' + inline(ch.description) + "</p>" : "") +
+      (ch.topics && ch.topics.length
+        ? '<div class="mx-topics">' + ch.topics.map(function (t) {
+            return "<span>" + esc(t) + "</span>";
+          }).join("") + "</div>"
+        : "");
+    html += ch.sections.map(function (sec, idx) {
+      return '<section data-mx-sec="' + idx + '"><h3>' + esc(sec.heading) + "</h3>" +
+        (sec.body || []).map(richText).join("") +
+        (sec.code
+          ? '<div class="mx-theory-code"><div class="mx-code-label">Exemplo</div><pre>' +
+            esc(sec.code) + "</pre></div>"
+          : "") +
+        "</section>";
+    }).join("");
+    html += '<button type="button" class="mx-theory-back" data-mx-theory-back>' +
+      ICO.code + "Voltar ao exercício</button>" +
+      '<p class="mx-theory-note">Seu código, a rolagem e o resultado dos testes ficam exatamente como estavam.</p>';
+    return html;
+  }
+
+  function openTheory() {
+    var b = backBtn();
+    var title = b ? txt(b) : "";
+    var ch = ensureChapters()[title];
+    var ed = editorEl();
+    savedPage = {
+      scrollY: window.scrollY,
+      selStart: ed ? ed.selectionStart : null,
+      selEnd: ed ? ed.selectionEnd : null,
+      editorScroll: ed ? ed.scrollTop : 0
+    };
+    theoryTitle = title;
+    if (ch) {
+      theoryBody.innerHTML = theoryHTML(ch);
+      theoryIndex.innerHTML = '<option value="">Índice do capítulo…</option>' +
+        ch.sections.map(function (sec, idx) {
+          return '<option value="' + idx + '">' + esc((idx + 1) + ". " + sec.heading) + "</option>";
+        }).join("");
+      theoryIndex.disabled = false;
+    } else {
+      theoryBody.innerHTML = '<p class="mx-ch-kicker">Teoria do capítulo</p>' +
+        '<h2 class="mx-ch-title">' + esc(title || "Capítulo") + "</h2>" +
+        "<p>Não consegui carregar a teoria aqui dentro. Toque em Exercício para voltar " +
+        "e abra o capítulo pelo botão no topo da tela — seu rascunho fica salvo.</p>" +
+        '<button type="button" class="mx-theory-back" data-mx-theory-back>' + ICO.code +
+        "Voltar ao exercício</button>";
+      theoryIndex.innerHTML = '<option value="">Índice do capítulo…</option>';
+      theoryIndex.disabled = true;
+    }
+    theoryBody.style.setProperty("--mx-read", readSize + "px");
+    theory.hidden = false;
+    theoryOpen = true;
+    document.body.classList.add("mx-theory-open");
+    if (window.innerWidth < 1100) document.documentElement.style.overflow = "hidden";
+    theoryBody.scrollTop = theoryScroll[title] || 0;
+    updateTheoryBar();
+    var back = $("[data-mx-theory-back]", theory);
+    if (back) back.focus({ preventScroll: true });
+    updateChrome();
+  }
+
+  function closeTheory(silent) {
+    if (!theoryOpen) return;
+    if (theoryTitle) theoryScroll[theoryTitle] = theoryBody.scrollTop;
+    theoryOpen = false;
+    theory.hidden = true;
+    document.body.classList.remove("mx-theory-open");
+    document.documentElement.style.overflow = "";
+    if (!silent && savedPage) {
+      if (Math.abs(window.scrollY - savedPage.scrollY) > 2) window.scrollTo(0, savedPage.scrollY);
+      var ed = editorEl();
+      if (ed) {
+        ed.scrollTop = savedPage.editorScroll;
+        if (savedPage.selStart != null) {
+          try { ed.setSelectionRange(savedPage.selStart, savedPage.selEnd); } catch (e) {}
+        }
+      }
+      var segBtn = $('[data-mx-seg="teoria"]', segbar);
+      if (segBtn) segBtn.focus({ preventScroll: true });
+    }
+    savedPage = null;
+    updateChrome();
+  }
+
+  function updateTheoryBar() {
+    var max = theoryBody.scrollHeight - theoryBody.clientHeight;
+    theoryBar.style.width = (max > 0 ? Math.min(100, theoryBody.scrollTop / max * 100) : 0) + "%";
+  }
+  theoryBody.addEventListener("scroll", updateTheoryBar, { passive: true });
+  theory.addEventListener("click", function (e) {
+    var t = e.target;
+    if (t.closest && (t.closest("[data-mx-theory-back]") ||
+        t.closest("[data-mx-theory-close]") || t.closest("[data-mx-theory-backdrop]"))) {
+      closeTheory(false);
+      return;
+    }
+    var fontBtn = t.closest ? t.closest("[data-mx-font]") : null;
+    if (fontBtn) {
+      readSize = Math.max(15, Math.min(20, readSize + parseInt(fontBtn.getAttribute("data-mx-font"), 10)));
+      theoryBody.style.setProperty("--mx-read", readSize + "px");
+    }
+  });
+  theoryIndex.addEventListener("change", function () {
+    if (theoryIndex.value === "") return;
+    var sec = $('[data-mx-sec="' + theoryIndex.value + '"]', theoryBody);
+    if (sec) theoryBody.scrollTo({ top: sec.offsetTop - 12, behavior: Math.abs(sec.offsetTop - theoryBody.scrollTop) > 1800 ? "auto" : "smooth" });
+    theoryIndex.value = "";
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (theoryOpen && !$(".rt-overlay") && !$(".p3-overlay")) closeTheory(false);
+  });
+
+  /* ================= segmented da tela ================= */
+  var segView = "";
+  function renderSeg(view) {
+    if (view === segView) return;
+    segView = view;
+    if (view === "exercise") {
+      segbar.innerHTML = '<div class="mx-seg" role="group" aria-label="Exercício ou teoria">' +
+        '<button type="button" data-mx-seg="exercicio" aria-pressed="true">' + ICO.code + "Exercício</button>" +
+        '<button type="button" data-mx-seg="teoria" aria-pressed="false">' + ICO.book + "Teoria do capítulo</button></div>";
+    } else if (view === "chapter") {
+      segbar.innerHTML = '<div class="mx-seg mx-seg-even" role="group" aria-label="Teoria ou exercícios do capítulo">' +
+        '<button type="button" data-mx-seg="cap-teoria" aria-pressed="true">' + ICO.book + "Teoria</button>" +
+        '<button type="button" data-mx-seg="cap-exercicios" aria-pressed="false">' + ICO.code + "Exercícios</button></div>";
+    } else {
+      segbar.innerHTML = "";
+    }
+  }
+  function exercisesHeading() {
+    return $$("#root h2").filter(function (h) {
+      var t = txt(h);
+      return t === "Exercícios de fixação" || t === "Exercícios ultra";
+    })[0] || null;
+  }
+  segbar.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-mx-seg]") : null;
+    if (!btn) return;
+    var action = btn.getAttribute("data-mx-seg");
+    if (action === "teoria") openTheory();
+    else if (action === "exercicio") scrollSmart(0);
+    else if (action === "cap-teoria") scrollSmart(0);
+    else if (action === "cap-exercicios") {
+      var h = exercisesHeading();
+      if (h) scrollSmart(h.getBoundingClientRect().top + window.scrollY - 76);
+    }
+  });
+  /* no capítulo, o segmented acompanha a rolagem */
+  var scrollTick = false;
+  window.addEventListener("scroll", function () {
+    if (scrollTick || segView !== "chapter" || toolsOpen || theoryOpen) return;
+    scrollTick = true;
+    requestAnimationFrame(function () {
+      scrollTick = false;
+      var h = exercisesHeading();
+      if (!h) return;
+      var inExercises = h.getBoundingClientRect().top < window.innerHeight * 0.45;
+      $$("[data-mx-seg]", segbar).forEach(function (b) {
+        var active = b.getAttribute("data-mx-seg") === (inExercises ? "cap-exercicios" : "cap-teoria");
+        b.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+    });
+  }, { passive: true });
+
+  /* ================= símbolos do editor (teclado do celular) ================= */
+  var SYMBOLS = ["{", "}", "(", ")", "[", "]", ";", "=", "`", "$", ".", ">", "<", '"'];
+  var PAIRS = { "{": "}", "(": ")", "[": "]", "`": "`", '"': '"', "'": "'" };
+  function ensureSymbolBar(ed) {
+    var wrap = ed.closest("div");
+    if (!wrap || !wrap.parentElement) return;
+    if ($(".mx-symbols", wrap.parentElement)) return;
+    var bar = document.createElement("div");
+    bar.className = "mx-symbols";
+    bar.setAttribute("role", "group");
+    bar.setAttribute("aria-label", "Símbolos para o código");
+    bar.innerHTML = SYMBOLS.map(function (s) {
+      return '<button type="button" tabindex="-1" data-mx-sym="' + esc(s) +
+        '" aria-label="Inserir ' + esc(s) + '">' + esc(s) + "</button>";
+    }).join("");
+    wrap.parentElement.insertBefore(bar, wrap);
+  }
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-mx-sym]") : null;
+    if (!btn) return;
+    var ed = editorEl();
+    if (!ed) return;
+    var sym = btn.getAttribute("data-mx-sym");
+    var start = ed.selectionStart == null ? ed.value.length : ed.selectionStart;
+    var end = ed.selectionEnd == null ? start : ed.selectionEnd;
+    var selected = ed.value.slice(start, end);
+    var insert = PAIRS[sym] ? sym + selected + PAIRS[sym] : sym;
+    var next = ed.value.slice(0, start) + insert + ed.value.slice(end);
+    var setter = Object.getOwnPropertyDescriptor(window.HTMLTextAreaElement.prototype, "value").set;
+    setter.call(ed, next);
+    ed.dispatchEvent(new Event("input", { bubbles: true }));
+    ed.focus({ preventScroll: true });
+    var cursor = PAIRS[sym] ? start + 1 + selected.length : start + insert.length;
+    try { ed.setSelectionRange(cursor, cursor); } catch (err) {}
+  });
+
+  /* teclado aberto: a barra de abas sai da frente */
+  document.addEventListener("focusin", function (e) {
+    if (e.target === editorEl()) document.body.classList.add("mx-kb");
+  });
+  document.addEventListener("focusout", function (e) {
+    if (e.target === editorEl()) {
+      setTimeout(function () {
+        if (document.activeElement !== editorEl()) document.body.classList.remove("mx-kb");
+      }, 160);
+    }
+  });
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", function () {
+      var kb = window.visualViewport.height < window.innerHeight * 0.72;
+      if (kb) document.body.classList.add("mx-kb");
+      else if (document.activeElement !== editorEl()) document.body.classList.remove("mx-kb");
+    });
+  }
+
+  /* ================= acabamento das telas existentes ================= */
+  function tagScreens(view) {
+    var h1 = $("#root main h1");
+    if (h1 && view !== "home") h1.classList.add("mx-page-title");
+    if (view === "home" && h1) {
+      var hero = h1.closest("section");
+      if (hero) {
+        hero.classList.add("mx-hero");
+        var divs = $$(":scope > div > div", hero);
+        if (divs[0]) divs[0].classList.add("mx-chips");
+        if (divs[1]) divs[1].classList.add("mx-hero-actions");
+      }
+    }
+    if (view === "exercise") {
+      var ed = editorEl();
+      if (ed) {
+        var wrap = ed.closest("div");
+        if (wrap) wrap.classList.add("mx-editor");
+        ensureSymbolBar(ed);
+      }
+      var run = $$("#root main button").filter(function (b) {
+        return txt(b) === "Executar e testar" || txt(b) === "Executando…";
+      })[0];
+      if (run) {
+        run.classList.add("mx-run");
+        if (run.parentElement) run.parentElement.classList.add("mx-actions");
+      }
+    }
+  }
+
+  function updateChrome() {
+    var view = currentView();
+    renderSeg(view);
+    var segVisible = (view === "exercise" || view === "chapter") && !toolsOpen && !theoryOpen;
+    segbar.hidden = !segVisible;
+    document.body.classList.toggle("mx-seg-on", view === "exercise" || view === "chapter");
+    var active = toolsOpen ? "ferramentas"
+      : view === "exercise" ? "continuar" : "curso";
+    $$("[data-mx-tab]", tabbar).forEach(function (b) {
+      if (b.getAttribute("data-mx-tab") === active) b.setAttribute("aria-current", "page");
+      else b.removeAttribute("aria-current");
+    });
+    tagScreens(view);
+    updateBadges();
+  }
+
+  var queued = false;
+  function schedule() {
+    if (queued) return;
+    queued = true;
+    setTimeout(function () { queued = false; updateChrome(); }, 70);
+  }
+  var root = document.getElementById("root");
+  if (root) new MutationObserver(schedule).observe(root, { childList: true, subtree: true });
+  /* painel de feature fechou: foco volta para o item em Ferramentas */
+  var hadOverlay = false;
+  new MutationObserver(function () {
+    var has = !!($(".rt-overlay") || $(".p3-overlay"));
+    if (hadOverlay && !has && toolsOpen && lastToolBtn) lastToolBtn.focus({ preventScroll: true });
+    hadOverlay = has;
+    if (!has) updateBadges();
+  }).observe(document.body, { childList: true });
+  setInterval(updateBadges, 30000);
+  updateChrome();
+})();
+</script>
+
 </body>
 </html>
